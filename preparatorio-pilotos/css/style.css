@@ -1,0 +1,86 @@
+/* Tokens, base e estrutura geral */
+@font-face{font-family:"Plex Sans";src:url("../assets/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Sans";src:url("../assets/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Plex Sans";src:url("../assets/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Plex Sans";src:url("../assets/fonts/ibm-plex-sans-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url("../assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url("../assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+
+:root{
+  color-scheme:light;
+  --font:"Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --bg:#f2f5f9; --surface:#ffffff; --surface-2:#f6f8fb; --surface-3:#ebf0f6;
+  --border:#dbe3ed; --border-strong:#c3cfdd;
+  --text:#14202f; --text-2:#4d5c72; --text-3:#6f7d92;
+  --navy:#0e2444; --navy-2:#15335e; --navy-text:#d9e4f2; --navy-muted:#8fa4c0;
+  --accent:#1b64be; --accent-hover:#16539e; --accent-soft:#e4effc; --accent-text:#ffffff; --link:#1b64be;
+  --series-1:#257de0; --series-track:#e3eaf3; --grid:#e6ecf3;
+  --good:#0aac23; --good-text:#0a6b1c; --good-soft:#e5f6e8;
+  --bad:#dc3c3d; --bad-text:#b3282a; --bad-soft:#fdeceb;
+  --warn:#fbb315; --warn-text:#7a5200; --warn-soft:#fff5db;
+  --info-soft:#eaf2fd;
+  --shadow:0 1px 2px rgba(14,36,68,.06),0 4px 14px rgba(14,36,68,.06);
+  --radius:12px; --radius-sm:8px; --sidebar:268px; --topbar:60px;
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0a1220; --surface:#121c2c; --surface-2:#172335; --surface-3:#1d2b41;
+  --border:#25344b; --border-strong:#34465f;
+  --text:#e7edf6; --text-2:#a7b4c7; --text-3:#8492a8;
+  --navy:#08101d; --navy-2:#0f1c31; --navy-text:#d5e0ef; --navy-muted:#7f93b0;
+  --accent:#2f7fe0; --accent-hover:#4a92ea; --accent-soft:#16294a; --accent-text:#ffffff; --link:#7db5f5;
+  --series-1:#338ced; --series-track:#22314a; --grid:#22314a;
+  --good:#0aac23; --good-text:#5fd873; --good-soft:#10301a;
+  --bad:#dc3c3d; --bad-text:#ff8f8f; --bad-soft:#3a1719;
+  --warn:#fbb315; --warn-text:#ffd166; --warn-soft:#3a2c08;
+  --info-soft:#13243f;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{line-height:1.25;margin:0 0 .5em;font-weight:600;letter-spacing:-.01em}
+h1{font-size:1.6rem} h2{font-size:1.25rem} h3{font-size:1.05rem} h4{font-size:.95rem}
+p{margin:0 0 .9em} ul,ol{margin:0 0 .9em;padding-left:1.25rem} li{margin-bottom:.3em}
+a{color:var(--link);text-decoration:none} a:hover{text-decoration:underline}
+button,input,select,textarea{font:inherit;color:inherit}
+code,.mono{font-family:var(--mono);font-size:.92em}
+:focus-visible{outline:3px solid var(--series-1);outline-offset:2px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--surface);padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* Estrutura */
+.app{display:grid;grid-template-columns:var(--sidebar) 1fr;min-height:100vh}
+.sidebar{background:var(--navy);color:var(--navy-text);position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;z-index:40}
+.brand{display:flex;align-items:center;gap:10px;padding:18px 18px 14px;color:#fff;font-weight:600;font-size:1.02rem;line-height:1.2}
+.brand small{display:block;font-weight:400;font-size:.74rem;color:var(--navy-muted);margin-top:2px}
+.brand-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#2f7fe0,#6fb2ff);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:22px;height:22px;color:#fff}
+.nav{padding:4px 10px 18px;flex:1}
+.nav-group{margin-top:14px}
+.nav-title{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--navy-muted);padding:6px 10px;font-weight:600}
+.nav a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;color:var(--navy-text);font-size:.92rem;text-decoration:none;margin-bottom:1px}
+.nav a svg{width:17px;height:17px;flex:none;opacity:.85}
+.nav a:hover{background:rgba(255,255,255,.07)}
+.nav a[aria-current="page"]{background:var(--navy-2);color:#fff;font-weight:500;box-shadow:inset 3px 0 0 #6fb2ff}
+.nav .badge{margin-left:auto;background:#6fb2ff;color:#08203f;font-size:.7rem;font-weight:700;border-radius:999px;padding:1px 7px}
+.side-foot{padding:12px 18px 16px;font-size:.74rem;color:var(--navy-muted);border-top:1px solid rgba(255,255,255,.08)}
+.main{min-width:0;display:flex;flex-direction:column}
+.topbar{height:var(--topbar);display:flex;align-items:center;gap:12px;padding:0 24px;background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:30}
+.topbar h1{font-size:1.05rem;margin:0;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .spacer{flex:1}
+.icon-btn{width:38px;height:38px;border-radius:10px;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;cursor:pointer;color:var(--text-2);flex:none}
+.icon-btn:hover{background:var(--surface-2);color:var(--text)}
+.icon-btn svg{width:18px;height:18px}
+#menu-btn{display:none}
+.content{padding:26px 28px 60px;max-width:1180px;width:100%;margin:0 auto}
+.page-head{margin-bottom:20px}
+.page-head p{color:var(--text-2);max-width:72ch;margin:0}
+.backdrop{display:none}
+.disclaimer{font-size:.8rem;color:var(--text-3);border-top:1px solid var(--border);margin-top:40px;padding-top:14px}
+.loading{display:grid;place-items:center;min-height:60vh;color:var(--text-2);text-align:center;padding:24px}
+.spinner{width:34px;height:34px;border-radius:50%;border:3px solid var(--border);border-top-color:var(--series-1);animation:spin .8s linear infinite;margin:0 auto 14px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}

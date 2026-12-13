@@ -1,0 +1,25 @@
+# termo|definição|assunto
+ACC|Centro de Controle de Área. Presta controle aos voos em rota, nas CTA e UTA|reg-ats
+APP|Controle de Aproximação. Presta controle aos voos que chegam e partem, em TMA e CTR|reg-ats
+TWR|Torre de Controle de Aeródromo|reg-ats
+ATIS|Serviço automático de informação terminal, transmitido continuamente em frequência própria|reg-com
+CGNA|Centro de Gerenciamento da Navegação Aérea, responsável pelo gerenciamento de fluxo|reg-fpl
+DOV|Despachante operacional de voo|sis-121
+ETA|Hora estimada de chegada|reg-fpl
+EET|Duração prevista do voo|reg-fpl
+FL|Nível de voo: altitude pressão expressa em centenas de pés, com 1013,2 hPa ajustado|reg-alt
+GAMET|Previsão de área para voos em níveis baixos|met-sig
+IAS, CAS, EAS e TAS|Velocidades indicada, calibrada, equivalente e verdadeira|aer-mach
+IMC|Condições meteorológicas de voo por instrumentos, abaixo dos mínimos visuais|reg-vfrifr
+LVP|Procedimentos de baixa visibilidade aplicados pelo aeródromo|reg-ad
+MOCA|Altitude mínima de livramento de obstáculos em um trecho de rota|nav-rota
+OAT|Temperatura do ar externo|met-atm
+PMD, PMP e PMZC|Pesos máximos de decolagem, de pouso e zero combustível|peb-def
+RCLL, RCLM e HIRL|Luzes de eixo de pista, sinalização horizontal de eixo de pista e luzes de borda de alta intensidade|reg-ad
+REDEMET|Rede de Meteorologia do Comando da Aeronáutica, portal de consulta de produtos meteorológicos|met-serv
+RVSM|Separação vertical mínima reduzida, de 1.000 ft entre o FL290 e o FL410|reg-ats
+SPECI|Informe meteorológico especial de aeródromo|met-metar
+TCU|Cumulus congestus, de grande desenvolvimento vertical|met-metar
+TOGA|Empuxo de decolagem e arremetida|prf-pouso
+UTC|Tempo universal coordenado, usado em todas as mensagens e planos|met-metar
+VMO e MMO|Velocidade máxima operacional e número de Mach máximo operacional|aer-mach

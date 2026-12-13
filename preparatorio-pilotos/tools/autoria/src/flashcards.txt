@@ -1,0 +1,162 @@
+# assunto|categoria|frente|verso|ref
+met-atm|Fórmulas|Temperatura ISA em um nível de voo|15 − 2 × (milhares de pés), em °C, até a tropopausa|m-sky-isa
+met-atm|Fórmulas|Desvio ISA|OAT − temperatura ISA do nível. Positivo quando o ar está mais quente que o padrão|m-sky-isa
+met-atm|Definições|Valores da ISA ao nível do mar|15 °C, 1013,25 hPa, 1,225 kg/m³|m-sky-isa
+met-atm|Definições|Tropopausa na ISA|Cerca de 36.090 ft (11 km) e −56,5 °C|m-sky-isa
+met-atm|Fórmulas|Altitude pressão|Elevação + (1013 − QNH) × 30 ft|m-phak11
+met-atm|Fórmulas|Altitude densidade (aproximada)|Altitude pressão + 120 ft × desvio ISA|m-phak11
+met-atm|Definições|O que reduz a densidade do ar?|Temperatura alta, pressão baixa e umidade alta|m-phak11
+met-umid|Fórmulas|Base de nuvens convectivas em metros|125 × (temperatura − ponto de orvalho)|m-phak12
+met-umid|Fórmulas|Base de nuvens convectivas em pés|400 × (temperatura − ponto de orvalho)|m-phak12
+met-umid|Definições|Ponto de orvalho|Temperatura até a qual o ar deve ser resfriado, à pressão constante, para saturar|m-phak12
+met-estab|Definições|Razão adiabática seca|3 °C por 1.000 ft, ou 1 °C por 100 m|m-awh
+met-estab|Definições|Razão adiabática úmida|Cerca de 1,5 °C por 1.000 ft, ou 0,6 °C por 100 m|m-awh
+met-estab|Definições|Tempo associado a ar estável|Nuvens estratiformes, precipitação contínua, ar calmo e visibilidade restrita|m-phak12
+met-pres|Definições|Cavado|Área alongada de baixa pressão, com isóbaras abertas. A pressão aumenta do eixo para a periferia|m-anac-glossmet
+met-pres|Definições|Crista ou cunha|Área alongada de alta pressão, com isóbaras abertas. A pressão diminui do eixo para a periferia|m-anac-glossmet
+met-pres|Definições|Circulação em torno de uma baixa no hemisfério sul|Sentido horário e convergente|m-phak12
+met-pres|Definições|Lei de Buys Ballot no hemisfério sul|De costas para o vento, a baixa pressão fica à direita|m-phak12
+met-vento|Definições|Vento geostrófico|Paralelo a isóbaras retas; equilíbrio entre gradiente de pressão e Coriolis|m-awh
+met-vento|Definições|Vento barostrófico|Movido só pelo gradiente de pressão, perpendicular às isóbaras, em baixas latitudes|m-awh
+met-vento|Definições|Força de Coriolis no hemisfério sul|Desvia para a esquerda; nula no equador, máxima nos polos|m-phak12
+met-nuvens|Códigos meteorológicos|Que visibilidade o METAR informa?|A visibilidade predominante|m-ica10516
+met-nuvens|Códigos meteorológicos|FEW, SCT, BKN e OVC|1 a 2, 3 a 4, 5 a 7 e 8 oitavos. Só BKN e OVC constituem teto|m-ica10516
+met-nuvens|Definições|Nevoeiro e névoa úmida|FG: visibilidade abaixo de 1.000 m. BR: de 1.000 m a 5.000 m|m-ica10516
+met-massas|Definições|Sequência de nuvens da frente quente|Cirrus, cirrostratus, altostratus e nimbostratus|m-phak12
+met-massas|Definições|Passagem de frente fria no hemisfério sul|Pancadas e CB; depois, temperatura cai, pressão sobe e o vento gira para o quadrante sul|m-phak12
+met-cb|Definições|Ingredientes da trovoada|Umidade, instabilidade e mecanismo de levantamento|m-awh
+met-cb|Definições|Estágio de maturidade da trovoada|Correntes ascendentes e descendentes e início da precipitação no solo|m-awh
+met-ws|Definições|Sequência de um microburst na aproximação|Vento de proa crescente, corrente descendente, vento de cauda crescente|m-ac0054
+met-ws|Definições|Cortante que reduz a performance|Vento de proa decrescente, vento de cauda crescente ou corrente descendente|m-sky-perfshear
+met-gelo|Definições|Gelo claro|Gotas grandes, de 0 °C a −10 °C, nuvens cumuliformes ou chuva congelante. Transparente e pesado|m-sky-icing
+met-gelo|Definições|Escarcha|Gotículas pequenas, temperaturas mais baixas, nuvens estratiformes. Branca e quebradiça|m-sky-icing
+met-metar|Códigos meteorológicos|CAVOK|Visibilidade de 10 km ou mais, sem nuvens abaixo de 5.000 ft ou da maior altitude mínima de setor, sem CB ou TCU e sem tempo significativo|m-ica10516
+met-metar|Códigos meteorológicos|R11/0550N|RVR da pista 11 de 550 m, sem tendência de variação|m-ica10516
+met-metar|Códigos meteorológicos|VV001|Céu obscurecido, visibilidade vertical de 100 ft|m-ica10516
+met-metar|Códigos meteorológicos|+TSRA|Trovoada com chuva forte|m-ica10516
+met-metar|Códigos meteorológicos|NSC, NCD e NOSIG|Sem nuvens significativas; nuvens não detectadas (automática); sem variação significativa|m-ica10516
+met-metar|Códigos meteorológicos|Prefixos VC e RE|VC: na vizinhança do aeródromo. RE: fenômeno recente|m-ica10516
+met-metar|Códigos meteorológicos|Direção do vento no METAR e no TAF|Verdadeira. A torre informa vento magnético por rádio|m-ica10516
+met-taf|Códigos meteorológicos|BECMG|Mudança gradual no intervalo, em geral até 2 horas e nunca mais de 4|m-ica10516
+met-taf|Códigos meteorológicos|TEMPO|Flutuações temporárias, cada uma com menos de 1 hora e, somadas, menos da metade do período|m-ica10516
+met-taf|Códigos meteorológicos|FM171214|A partir das 12h14 UTC do dia 17, novo conjunto completo de condições|m-ica10516
+met-taf|Códigos meteorológicos|TX29/1318Z|Temperatura máxima de 29 °C às 18h UTC do dia 13|m-ica10516
+met-taf|Códigos meteorológicos|PROB40 TEMPO|40% de probabilidade de ocorrência temporária das condições indicadas|m-ica10516
+met-taf|Códigos meteorológicos|NSW|Fim do tempo significativo|m-ica10516
+met-sig|Códigos meteorológicos|EMBD TS, OBSC TS, FRQ TS e SQL TS|Trovoadas embutidas, obscurecidas, frequentes e em linha|m-ica10516
+met-sig|Códigos meteorológicos|INTSF, WKN e NC|Intensificando, enfraquecendo e sem mudança|m-ica10516
+met-sig|Códigos meteorológicos|Para que área se emite um SIGMET?|Para uma FIR, com validade normal de até 4 horas|m-sky-sigmet
+met-serv|Siglas|Quem confecciona METAR e SPECI?|A Estação Meteorológica de Superfície (EMS)|m-aip-gen35
+met-serv|Siglas|Quem elabora TAF, SIGMET e AIRMET hoje?|O Centro Meteorológico Integrado (CMI) do CIMAER. Banco antigo: CMA-1 e CMV|m-aip-gen35
+reg-regras|Regulamentos|Aproximação de frente|Ambas as aeronaves desviam para a direita|m-ica10012
+reg-regras|Regulamentos|Rotas convergentes|Cede passagem quem tem a outra à sua direita|m-ica10012
+reg-regras|Regulamentos|Ultrapassagem|A ultrapassada tem a preferência; quem ultrapassa desvia pela direita|m-ica10012
+reg-regras|Regulamentos|Duas aeronaves em aproximação para pouso|A mais alta cede passagem à mais baixa|m-ica10012
+reg-esp|Regulamentos|Classe A|Somente IFR; todos separados|m-aip-enr14
+reg-esp|Regulamentos|Classe C|IFR separado de IFR e de VFR; VFR separado de IFR e informado sobre outros VFR|m-aip-enr14
+reg-esp|Regulamentos|Classe D|Separação só entre IFR; VFR recebe informação de tráfego|m-aip-enr14
+reg-esp|Regulamentos|Classe G|Somente serviço de informação de voo|m-aip-enr14
+reg-esp|Regulamentos|Limite de velocidade abaixo de 10.000 ft|250 kt de velocidade indicada|m-aip-enr14
+reg-vfrifr|Regulamentos|Mínimos de aeródromo para VFR|Teto de 1.500 ft e visibilidade de 5 km|m-ica10012
+reg-vfrifr|Regulamentos|Visibilidade mínima em voo visual|8 km no FL100 ou acima; 5 km abaixo|m-ica10012
+reg-vfrifr|Regulamentos|Nível máximo para voo VFR no Brasil|Abaixo do FL150|m-ica10012
+reg-vfrifr|Regulamentos|Alturas mínimas VFR|1.000 ft sobre o obstáculo mais alto em raio de 600 m (áreas povoadas); 500 ft nos demais lugares|m-ica10012
+reg-vfrifr|Regulamentos|Níveis de cruzeiro por rumo magnético|000° a 179°: ímpares. 180° a 359°: pares. VFR soma 500 ft|m-ica10012
+reg-vfrifr|Regulamentos|Nível mínimo IFR fora de aerovia|Maior elevação em 8 km para cada lado, mais 1.000 ft (2.000 ft em região montanhosa)|m-aip-enr13
+reg-ats|Regulamentos|Separação mínima por vigilância ATS|5 NM, com redução possível a 3 NM|m-aip-enr16
+reg-ats|Regulamentos|Separação vertical em espaço RVSM|1.000 ft do FL290 ao FL410|m-sky-rvsm
+reg-ats|Siglas|INCERFA, ALERFA e DETRESFA|Fases de incerteza, de alerta e de perigo|m-ica10037
+reg-ats|Regulamentos|Categorias de esteira de turbulência|Leve até 7.000 kg; média acima disso e abaixo de 136.000 kg; pesada a partir de 136.000 kg|m-sky-wake
+reg-fpl|Regulamentos|Validade do plano de voo|45 minutos a partir da EOBT|m-aip-enr110
+reg-fpl|Siglas|EOBT|Hora estimada de calços fora|m-ica10011
+reg-fpl|Siglas|CNL, CHG e DLA|Mensagens de cancelamento, modificação e atraso do plano de voo|m-aip-enr110
+reg-fpl|Regulamentos|Regras de voo Y e Z|Y: começa IFR e muda para VFR. Z: começa VFR e muda para IFR|m-ica10011
+reg-alt|Definições|QNH, QFE e QNE|QNH: altitude. QFE: altura sobre o aeródromo. QNE (1013,2 hPa): nível de voo|m-sky-altset
+reg-alt|Regulamentos|Relação entre QNH e nível de transição|Quanto maior o QNH, menor o nível de transição|m-aip-enr17
+reg-alt|Regulamentos|Quando ajustar 1013,2 hPa na subida?|Ao passar pela altitude de transição|m-aip-enr17
+reg-alt|Regulamentos|Quando ajustar o QNH na descida?|Ao passar pelo nível de transição, ou quando o controle determinar|m-aip-enr17
+reg-ssr|Transponder|7500|Interferência ilícita|m-ica10037
+reg-ssr|Transponder|7600|Falha de comunicações|m-ica10037
+reg-ssr|Transponder|7700|Emergência|m-ica10037
+reg-ssr|Regulamentos|MINIMUM FUEL|Aviso de que qualquer mudança na autorização pode levar a pouso abaixo da reserva final. Não é emergência (RBAC 121.648)|m-rbac121pdf
+reg-ssr|Regulamentos|MAYDAY FUEL|Emergência: o combustível previsto no pouso é inferior à reserva final (RBAC 121.648)|m-rbac121pdf
+reg-ssr|Definições|MAYDAY e PAN PAN|Socorro (perigo grave e iminente) e urgência (sem necessidade de auxílio imediato)|m-mca10016
+reg-sinais|Sinais luminosos|Verde contínuo|Em voo: livre pouso. No solo: livre decolagem|m-ica10012
+reg-sinais|Sinais luminosos|Verde intermitente|Em voo: regresse para pousar. No solo: livre táxi|m-ica10012
+reg-sinais|Sinais luminosos|Vermelho contínuo|Em voo: dê passagem e continue no circuito. No solo: pare|m-ica10012
+reg-sinais|Sinais luminosos|Vermelho intermitente|Em voo: aeródromo impraticável, não pouse. No solo: afaste-se da área de pouso em uso|m-ica10012
+reg-sinais|Sinais luminosos|Branco intermitente|Em voo: pouse neste aeródromo e dirija-se ao pátio. No solo: regresse ao ponto de partida|m-ica10012
+reg-sinais|Definições|Luzes de navegação|Vermelha na asa esquerda, verde na direita e branca na cauda|m-ica10012
+reg-ad|Regulamentos|Barras de parada: a partir de que RVR?|Operações abaixo de RVR 350 m|m-aip-ad11
+reg-ad|Regulamentos|Barra de parada acesa|Nunca cruzar, mesmo com autorização verbal|m-rbac154
+reg-ad|Definições|PAPI na trajetória correta|Duas luzes vermelhas e duas brancas|m-rbac154
+reg-ad|Definições|Luzes de pista de táxi|Borda azul e eixo verde|m-rbac154
+reg-com|Siglas|Partes da AIP|GEN, ENR e AD|m-aip-enr14
+reg-com|Siglas|AIRAC|Sistema de datas comuns de vigência, a cada 28 dias|m-aip-enr17
+prf-vel|Performance|V1|Velocidade máxima para iniciar a parada e mínima para prosseguir após falha do motor crítico|m-ecfr25b
+prf-vel|Performance|Limites da V1|VMCG ≤ V1 ≤ VR, e V1 ≤ VMBE|m-ecfr25b
+prf-vel|Performance|V2|Velocidade de segurança de decolagem, atingida a 35 ft com um motor inoperante|m-ecfr25b
+prf-vel|Performance|VREF mínima|1,23 VSR0. Em bancos antigos, 1,3 Vs|m-ecfr25b
+prf-vel|Performance|VMCG|Velocidade mínima de controle no solo com motor crítico inoperante, só com comandos aerodinâmicos|m-ecfr25b
+prf-pista|Fórmulas|TODA|TORA + clearway|m-rbac154
+prf-pista|Fórmulas|ASDA|TORA + stopway|m-rbac154
+prf-pista|Performance|Comprimento máximo da clearway|Metade da TORA|m-rbac154pdf
+prf-pista|Performance|Comprimento real, efetivo e retificado|Real: físico. Efetivo: corrigido para obstáculos. Retificado: efetivo corrigido para vento e declividade|m-resumao
+prf-pista|Performance|Pista balanceada|Distância de decolagem com falha de motor igual à distância de aceleração e parada|m-gtg-perf
+prf-dec|Performance|Gradiente do segundo segmento (bimotor)|2,4% com um motor inoperante|m-ecfr25b
+prf-dec|Performance|Trajetória líquida de decolagem (bimotor)|Trajetória bruta reduzida de 0,8%|m-ecfr25b
+prf-dec|Performance|Altura ao fim da distância de decolagem|35 ft em pista seca; 15 ft em pista molhada|m-ecfr25b
+prf-dec|Performance|Vento no cálculo de decolagem|No máximo 50% da proa e no mínimo 150% da cauda|m-ecfr25b
+prf-sub|Performance|VX e VY|VX: melhor ângulo de subida. VY: melhor razão de subida|m-phak11
+prf-sub|Fórmulas|Gradiente de subida|(empuxo − arrasto) ÷ peso|m-gtg-perf
+prf-pouso|Performance|Landing climb|3,2%, todos os motores, configuração de pouso, na VREF|m-cfr25119
+prf-pouso|Performance|Approach climb (bimotor)|2,1%, um motor inoperante, configuração de aproximação, até 1,4 VSR|m-ecfr25b
+prf-pouso|Fórmulas|Distância de pouso requerida para jatos|Demonstrada ÷ 0,6. Em pista molhada, mais 15% (RBAC 121.195)|m-rbac121pdf
+prf-pouso|Fórmulas|Hidroplanagem dinâmica|V (kt) = 9 × √pressão do pneu (psi)|m-phak11
+peb-def|Peso e balanceamento|Peso zero combustível|Peso básico operacional + carga paga|m-wbh
+peb-def|Peso e balanceamento|Peso de decolagem permitido|O menor entre: máximo de decolagem; máximo de pouso + consumo; máximo zero combustível + combustível de decolagem|m-wbh
+peb-def|Peso e balanceamento|Por que existe o peso máximo zero combustível?|O combustível nas asas alivia a flexão na raiz. Acima do limite, só combustível|m-wbh
+peb-cg|Fórmulas|Centro de gravidade|Momento total ÷ peso total|m-phak10
+peb-cg|Fórmulas|CG em percentual da CMA|(CG − bordo de ataque da CMA) ÷ CMA × 100|m-wbh
+peb-cg|Fórmulas|Deslocamento do CG por transferência de carga|(peso movido × distância) ÷ peso total|m-phak10
+peb-cg|Peso e balanceamento|Efeitos do CG dianteiro|Mais estabilidade, mais arrasto, maior velocidade de estol, comandos pesados|m-wbh
+peb-cg|Peso e balanceamento|Efeitos do CG traseiro|Menos estabilidade, menor arrasto, risco de rotação antecipada e de toque de cauda|m-wbh
+aer-forcas|Aerodinâmica|Ângulo de ataque|Ângulo entre a corda e o vento relativo|m-phak05
+aer-forcas|Aerodinâmica|Sustentação e arrasto em relação ao vento relativo|Sustentação: perpendicular. Arrasto: paralelo, no mesmo sentido|m-phak05
+aer-forcas|Fórmulas|Equação da sustentação|L = ½ × ρ × V² × S × CL|m-phak05
+aer-arrasto|Fórmulas|Fator de carga em curva nivelada|n = 1 ÷ cos da inclinação. A velocidade de estol cresce com √n|m-phak05
+aer-arrasto|Aerodinâmica|Função dos geradores de vórtices|Energizar a camada limite e retardar a separação|m-phak05
+aer-arrasto|Aerodinâmica|Quando a esteira de turbulência é mais forte?|Aeronave pesada, limpa e lenta|m-sky-wake
+aer-estab|Aerodinâmica|Estabilidade longitudinal|Em arfagem, em torno do eixo lateral; depende do estabilizador horizontal e do CG|m-phak05
+aer-estab|Aerodinâmica|Dutch roll|Oscilação acoplada de rolamento e guinada: estabilidade lateral forte e direcional fraca|m-sky-dutch
+aer-estab|Aerodinâmica|Yaw damper|Amortece o Dutch roll aplicando leme contra a guinada|m-ac61107
+aer-mach|Fórmulas|Número de Mach|TAS ÷ velocidade do som local|m-ac61107
+aer-mach|Fórmulas|Velocidade do som em nós|Cerca de 39 × √T, com T em kelvin. Depende só da temperatura|m-ac61107
+aer-mach|Aerodinâmica|Subida com velocidade calibrada constante|TAS e Mach aumentam|m-gtg-perf
+aer-choque|Aerodinâmica|Mach crítico|Menor Mach de voo em que o escoamento local atinge a velocidade do som|m-sky-mcrit
+aer-choque|Aerodinâmica|Mach tuck (tuck under)|Tendência de picar em regime transônico, pelo recuo do centro de pressão. Compensada pelo Mach trim|m-sky-machtuck
+aer-choque|Aerodinâmica|Por que enflechar as asas?|Para aumentar o Mach crítico|m-ac61107
+aer-choque|Fórmulas|Ângulo de Mach|sen μ = 1 ÷ M|m-ac61107
+nav-basica|Fórmulas|Regra do 1 em 60|Erro em graus = desvio ÷ distância percorrida × 60|m-phak16
+nav-basica|Fórmulas|Descida a 3°|3 NM por 1.000 ft; razão de descida ≈ 5 × velocidade no solo|m-ifh
+nav-radio|Fórmulas|QDM|Proa magnética + marcação relativa|m-ifh
+nav-radio|Definições|Radial|Marcação magnética a partir da estação VOR|m-sky-vor
+nav-radio|Definições|O que o DME mede?|A distância inclinada até a estação|m-sky-dme
+nav-ils|Definições|ILS categoria I|Altura de decisão de 200 ft ou mais e RVR de 550 m ou mais|m-sky-ils
+nav-ils|Definições|DA e MDA|DA: decisão, em aproximação com guia vertical. MDA: piso, em aproximação de não precisão|m-sky-ils
+nav-pbn|Definições|Diferença entre RNP e RNAV|A RNP exige monitoramento e alerta de performance a bordo|m-sky-pbn
+nav-pbn|Definições|Satélites para RAIM|Cinco para detectar falha; seis para excluir o satélite|m-ifh
+nav-proc|Regulamentos|Velocidades máximas de espera (AIP Brasil)|230 kt até 14.000 ft; 240 kt até 20.000 ft; 265 kt até 34.000 ft; Mach 0,83 acima|m-aip-enr15
+nav-proc|Definições|Espera padrão|Curvas à direita; 1 minuto até 14.000 ft e 1 minuto e meio acima|m-sky-hold
+nav-proc|Regulamentos|Gradiente padrão de subida em SID|3,3%, salvo valor maior publicado|m-aip-enr15
+nav-rota|Definições|MSA|1.000 ft sobre obstáculos em raio de 25 NM|m-iph4
+sis-motor|Definições|Pitot totalmente obstruído em subida|O velocímetro indica velocidade crescente, como um altímetro|m-phak08
+sis-motor|Regulamentos|Aviso de resolução do TCAS contra instrução do controle|Seguir o aviso de resolução e informar o controle|m-sky-acas
+sis-gelo|Definições|Antigelo e degelo|Antigelo impede a formação. Degelo remove o gelo formado|m-phak07
+sis-121|Regulamentos|Reserva final de combustível (turbina)|30 minutos em espera a 450 m (1.500 ft) sobre o aeródromo, em atmosfera padrão (RBAC 121.645)|m-rbac121pdf
+sis-121|Regulamentos|Combustível de contingência (RBAC 121)|10% do combustível da etapa; 5% com programa de monitoramento; nunca menos que 5 minutos de espera|m-rbac121pdf
+sis-121|Regulamentos|Limite de rota de bimotores sem aprovação ETOPS (RBAC 121)|75 minutos de voo de um aeródromo adequado, com um motor inoperante e ar calmo. Mais de dois motores: 180 minutos|m-rbac121pdf
+sis-121|Regulamentos|Distância máxima da alternativa de decolagem|Bimotores: 1 hora de voo com um motor inoperante. Três ou mais motores: 2 horas|m-rbac121pdf
+sis-crm|Definições|Elementos do TEM|Ameaças, erros e estados indesejados da aeronave|m-sky-tem
+sis-crm|Definições|Tempo de consciência útil no FL350|30 a 60 segundos|m-sky-tuc
+sis-ing|Definições|ROGER, WILCO e UNABLE|Recebido; entendi e cumprirei; não posso cumprir|m-mca10016

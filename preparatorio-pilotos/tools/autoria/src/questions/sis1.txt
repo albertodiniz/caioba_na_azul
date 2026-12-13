@@ -1,0 +1,284 @@
+#Q sis-motor 2 sub=Motores a reação
+E: Em um motor turbofan, a razão de derivação (bypass ratio) é a relação entre:
+A: a massa de ar que passa apenas pelo fan, por fora do núcleo, e a massa de ar que passa pelo núcleo do motor
+B: o empuxo do motor e o peso da aeronave :: Essa é a relação empuxo-peso.
+C: a pressão na saída e na entrada do compressor :: Essa é a razão de compressão.
+D: o fluxo de combustível e o empuxo produzido :: Essa é a base do consumo específico.
+X: Motores de alta derivação aceleram uma grande massa de ar a velocidade moderada. São mais eficientes em regime subsônico alto e mais silenciosos.
+K: Razão de derivação do turbofan
+R: m-afh16 ; jet engine basics
+
+#Q sis-motor 2 sub=Motores a reação
+E: O estol de compressor em um motor a reação é:
+A: a perturbação do escoamento no compressor, com possíveis estampidos, flutuação de rotação e aumento da temperatura dos gases
+B: a parada do motor por falta de combustível :: Isso é apagamento por exaustão de combustível.
+C: o estol aerodinâmico da asa próxima ao motor :: O fenômeno ocorre nas palhetas do compressor.
+D: a operação normal em marcha lenta :: É uma condição anormal.
+X: As palhetas do compressor são aerofólios e podem estolar quando o ângulo de ataque local se torna excessivo: aceleração brusca, escoamento distorcido na entrada, vento cruzado forte ou ingestão de objetos.
+K: Estol de compressor
+R: m-afh16 ; compressor stall
+
+#Q sis-motor 2 sub=Motores a reação
+E: O empuxo disponível de um motor a reação, a partir de certo limite de temperatura:
+A: diminui com o aumento da temperatura externa e da altitude
+B: aumenta com o aumento da temperatura externa :: Ar mais quente é menos denso e reduz o fluxo de massa.
+C: não depende da densidade do ar :: O empuxo depende diretamente do fluxo de massa de ar.
+D: aumenta com a altitude :: Com a altitude a densidade cai, e o empuxo também.
+X: Muitos motores têm empuxo constante até uma temperatura de referência. Acima dela, o empuxo cai para respeitar os limites de temperatura da turbina. Daí a penalidade de peso em dias quentes.
+K: Empuxo, temperatura e altitude
+R: m-gtg-perf ; engine limitations
+
+#Q sis-motor 2 sub=Pressurização
+E: O sistema de pressurização mantém a altitude de cabine controlando principalmente:
+A: a abertura da válvula de saída de fluxo (outflow valve)
+B: a rotação dos motores :: A sangria fornece o ar, mas o controle da pressão é feito pela saída.
+C: a temperatura do ar condicionado :: A temperatura é controlada por outro circuito.
+D: o fluxo de oxigênio das máscaras :: O oxigênio é sistema de emergência.
+X: O ar entra na cabine em vazão aproximadamente constante, e a pressão é regulada pela quantidade que sai. Em cruzeiro, a altitude de cabine costuma ficar em torno de 8.000 ft ou menos.
+K: Controle da pressurização
+R: m-phak07 ; pressurized aircraft
+
+#Q sis-motor 3 sub=Instrumentos e pitot-estático
+E: Em subida, com o tubo de pitot totalmente obstruído por gelo, incluindo o dreno, o velocímetro:
+A: indica velocidade crescente, comportando-se como um altímetro
+B: indica zero :: A indicação cai a zero quando a entrada obstrui e o dreno permanece aberto.
+C: permanece congelado no valor do momento da obstrução, em qualquer fase :: Fica constante apenas em voo nivelado; com variação de altitude a indicação muda.
+D: indica velocidade decrescente :: Esse seria o comportamento em descida.
+X: A pressão total fica aprisionada no pitot. Na subida, a pressão estática diminui, a diferença entre as duas aumenta e a indicação sobe. Reduzir a potência por causa dessa indicação pode levar ao estol.
+K: Bloqueio do tubo de pitot
+R: m-phak08 ; pitot-static blockage
+M: m-sky-pitot
+
+#Q sis-motor 3 sub=Instrumentos e pitot-estático
+E: Com as tomadas estáticas obstruídas durante uma subida:
+A: o altímetro fica parado, o variômetro indica zero e o velocímetro indica menos que a velocidade real
+B: o altímetro indica mais que a altitude real e o velocímetro indica zero :: O altímetro fica parado na altitude do bloqueio.
+C: apenas o velocímetro é afetado :: Os três instrumentos usam pressão estática.
+D: todos os instrumentos indicam corretamente :: O bloqueio afeta os três instrumentos.
+X: A pressão estática aprisionada é maior que a real em altitude. O altímetro fica parado, o variômetro não registra variação e o velocímetro mede uma diferença de pressão menor que a verdadeira.
+K: Bloqueio das tomadas estáticas
+R: m-phak08 ; pitot-static blockage
+
+#Q sis-motor 2 sub=TCAS e TAWS
+E: Ao receber um aviso de resolução (RA) do TCAS que contraria uma instrução do controle de tráfego aéreo, o piloto deve:
+A: seguir o RA e informar o controle assim que possível
+B: seguir a instrução do controle :: O RA tem precedência sobre a instrução ATC.
+C: manter a trajetória até avistar o tráfego :: A manobra deve ser iniciada sem esperar contato visual.
+D: efetuar curva para afastar-se do tráfego :: O RA comanda manobra apenas no plano vertical.
+X: Os avisos de resolução são coordenados entre as aeronaves equipadas. Manobrar em sentido contrário ao RA pode anular a separação que o sistema está criando.
+K: Precedência do RA do TCAS
+R: m-sky-acas ; resposta a avisos de resolução
+
+#Q sis-motor 2 sub=Motores a reação
+E: O ar de sangria (bleed air) dos motores a reação é usado, entre outras funções, para:
+A: pressurização, ar condicionado, antigelo e partida de motores
+B: alimentação dos instrumentos giroscópicos elétricos :: São alimentados eletricamente.
+C: resfriamento do combustível nos tanques :: Não é uma das funções do ar de sangria.
+D: acionamento direto do trem de pouso :: O trem é normalmente acionado pelo sistema hidráulico.
+X: A extração de ar do compressor reduz o empuxo disponível. Por isso as tabelas de performance trazem correções para ar condicionado e antigelo ligados.
+K: Usos do ar de sangria
+R: m-phak07 ; aircraft systems
+
+#Q sis-gelo 2 sub=Sistemas de proteção contra gelo
+E: A diferença entre sistemas antigelo (anti-ice) e degelo (de-ice) é que:
+A: o antigelo impede a formação do gelo e o degelo remove o gelo já formado
+B: o antigelo remove o gelo formado e o degelo impede a formação :: As definições estão invertidas.
+C: o antigelo só funciona no solo :: Sistemas antigelo de motor e de asa operam em voo.
+D: os dois têm a mesma função :: Têm filosofias de operação diferentes.
+X: Sistemas térmicos de bordo de ataque dos jatos são normalmente antigelo. As botas pneumáticas de muitos turboélices são de degelo e atuam em ciclos.
+K: Antigelo e degelo
+R: m-phak07 ; ice protection systems
+
+#Q sis-gelo 2 sub=Sistemas de proteção contra gelo
+E: Na maioria dos jatos comerciais, a proteção antigelo dos bordos de ataque das asas e das entradas de ar dos motores utiliza:
+A: ar quente de sangria dos motores
+B: botas pneumáticas infláveis :: São típicas de turboélices.
+C: fluido anticongelante aplicado em voo :: Não é a solução usual em jatos comerciais.
+D: resistências elétricas em toda a asa :: O aquecimento elétrico é usado em sondas e para-brisas.
+X: Sondas de pitot, tomadas estáticas, sensores de ângulo de ataque e para-brisas são aquecidos eletricamente.
+K: Antigelo térmico por sangria
+R: m-phak07 ; ice protection systems
+M: m-sky-icing
+
+#Q sis-gelo 3 sub=Fluidos de degelo e antigelo
+E: Em relação aos fluidos usados no solo, é correto afirmar que:
+A: os fluidos espessados, tipos II e IV, oferecem tempo de proteção maior que o fluido tipo I
+B: o fluido tipo I oferece o maior tempo de proteção :: É pouco viscoso e protege por pouco tempo.
+C: todos os tipos oferecem o mesmo tempo de proteção :: O tempo varia com o tipo, a concentração e as condições.
+D: os fluidos tipos II e IV destinam-se apenas a turboélices lentos :: Exigem velocidade de rotação alta para escoar e são usados em jatos.
+X: O tipo I é usado sobretudo para degelo. Os tipos II e IV formam uma película que permanece sobre a superfície e se desprende na corrida de decolagem.
+K: Tipos de fluido e tempo de proteção
+R: m-sky-icing ; proteção contra gelo no solo
+
+#Q sis-gelo 2 sub=Fluidos de degelo e antigelo
+E: O tempo de proteção do fluido antigelo (holdover time) começa a ser contado:
+A: no início da aplicação final do fluido antigelo
+B: no término do abastecimento :: Não tem relação com abastecimento.
+C: no início do táxi :: O fluido começa a se degradar desde a aplicação.
+D: na decolagem :: A proteção precisa valer até a decolagem.
+X: O tempo estimado depende do tipo de fluido, da diluição, da temperatura e do tipo de precipitação. Vale o conceito de aeronave limpa: não se decola com gelo, neve ou geada aderidos às superfícies críticas.
+K: Tempo de proteção do fluido
+R: m-phak07 ; ice protection systems
+
+#Q sis-121 2 st=fonte sub=Reservas de combustível
+E: No planejamento de combustível para aviões com motor a turbina, a reserva final corresponde ao combustível para voar:
+A: 30 minutos em velocidade de espera, a 1.500 ft sobre o aeródromo, em condições padrão
+B: 45 minutos em velocidade de cruzeiro :: 45 minutos é o valor associado a aviões com motor convencional.
+C: 10% do tempo total de voo :: Não é a definição de reserva final.
+D: até o aeródromo de alternativa mais distante :: Esse é o combustível de alternativa.
+X: A reserva final é a quantidade que deve permanecer nos tanques no pouso. Para aviões com motores a turbina, o RBAC 121 fixa 30 minutos em espera a 450 m (1.500 ft) sobre a elevação do aeródromo, em atmosfera padrão. Prever pousar com menos que ela exige a declaração de MAYDAY FUEL.
+K: Reserva final de combustível
+R: m-rbac121pdf ; seção 121.645 (Suprimento de combustível)
+
+#Q sis-121 2 st=fonte sub=Planejamento de combustível
+E: O combustível de contingência destina-se a:
+A: compensar fatores imprevistos, como desvios de rota, ventos diferentes do previsto e atrasos
+B: cobrir o voo até o aeródromo de alternativa :: Esse é o combustível de alternativa.
+C: cobrir o táxi antes da decolagem :: Esse é o combustível de táxi.
+D: ser usado apenas em emergência declarada :: A contingência existe para ser usada quando necessário.
+X: O combustível requerido soma táxi, etapa, contingência, alternativa, reserva final e, quando aplicável, combustível adicional. O comandante pode acrescentar combustível discricionário.
+K: Combustível de contingência
+R: m-rbac121pdf ; seção 121.645 (Suprimento de combustível)
+
+#Q sis-121 2 st=fonte sub=Aeródromos alternativos
+E: O combustível para o aeródromo de alternativa de destino deve permitir:
+A: arremeter no destino, subir, voar até a alternativa, descer, aproximar e pousar
+B: apenas o voo de cruzeiro entre destino e alternativa :: Inclui a aproximação perdida e todas as fases até o pouso.
+C: 30 minutos de espera sobre o destino :: Corresponde à reserva final.
+D: retornar ao aeródromo de partida :: Não é a definição de combustível de alternativa.
+X: São exigidas pelo menos duas alternativas de destino quando a previsão para o destino está abaixo dos mínimos ou quando não há informação meteorológica adequada (seção 121.619).
+K: Combustível de alternativa
+R: m-rbac121pdf ; seção 121.645 (Suprimento de combustível)
+
+#Q sis-121 3 st=fonte sub=Aeródromos alternativos
+E: Um aeródromo de alternativa de decolagem deve ser indicado no despacho quando:
+A: as condições meteorológicas no aeródromo de partida estiverem abaixo dos mínimos de pouso aplicáveis
+B: o voo tiver duração superior a 6 horas :: A duração do voo não é o critério.
+C: a aeronave decolar com peso máximo :: O peso não é o critério.
+D: o destino não tiver procedimento ILS :: Esse fator relaciona-se à alternativa de destino.
+X: A alternativa de decolagem também é exigida quando, por qualquer outro motivo, não for possível retornar ao aeródromo de partida. Para bimotores, ela deve estar a até uma hora de voo com um motor inoperante; para aviões com três ou mais motores, a até duas horas.
+K: Alternativa de decolagem
+R: m-rbac121pdf ; seção 121.617 (Aeródromo de alternativa para a decolagem)
+
+#Q sis-121 2 st=fonte sub=Cabine estéril
+E: A regra da cabine estéril determina que, nas fases críticas do voo, a tripulação:
+A: não exerça atividades nem conversas que não sejam essenciais à operação segura da aeronave
+B: mantenha a porta da cabine aberta :: A regra trata de distrações, não da porta.
+C: desligue todos os equipamentos de comunicação :: As comunicações operacionais continuam.
+D: não utilize o piloto automático :: Não há relação com automação.
+X: Consideram-se fases críticas o táxi, a decolagem, o pouso e todas as operações abaixo de 10.000 ft, exceto o voo de cruzeiro. Exemplos de atividades vedadas: chamadas não essenciais à empresa, refeições, conversas alheias ao voo e leitura de material não relacionado à operação.
+K: Cabine estéril
+R: m-rbac121pdf ; seção 121.542 (Obrigações dos tripulantes de voo)
+
+#Q sis-crm 2 sub=CRM
+E: O modelo de gerenciamento de ameaças e erros (TEM) trabalha com três elementos:
+A: ameaças, erros e estados indesejados da aeronave
+B: perigos, riscos e acidentes :: São termos de gerenciamento de segurança, não os elementos do modelo.
+C: piloto, máquina e ambiente :: São elementos de outros modelos de fatores humanos.
+D: planejamento, execução e revisão :: Não são os elementos do modelo.
+X: Ameaças vêm de fora e escapam ao controle da tripulação, como mau tempo ou falhas. Erros são ações ou omissões da tripulação. Mal gerenciados, levam a estados indesejados, como aproximação não estabilizada.
+K: Componentes do TEM
+R: m-sky-tem ; componentes do modelo
+M: m-yt-crm
+
+#Q sis-crm 2 sub=CRM
+E: Os três níveis de consciência situacional são:
+A: percepção dos elementos, compreensão do seu significado e projeção do estado futuro
+B: atenção, memória e reflexo :: Não são os níveis do modelo de consciência situacional.
+C: planejamento, decisão e ação :: Descrevem um ciclo de decisão.
+D: alerta, alarme e emergência :: São níveis de aviso de sistemas.
+X: Perde-se a consciência situacional quando se deixa de perceber uma informação, quando ela é mal interpretada ou quando não se antecipa sua consequência.
+K: Níveis de consciência situacional
+R: m-sky-crm ; habilidades de CRM
+
+#Q sis-crm 2 sub=Fisiologia de voo
+E: A hipóxia causada pela baixa pressão parcial de oxigênio em altitude é chamada de hipóxia:
+A: hipóxica
+B: hipêmica (anêmica) :: Decorre da menor capacidade do sangue de transportar oxigênio, como na intoxicação por monóxido de carbono.
+C: estagnante :: Decorre de circulação sanguínea deficiente, como em manobras com fator de carga elevado.
+D: histotóxica :: Decorre da incapacidade das células de usar o oxigênio, como sob efeito de álcool.
+X: A hipóxia hipóxica é a mais relevante em despressurização. Seus sintomas incluem euforia e perda de julgamento, o que a torna difícil de ser percebida pela própria pessoa.
+K: Tipos de hipóxia
+R: m-sky-hypoxia ; tipos de hipóxia
+
+#Q sis-crm 3 sub=Fisiologia de voo
+E: O tempo de consciência útil após uma despressurização rápida no FL350 é de aproximadamente:
+A: 30 a 60 segundos
+B: 5 a 10 minutos :: Valores dessa ordem correspondem a níveis próximos do FL220.
+C: 20 a 30 minutos :: Corresponde a níveis próximos do FL180.
+D: 3 a 5 segundos :: É muito inferior aos valores de referência para o FL350.
+X: Quanto maior a altitude, menor o tempo. Por isso a primeira ação em uma despressurização é colocar a máscara de oxigênio.
+K: Tempo de consciência útil
+R: m-sky-tuc ; valores de referência
+
+#Q sis-crm 3 sub=Fatores humanos
+E: A ilusão somatogravítica, comum em arremetidas e decolagens noturnas ou sem referências visuais, faz o piloto perceber uma aceleração para a frente como:
+A: aumento da atitude de arfagem, levando-o a baixar o nariz
+B: curva para a esquerda :: Não é ilusão de rolamento.
+C: descida, levando-o a puxar o manche :: A sensação é de cabrar, e a reação errada é picar.
+D: redução de velocidade :: A sensação é de nariz subindo.
+X: Os órgãos do equilíbrio não distinguem aceleração linear de inclinação. A defesa é confiar nos instrumentos.
+K: Ilusão somatogravítica
+R: m-phak17 ; vestibular illusions
+
+#Q sis-crm 2 sub=Fatores humanos
+E: No modelo do queijo suíço, de James Reason, um acidente ocorre quando:
+A: falhas ativas e condições latentes se alinham através das várias camadas de defesa do sistema
+B: um único erro do piloto supera todas as defesas :: O modelo destaca a combinação de falhas em várias camadas.
+C: a aeronave apresenta falha mecânica isolada :: O modelo trata do sistema como um todo.
+D: a tripulação segue os procedimentos padronizados :: Procedimentos são uma das camadas de defesa.
+X: Cada camada de defesa tem falhas, representadas pelos furos. O acidente acontece quando os furos se alinham.
+K: Modelo do queijo suíço
+R: m-sky-tem ; contexto de fatores humanos
+M: m-yt-cenipa
+
+#Q sis-crm 2 sub=CRM
+E: Em CRM, comunicação assertiva significa:
+A: expressar com clareza e respeito informações, dúvidas e discordâncias relevantes para a segurança, independentemente da hierarquia
+B: impor a própria opinião ao restante da tripulação :: Isso é agressividade, não assertividade.
+C: evitar discordar do comandante para preservar o ambiente :: Isso é passividade.
+D: usar apenas fraseologia padrão com o controle :: Trata-se de comunicação interna da tripulação.
+X: Um gradiente de autoridade muito acentuado inibe o copiloto de questionar. A assertividade é o contrapeso.
+K: Assertividade
+R: m-yt-crm5 ; assertividade em CRM
+M: m-sky-crm
+
+#Q sis-ing 1 sub=Fraseologia em inglês
+E: In radiotelephony, which word or phrase indicates that a pilot cannot comply with an ATC instruction or clearance?
+A: UNABLE
+B: WILCO :: WILCO means the message was understood and will be complied with.
+C: ROGER :: ROGER only means the last transmission was received.
+D: NEGATIVE :: NEGATIVE means no or permission not granted; it does not state inability to comply.
+X: UNABLE é a expressão padrão para informar que não é possível cumprir a instrução, normalmente seguida do motivo.
+K: Fraseologia padrão: UNABLE
+R: m-mca10016 ; palavras e expressões padronizadas
+
+#Q sis-ing 1 sub=Fraseologia em inglês
+E: A instrução HOLD SHORT OF RUNWAY 27 significa que a aeronave deve:
+A: parar antes do ponto de espera da pista 27 e não ingressar nela
+B: alinhar na pista 27 e aguardar :: Essa instrução é LINE UP AND WAIT.
+C: cruzar a pista 27 sem demora :: Essa instrução é CROSS RUNWAY 27.
+D: executar espera em voo sobre a pista 27 :: Não se refere a procedimento de espera em voo.
+X: É uma das instruções que devem ser sempre cotejadas na íntegra.
+K: HOLD SHORT
+R: m-mca10016 ; fraseologia de aeródromo
+
+#Q sis-ing 2 sub=Fraseologia em inglês
+E: A palavra ROGER, na fraseologia aeronáutica, significa:
+A: recebi toda a sua última transmissão
+B: sim, afirmativo :: Afirmativo é AFFIRM.
+C: entendi e vou cumprir :: Essa é a expressão WILCO.
+D: repita a mensagem :: Essa é a expressão SAY AGAIN.
+X: ROGER não deve ser usada como resposta a perguntas que exijam sim ou não, nem em substituição ao cotejamento.
+K: ROGER, WILCO e AFFIRM
+R: m-mca10016 ; palavras e expressões padronizadas
+
+#Q sis-ing 2 sub=Vocabulário técnico
+E: Em inglês técnico aeronáutico, os termos tailwind, crosswind e headwind significam, respectivamente:
+A: vento de cauda, vento de través e vento de proa
+B: vento de proa, vento de cauda e vento de través :: A ordem não corresponde aos termos.
+C: vento de través, vento de proa e vento de cauda :: A ordem não corresponde aos termos.
+D: rajada, cortante e calmaria :: Seriam gust, wind shear e calm.
+X: Tail é cauda, cross indica algo transversal e head, a parte dianteira.
+K: Vocabulário de vento
+R: m-mca10016 ; fraseologia em inglês

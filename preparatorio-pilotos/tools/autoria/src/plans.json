@@ -1,0 +1,820 @@
+[
+ {
+  "id": "plano-7",
+  "titulo": "Preparação intensiva de 7 dias",
+  "descricao": "Cerca de 5 horas por dia. Prioriza os assuntos mais frequentes nos relatos: mensagens meteorológicas, regras do ar e performance.",
+  "dias": [
+   {
+    "titulo": "Diagnóstico e base de meteorologia",
+    "assuntos": [
+     "met-atm",
+     "met-umid",
+     "met-pres"
+    ],
+    "questoes": 30,
+    "flashcards": 20,
+    "tempo": 300,
+    "simulado": "sim-azul-1",
+    "metas": [
+     "Medir o ponto de partida com o simulado diagnóstico",
+     "Calcular desvio ISA, altitude pressão e base de nuvens sem consulta",
+     "Definir cavado e crista sem inverter"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Mensagens meteorológicas",
+    "assuntos": [
+     "met-metar",
+     "met-taf",
+     "met-sig",
+     "met-serv"
+    ],
+    "questoes": 45,
+    "flashcards": 25,
+    "tempo": 300,
+    "simulado": null,
+    "metas": [
+     "Decodificar METAR, TAF e SIGMET grupo a grupo",
+     "Diferenciar BECMG, TEMPO, PROB e FM",
+     "Saber quem elabora cada produto, na estrutura antiga e na atual"
+    ]
+   },
+   {
+    "titulo": "Regras do ar, espaço aéreo e altimetria",
+    "assuntos": [
+     "reg-regras",
+     "reg-esp",
+     "reg-vfrifr",
+     "reg-alt",
+     "reg-sinais"
+    ],
+    "questoes": 40,
+    "flashcards": 25,
+    "tempo": 300,
+    "simulado": null,
+    "metas": [
+     "Recitar a tabela de sinais luminosos para voo e solo",
+     "Descrever as classes A, C, D e G",
+     "Explicar a relação entre QNH e nível de transição"
+    ]
+   },
+   {
+    "titulo": "Performance de jatos",
+    "assuntos": [
+     "prf-vel",
+     "prf-pista",
+     "prf-dec",
+     "prf-pouso"
+    ],
+    "questoes": 40,
+    "flashcards": 20,
+    "tempo": 300,
+    "simulado": null,
+    "metas": [
+     "Definir V1, VR, V2 e VREF e seus limites",
+     "Calcular TODA, ASDA e LDA",
+     "Diferenciar landing climb de approach climb"
+    ]
+   },
+   {
+    "titulo": "Alta velocidade, estabilidade e peso e balanceamento",
+    "assuntos": [
+     "aer-forcas",
+     "aer-estab",
+     "aer-mach",
+     "aer-choque",
+     "peb-def",
+     "peb-cg"
+    ],
+    "questoes": 40,
+    "flashcards": 20,
+    "tempo": 300,
+    "simulado": null,
+    "metas": [
+     "Explicar Mach crítico, Mach tuck e Dutch roll",
+     "Calcular número de Mach e CG",
+     "Calcular a carga paga máxima pelos três limites"
+    ]
+   },
+   {
+    "titulo": "Fenômenos adversos, ATS e navegação IFR",
+    "assuntos": [
+     "met-ws",
+     "met-cb",
+     "met-gelo",
+     "reg-fpl",
+     "reg-ats",
+     "nav-radio",
+     "nav-proc"
+    ],
+    "questoes": 40,
+    "flashcards": 20,
+    "tempo": 300,
+    "simulado": "sim-azul-2",
+    "metas": [
+     "Descrever a sequência do microburst",
+     "Conhecer validade do plano de voo e os prazos em transição",
+     "Resolver QDM, radiais e velocidades de espera"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Revisão geral e simulado final",
+    "assuntos": [
+     "reg-ssr",
+     "reg-ad",
+     "sis-121",
+     "sis-crm"
+    ],
+    "questoes": 20,
+    "flashcards": 40,
+    "tempo": 240,
+    "simulado": "sim-azul-3",
+    "metas": [
+     "Zerar o caderno de erros",
+     "Rever as pegadinhas de bancos antigos",
+     "Atingir 80% no simulado final"
+    ],
+    "criterio": "Pelo menos 80% no simulado e nenhuma disciplina abaixo de 70%."
+   }
+  ]
+ },
+ {
+  "id": "plano-15",
+  "titulo": "Preparação intermediária de 15 dias",
+  "descricao": "Cerca de 3 horas por dia. Cobre todas as disciplinas, com um simulado a cada quatro ou cinco dias.",
+  "dias": [
+   {
+    "titulo": "Diagnóstico e atmosfera",
+    "assuntos": [
+     "met-atm",
+     "met-umid"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": "sim-azul-1",
+    "metas": [
+     "Medir o ponto de partida",
+     "Dominar ISA, altitude pressão e base de nuvens"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Estabilidade, pressão e ventos",
+    "assuntos": [
+     "met-estab",
+     "met-pres",
+     "met-vento"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Classificar a estabilidade pelo gradiente térmico",
+     "Definir cavado, crista e os três tipos de vento"
+    ]
+   },
+   {
+    "titulo": "Nuvens, frentes e trovoadas",
+    "assuntos": [
+     "met-nuvens",
+     "met-massas",
+     "met-cb"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Identificar teto e visibilidade predominante",
+     "Descrever frente fria e frente quente"
+    ]
+   },
+   {
+    "titulo": "Windshear, gelo e serviço meteorológico",
+    "assuntos": [
+     "met-ws",
+     "met-gelo",
+     "met-serv"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Descrever o microburst",
+     "Diferenciar gelo claro de escarcha"
+    ]
+   },
+   {
+    "titulo": "METAR e SPECI",
+    "assuntos": [
+     "met-metar"
+    ],
+    "questoes": 20,
+    "flashcards": 20,
+    "tempo": 150,
+    "simulado": null,
+    "metas": [
+     "Decodificar qualquer METAR brasileiro sem consulta"
+    ]
+   },
+   {
+    "titulo": "TAF, SIGMET e SIGWX",
+    "assuntos": [
+     "met-taf",
+     "met-sig"
+    ],
+    "questoes": 25,
+    "flashcards": 20,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Ler o TAF em ordem cronológica",
+     "Decodificar SIGMET e anotações de SIGWX"
+    ]
+   },
+   {
+    "titulo": "Regras do ar e espaço aéreo",
+    "assuntos": [
+     "reg-regras",
+     "reg-esp",
+     "reg-sinais"
+    ],
+    "questoes": 25,
+    "flashcards": 20,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Aplicar o direito de passagem",
+     "Descrever as classes de espaço aéreo"
+    ]
+   },
+   {
+    "titulo": "VFR, IFR e altimetria",
+    "assuntos": [
+     "reg-vfrifr",
+     "reg-alt"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": "sim-azul-2",
+    "metas": [
+     "Memorizar mínimos e níveis de cruzeiro",
+     "Usar a tabela de nível de transição"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "ATS, plano de voo e emergências",
+    "assuntos": [
+     "reg-ats",
+     "reg-fpl",
+     "reg-ssr"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Conhecer separações e responsabilidades na vetoração",
+     "Dominar prazos do plano de voo e códigos de emergência"
+    ]
+   },
+   {
+    "titulo": "Aeroportos, comunicações e velocidades de decolagem",
+    "assuntos": [
+     "reg-ad",
+     "reg-com",
+     "prf-vel"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Conhecer barras de parada e mínimos de decolagem",
+     "Definir as velocidades de decolagem"
+    ]
+   },
+   {
+    "titulo": "Pista e decolagem",
+    "assuntos": [
+     "prf-pista",
+     "prf-dec"
+    ],
+    "questoes": 30,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Calcular distâncias declaradas",
+     "Conhecer segmentos e gradientes"
+    ]
+   },
+   {
+    "titulo": "Subida, cruzeiro, pouso e arremetida",
+    "assuntos": [
+     "prf-sub",
+     "prf-pouso"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Diferenciar landing climb e approach climb",
+     "Calcular distância de pouso requerida"
+    ]
+   },
+   {
+    "titulo": "Peso e balanceamento e teoria de voo",
+    "assuntos": [
+     "peb-def",
+     "peb-cg",
+     "aer-forcas",
+     "aer-arrasto"
+    ],
+    "questoes": 30,
+    "flashcards": 20,
+    "tempo": 210,
+    "simulado": null,
+    "metas": [
+     "Calcular carga paga e CG",
+     "Explicar forças, estol e fator de carga"
+    ]
+   },
+   {
+    "titulo": "Estabilidade e alta velocidade",
+    "assuntos": [
+     "aer-estab",
+     "aer-mach",
+     "aer-choque"
+    ],
+    "questoes": 30,
+    "flashcards": 20,
+    "tempo": 210,
+    "simulado": "sim-azul-3",
+    "metas": [
+     "Explicar Dutch roll, Mach crítico e Mach tuck",
+     "Calcular Mach e TAS"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Navegação IFR, sistemas e revisão final",
+    "assuntos": [
+     "nav-radio",
+     "nav-ils",
+     "nav-proc",
+     "nav-pbn",
+     "sis-motor",
+     "sis-121",
+     "sis-crm"
+    ],
+    "questoes": 35,
+    "flashcards": 40,
+    "tempo": 240,
+    "simulado": "sim-azul-4",
+    "metas": [
+     "Fechar as lacunas de navegação e sistemas",
+     "Zerar o caderno de erros"
+    ],
+    "criterio": "Pelo menos 80% no simulado final."
+   }
+  ]
+ },
+ {
+  "id": "plano-30",
+  "titulo": "Preparação completa de 30 dias",
+  "descricao": "Cerca de 2 horas por dia. Um assunto por dia, com revisões espaçadas e quatro simulados.",
+  "dias": [
+   {
+    "titulo": "Diagnóstico inicial",
+    "assuntos": [
+     "met-atm"
+    ],
+    "questoes": 15,
+    "flashcards": 10,
+    "tempo": 150,
+    "simulado": "sim-azul-1",
+    "metas": [
+     "Medir o ponto de partida",
+     "Rever a atmosfera padrão"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Umidade e base de nuvens",
+    "assuntos": [
+     "met-umid"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Calcular base de nuvens e ponto de orvalho"
+    ]
+   },
+   {
+    "titulo": "Processos adiabáticos e estabilidade",
+    "assuntos": [
+     "met-estab"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Classificar a estabilidade"
+    ]
+   },
+   {
+    "titulo": "Sistemas de pressão",
+    "assuntos": [
+     "met-pres"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Definir cavado, crista, alta e baixa"
+    ]
+   },
+   {
+    "titulo": "Ventos e circulação",
+    "assuntos": [
+     "met-vento"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Diferenciar os tipos de vento"
+    ]
+   },
+   {
+    "titulo": "Nuvens, nevoeiro e visibilidade",
+    "assuntos": [
+     "met-nuvens"
+    ],
+    "questoes": 14,
+    "flashcards": 10,
+    "tempo": 100,
+    "simulado": null,
+    "metas": [
+     "Identificar teto, RVR e visibilidade predominante"
+    ]
+   },
+   {
+    "titulo": "Massas de ar, frentes e trovoadas",
+    "assuntos": [
+     "met-massas",
+     "met-cb"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Descrever frentes e estágios da trovoada"
+    ]
+   },
+   {
+    "titulo": "Windshear e gelo",
+    "assuntos": [
+     "met-ws",
+     "met-gelo"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Descrever o microburst e os tipos de gelo"
+    ]
+   },
+   {
+    "titulo": "METAR e SPECI",
+    "assuntos": [
+     "met-metar"
+    ],
+    "questoes": 20,
+    "flashcards": 20,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Decodificar METAR e SPECI"
+    ]
+   },
+   {
+    "titulo": "TAF",
+    "assuntos": [
+     "met-taf"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Ler o TAF em ordem cronológica"
+    ]
+   },
+   {
+    "titulo": "SIGMET, SIGWX e serviço meteorológico",
+    "assuntos": [
+     "met-sig",
+     "met-serv"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": "sim-azul-2",
+    "metas": [
+     "Decodificar SIGMET",
+     "Saber quem elabora cada produto"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Regras do ar e sinais luminosos",
+    "assuntos": [
+     "reg-regras",
+     "reg-sinais"
+    ],
+    "questoes": 18,
+    "flashcards": 20,
+    "tempo": 110,
+    "simulado": null,
+    "metas": [
+     "Aplicar o direito de passagem",
+     "Recitar a tabela de sinais"
+    ]
+   },
+   {
+    "titulo": "Espaço aéreo",
+    "assuntos": [
+     "reg-esp"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Descrever as classes A a G"
+    ]
+   },
+   {
+    "titulo": "Regras VFR e IFR",
+    "assuntos": [
+     "reg-vfrifr"
+    ],
+    "questoes": 14,
+    "flashcards": 10,
+    "tempo": 100,
+    "simulado": null,
+    "metas": [
+     "Memorizar mínimos, alturas e níveis"
+    ]
+   },
+   {
+    "titulo": "Altimetria",
+    "assuntos": [
+     "reg-alt"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Usar a tabela de nível de transição"
+    ]
+   },
+   {
+    "titulo": "ATS e separações",
+    "assuntos": [
+     "reg-ats"
+    ],
+    "questoes": 14,
+    "flashcards": 10,
+    "tempo": 100,
+    "simulado": null,
+    "metas": [
+     "Conhecer serviços, separações e vetoração"
+    ]
+   },
+   {
+    "titulo": "Plano de voo e emergências",
+    "assuntos": [
+     "reg-fpl",
+     "reg-ssr"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Dominar prazos do plano de voo e códigos especiais"
+    ]
+   },
+   {
+    "titulo": "Aeroportos e comunicações",
+    "assuntos": [
+     "reg-ad",
+     "reg-com"
+    ],
+    "questoes": 16,
+    "flashcards": 15,
+    "tempo": 110,
+    "simulado": null,
+    "metas": [
+     "Conhecer barras de parada, luzes e cotejamento"
+    ]
+   },
+   {
+    "titulo": "Velocidades de decolagem",
+    "assuntos": [
+     "prf-vel"
+    ],
+    "questoes": 15,
+    "flashcards": 10,
+    "tempo": 100,
+    "simulado": "sim-azul-3",
+    "metas": [
+     "Definir V1, VR, V2, VREF e VSR"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "Distâncias declaradas",
+    "assuntos": [
+     "prf-pista"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "tempo": 100,
+    "simulado": null,
+    "metas": [
+     "Calcular TORA, TODA, ASDA e LDA"
+    ]
+   },
+   {
+    "titulo": "Performance de decolagem",
+    "assuntos": [
+     "prf-dec"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "tempo": 110,
+    "simulado": null,
+    "metas": [
+     "Conhecer segmentos, gradientes e fatores"
+    ]
+   },
+   {
+    "titulo": "Subida, cruzeiro, pouso e arremetida",
+    "assuntos": [
+     "prf-sub",
+     "prf-pouso"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Diferenciar landing climb e approach climb"
+    ]
+   },
+   {
+    "titulo": "Peso e balanceamento",
+    "assuntos": [
+     "peb-def",
+     "peb-cg"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Calcular carga paga e CG"
+    ]
+   },
+   {
+    "titulo": "Forças, arrasto e estol",
+    "assuntos": [
+     "aer-forcas",
+     "aer-arrasto"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "tempo": 110,
+    "simulado": null,
+    "metas": [
+     "Explicar forças, camada limite e fator de carga"
+    ]
+   },
+   {
+    "titulo": "Estabilidade e Dutch roll",
+    "assuntos": [
+     "aer-estab"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "tempo": 90,
+    "simulado": null,
+    "metas": [
+     "Explicar estabilidade e Dutch roll"
+    ]
+   },
+   {
+    "titulo": "Mach e alta velocidade",
+    "assuntos": [
+     "aer-mach",
+     "aer-choque"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "tempo": 120,
+    "simulado": null,
+    "metas": [
+     "Explicar Mach crítico e Mach tuck",
+     "Calcular Mach e TAS"
+    ]
+   },
+   {
+    "titulo": "Auxílios-rádio e cálculos de navegação",
+    "assuntos": [
+     "nav-basica",
+     "nav-radio"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "tempo": 110,
+    "simulado": "sim-azul-4",
+    "metas": [
+     "Resolver QDM, radiais e cálculos mentais"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "titulo": "ILS, PBN e procedimentos IFR",
+    "assuntos": [
+     "nav-ils",
+     "nav-pbn",
+     "nav-proc",
+     "nav-rota"
+    ],
+    "questoes": 24,
+    "flashcards": 15,
+    "tempo": 140,
+    "simulado": null,
+    "metas": [
+     "Diferenciar DA e MDA",
+     "Conhecer a espera e os segmentos"
+    ]
+   },
+   {
+    "titulo": "Sistemas, RBAC 121, CRM e inglês",
+    "assuntos": [
+     "sis-motor",
+     "sis-gelo",
+     "sis-121",
+     "sis-crm",
+     "sis-ing"
+    ],
+    "questoes": 26,
+    "flashcards": 15,
+    "tempo": 150,
+    "simulado": null,
+    "metas": [
+     "Conhecer combustível, alternativas e fatores humanos"
+    ]
+   },
+   {
+    "titulo": "Revisão final",
+    "assuntos": [
+     "met-metar",
+     "met-taf",
+     "prf-pista",
+     "reg-alt"
+    ],
+    "questoes": 20,
+    "flashcards": 40,
+    "tempo": 180,
+    "simulado": null,
+    "metas": [
+     "Zerar o caderno de erros",
+     "Refazer um simulado e atingir 80%"
+    ],
+    "criterio": "Pelo menos 80% em um simulado refeito e nenhuma disciplina abaixo de 70%."
+   }
+  ]
+ }
+]
