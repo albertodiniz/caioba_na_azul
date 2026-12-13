@@ -1,0 +1,132 @@
+#Q sis-motor 2 sub=Motores a reação
+E: Na partida de um motor a turbina, a partida quente (hot start) caracteriza-se por:
+A: temperatura dos gases de escapamento acima do limite durante a partida
+B: motor que acende, mas não acelera até a marcha lenta :: Essa é a partida estagnada (hung start).
+C: ausência de ignição do combustível :: Sem ignição não há aumento de temperatura.
+D: pressão de óleo acima do limite :: O parâmetro que define a partida quente é a temperatura dos gases.
+X: A partida quente ocorre quando há combustível demais para o fluxo de ar disponível. A partida estagnada ocorre quando o motor acende, mas a rotação fica abaixo da marcha lenta. Nos dois casos a partida deve ser interrompida conforme o manual.
+K: Partida quente e partida estagnada
+R: m-phak07 ; turbine engines – hot/hung start
+
+#Q sis-motor 2 sub=Motores a reação
+E: A razão de pressão do motor (EPR), usada em alguns motores para ajustar o empuxo, é a relação entre:
+A: a pressão na descarga da turbina e a pressão na entrada do compressor
+B: as rotações N1 e N2 :: São indicações de rotação dos conjuntos do motor.
+C: o fluxo de ar derivado e o fluxo de ar que passa pelo núcleo :: Essa é a razão de derivação.
+D: o consumo de combustível e o empuxo :: Essa relação é o consumo específico.
+X: Em motores sem indicação de EPR, o empuxo é ajustado pela rotação do fan, a N1. A temperatura dos gases de escapamento é o principal parâmetro de limitação.
+K: EPR e N1
+R: m-phak07 ; turbine engine instruments – engine pressure ratio
+
+#Q sis-motor 2 sub=Motores a reação
+E: Os reversores de empuxo de um avião a jato:
+A: redirecionam o fluxo do motor para a frente e são mais eficazes em alta velocidade, logo após o toque
+B: invertem o sentido de rotação do motor :: O motor continua girando no mesmo sentido.
+C: são mais eficazes em baixa velocidade, no fim da corrida :: A eficácia cai com a velocidade, e o uso em baixa velocidade favorece a ingestão de detritos.
+D: substituem os freios de roda em qualquer condição :: São complemento dos freios e dos spoilers.
+X: Nos turbofans de alta derivação, o reversor desvia principalmente o ar do fan. Como a força de reversão depende da velocidade, o acionamento deve ocorrer logo após o toque.
+K: Reversores de empuxo
+R: m-afh16 ; thrust reversers
+
+#Q sis-motor 2 sub=TCAS e TAWS
+E: A principal evolução do TAWS (ou EGPWS) em relação ao GPWS original é:
+A: a função preditiva, que compara a posição da aeronave com um banco de dados de terreno e alerta com antecedência
+B: a medição da altura apenas por rádio-altímetro :: Esse é o princípio do sistema original.
+C: a substituição do sistema anticolisão entre aeronaves :: Os dois sistemas têm funções diferentes e coexistem.
+D: o funcionamento restrito à fase de cruzeiro :: O sistema é mais importante em aproximação e saída.
+X: O sistema original só reagia ao terreno diretamente abaixo da aeronave. A função preditiva enxerga o terreno à frente, o que dá mais tempo de reação. Ao aviso de terreno, a resposta é a manobra de escape imediata.
+K: TAWS e função preditiva
+R: m-sky-taws ; evolução do GPWS para o TAWS
+
+#Q sis-gelo 2 sub=Sistemas de proteção contra gelo
+E: As botas pneumáticas, comuns nos bordos de ataque de aviões turboélice:
+A: inflam ciclicamente para quebrar o gelo já acumulado
+B: aquecem o bordo de ataque continuamente com ar de sangria :: Essa é a proteção térmica, típica dos jatos.
+C: expelem fluido anticongelante pelo bordo de ataque :: Esse é o sistema de fluido.
+D: impedem a formação de gelo por aquecimento elétrico :: As botas atuam mecanicamente, depois que o gelo se forma.
+X: As botas são um sistema de degelo: removem o gelo depois de formado. O piloto deve seguir o manual da aeronave quanto ao momento de acionamento.
+K: Botas pneumáticas
+R: m-phak07 ; ice protection systems
+
+#Q sis-gelo 1 sub=Sistemas de proteção contra gelo
+E: Em geral, a proteção contra gelo dos tubos de pitot, das tomadas estáticas, dos sensores de ângulo de ataque e dos para-brisas é feita por:
+A: aquecimento elétrico
+B: ar de sangria dos motores :: O ar de sangria é usado em asas e entradas de ar dos motores.
+C: botas pneumáticas :: As botas são usadas em bordos de ataque.
+D: fluido aplicado no solo :: O fluido de solo protege as superfícies apenas até a decolagem.
+X: A falha do aquecimento das sondas em condições de gelo pode causar indicações errôneas de velocidade e de altitude.
+K: Aquecimento elétrico de sondas
+R: m-phak07 ; ice protection systems
+M: m-sky-pitot
+
+#Q sis-121 2 sub=Despacho operacional
+E: A lista de equipamentos mínimos (MEL) de um operador aéreo:
+A: define com quais itens inoperantes, e sob quais condições, a aeronave pode ser despachada
+B: relaciona os equipamentos de emergência da cabine de passageiros :: Não é essa a finalidade do documento.
+C: é a lista de verificação usada antes da partida dos motores :: A lista de verificação é outro documento.
+D: autoriza o voo com qualquer item inoperante, a critério do piloto :: Só os itens previstos, nas condições previstas, podem estar inoperantes.
+X: O RBAC 121 exige que o operador mantenha, em seu sistema de manuais, uma MEL aprovada pela ANAC para cada tipo de avião que tenha lista mestra (MMEL) publicada. O despacho com item inoperante depende de cumprir os procedimentos associados ao item.
+K: Lista de equipamentos mínimos
+R: m-rbac121pdf ; seção 121.628 (Instrumentos e equipamentos inoperantes)
+
+#Q sis-121 3 st=fonte sub=Despacho operacional
+E: Pelo RBAC 121, sem aprovação específica para operações prolongadas (ETOPS), um avião bimotor com motores a turbina não pode ser operado em rota que contenha ponto distante de um aeródromo adequado mais de:
+A: 75 minutos de voo, em velocidade de cruzeiro com um motor inoperante, em condições padrão e ar calmo
+B: 60 minutos de voo :: É o valor de outras regulamentações, como a dos Estados Unidos; o RBAC 121 adota 75 minutos.
+C: 120 minutos de voo :: Valores maiores dependem de aprovação específica.
+D: 180 minutos de voo :: É o limite aplicável, na mesma seção, a aviões com mais de dois motores.
+X: A regra limita a exposição a um longo desvio com um só motor. Acima de 75 minutos, o operador precisa de aprovação ETOPS e de autorização em suas especificações operativas. Para aviões com mais de dois motores, o limite da seção é de 180 minutos.
+K: Limite de 75 minutos para bimotores
+P: Bancos de questões baseados na regra norte-americana trazem 60 minutos. No RBAC 121, o valor é 75 minutos.
+R: m-rbac121pdf ; seção 121.161 (Limitações dos aviões. Tipo de rota)
+
+#Q sis-121 3 st=fonte sub=Planejamento de combustível
+E: Pelo RBAC 121, o combustível de contingência corresponde, como regra geral, a:
+A: 10% do combustível previsto para a etapa, podendo ser reduzido a 5% com programa de monitoramento de consumo, e nunca menos que o necessário para 5 minutos de espera
+B: 30 minutos em espera a 1.500 ft sobre o aeródromo :: Essa é a reserva final dos aviões a turbina.
+C: 45 minutos em regime de cruzeiro :: Não é o critério do combustível de contingência.
+D: 3% do combustível da etapa, sem valor mínimo :: O regulamento prevê 10%, redutível a 5%, com valor mínimo.
+X: A contingência cobre fatores imprevistos entre a decolagem e o destino. O percentual incide sobre o combustível da etapa, e existe um piso equivalente a 5 minutos de espera.
+K: Percentual do combustível de contingência
+P: O valor de 5% só vale para o operador com programa de monitoramento de consumo. A regra geral é 10%.
+R: m-rbac121pdf ; seção 121.645 (Suprimento de combustível)
+
+#Q sis-crm 2 sub=Fisiologia de voo
+E: Formigamento nas extremidades, tontura e espasmos musculares, após um período de respiração rápida provocada por ansiedade, com altitude de cabine normal, sugerem:
+A: hiperventilação
+B: hipóxia por falta de pressurização :: A altitude de cabine está normal.
+C: doença descompressiva :: Está ligada à formação de bolhas de nitrogênio após queda de pressão.
+D: intoxicação por monóxido de carbono :: Seus sintomas típicos são dor de cabeça, náusea e sonolência.
+X: A respiração excessiva elimina dióxido de carbono em demasia. O tratamento é reduzir conscientemente o ritmo respiratório. Como os sintomas se parecem com os da hipóxia, em altitude trata-se primeiro como hipóxia, com oxigênio.
+K: Hiperventilação
+R: m-phak17 ; hyperventilation
+
+#Q sis-crm 2 sub=Fatores humanos
+E: O pensamento "isso não vai acontecer comigo" expressa a atitude perigosa de:
+A: invulnerabilidade
+B: antiautoridade :: Corresponde a "ninguém me diz o que fazer".
+C: impulsividade :: Corresponde a "faça alguma coisa, depressa".
+D: resignação :: Corresponde a "de que adianta?".
+X: As cinco atitudes perigosas são antiautoridade, impulsividade, invulnerabilidade, exibicionismo e resignação. O antídoto para a invulnerabilidade é lembrar que pode acontecer com qualquer um.
+K: Atitudes perigosas
+R: m-phak02 ; hazardous attitudes
+
+#Q sis-ing 1 sub=Fraseologia em inglês
+E: In radiotelephony, the word STANDBY means:
+A: wait and I will call you
+B: permission for the proposed action is granted :: That is the meaning of APPROVED.
+C: repeat all, or the specified part, of your last transmission :: That is the meaning of SAY AGAIN.
+D: continue with the approach :: STANDBY is not a clearance of any kind.
+X: STANDBY pede que a estação aguarde a próxima chamada. Não é autorização nem negativa: o piloto não deve presumir que o pedido foi aprovado.
+K: Significado de STANDBY
+R: m-mca10016 ; palavras e expressões padronizadas
+
+#Q sis-ing 2 sub=Fraseologia em inglês
+E: A instrução LINE UP AND WAIT significa que a aeronave deve:
+A: entrar na pista, alinhar e aguardar a autorização de decolagem
+B: aguardar no ponto de espera, fora da pista :: Essa instrução seria HOLD SHORT.
+C: decolar imediatamente :: A decolagem depende da autorização CLEARED FOR TAKE-OFF.
+D: livrar a pista pela primeira saída :: Essa instrução seria VACATE RUNWAY.
+X: A instrução autoriza apenas o ingresso e o alinhamento na pista. A decolagem só começa depois da autorização expressa.
+K: LINE UP AND WAIT
+R: m-mca10016 ; fraseologia de aeródromo

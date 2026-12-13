@@ -1,0 +1,260 @@
+#M prf-vel | Velocidades de decolagem e de referência
+intro: As velocidades de decolagem são definidas na certificação e amarradas umas às outras por margens. Saber o que cada uma garante e o que a limita resolve a maioria das questões.
+def: VMCG = velocidade mínima de controle no solo com o motor crítico inoperante, só com comandos aerodinâmicos ;; VMCA = velocidade mínima de controle no ar com o motor crítico inoperante e até 5° de inclinação para o motor bom ;; VEF = velocidade em que se assume a falha do motor crítico ;; V1 = velocidade de decisão ;; VR = velocidade de rotação ;; VLOF = velocidade em que a aeronave deixa o solo ;; V2 = velocidade de segurança de decolagem ;; VMBE = velocidade máxima de energia de frenagem ;; VSR = velocidade de estol de referência, a 1 g ;; VREF = velocidade de referência de pouso, de no mínimo 1,23 VSR0
+exp: V1 é a velocidade máxima em que a primeira ação de parada deve estar iniciada para parar na distância disponível, e a mínima em que a decolagem pode prosseguir após a falha do motor. Fica entre a VMCG e a VR, e não pode exceder a VMBE. ¶ A VR não pode ser menor que 1,05 VMCA e deve permitir atingir a V2 a 35 ft com um motor inoperante. A V2 mínima é de 1,13 VSR nos bimotores e de 1,10 VMCA. ¶ A VSR substituiu a antiga velocidade de estol mínima, medida com menos de 1 g. Como a VSR é maior, os fatores diminuíram: 1,2 Vs passou a 1,13 VSR e 1,3 Vs passou a 1,23 VSR, com a mesma margem real.
+rel: prf-pista, prf-dec, prf-pouso, aer-arrasto
+form: VMCG ≤ VEF < V1 ≤ VR ;; V1 ≤ VMBE ;; VR ≥ 1,05 VMCA ;; V2 ≥ 1,13 VSR e ≥ 1,10 VMCA ;; VREF ≥ 1,23 VSR0
+apl: V1 maior alonga a parada e encurta a continuação. O despacho escolhe a V1 dentro da faixa permitida para obter o maior peso.
+err: Tratar V1 como o instante de decidir: nela, a ação de parada já deve ter começado. ;; Usar 1,3 como fator atual da VREF.
+peg: Fatores antigos (1,2 Vs e 1,3 Vs) ao lado dos atuais. ;; VMCG demonstrada com uso do comando da roda do nariz.
+res: VMCG ≤ V1 ≤ VR, e V1 ≤ VMBE. ;; V2: segurança com motor inoperante, a 35 ft. ;; VREF ≥ 1,23 VSR0 (antigo 1,3 Vs). ;; VSR é a velocidade de estol a 1 g.
+
+#M prf-pista | Distâncias declaradas e comprimentos de pista
+intro: A pista oferecida ao piloto não é só o asfalto. Stopway e clearway acrescentam distâncias com usos diferentes, e três dos relatos dos candidatos tratam disso.
+def: TORA = distância disponível para a corrida de decolagem ;; TODA = TORA mais a clearway ;; ASDA = TORA mais a stopway ;; LDA = distância disponível para pouso ;; Stopway = área além da pista, capaz de suportar a aeronave em uma decolagem interrompida ;; Clearway = área livre de obstáculos além da pista, sobre a qual a aeronave pode fazer parte da subida inicial ;; Pista balanceada = condição em que a distância de decolagem iguala a de aceleração e parada
+exp: A stopway serve só para parar. Aumenta a ASDA e, por consequência, pode permitir V1 e peso maiores. A clearway serve só para voar sobre ela. Aumenta a TODA e, pelo RBAC 154, não pode exceder metade da TORA. ¶ A cabeceira deslocada reduz a LDA naquele sentido, mas não a TORA. ¶ As apostilas brasileiras usam ainda uma cadeia própria: comprimento real, o físico; comprimento efetivo, o real corrigido para obstáculos; e comprimento retificado, o efetivo corrigido para vento e declividade.
+rel: prf-vel, prf-dec, prf-pouso, reg-ad
+form: TODA = TORA + clearway ;; ASDA = TORA + stopway ;; Clearway ≤ 0,5 × TORA ;; LDA = pista − cabeceira deslocada
+ex: TORA de 2.500 m, stopway de 200 m e clearway de 400 m: TODA de 2.900 m e ASDA de 2.700 m.
+diag: pista
+apl: As distâncias declaradas constam da publicação do aeródromo e alimentam os cálculos de peso máximo de decolagem.
+err: Somar a stopway à TODA. ;; Dizer que a clearway pode ter o comprimento da pista.
+peg: Pergunta sobre o que a stopway aumenta com V1 entre as alternativas: a V1 pode aumentar, mas a definição direta é a ASDA. ;; Limite de 0,25 no lugar de 0,5 para a clearway.
+res: Stopway entra na ASDA. Clearway entra na TODA. ;; Clearway até metade da TORA. ;; Real, efetivo (obstáculos) e retificado (vento e declividade). ;; Pista balanceada: distância de decolagem igual à de aceleração e parada.
+
+#M prf-dec | Performance de decolagem
+intro: A decolagem de um jato é calculada supondo a falha do motor crítico no pior momento. Daí vêm as distâncias, os segmentos de subida e os limites de peso.
+def: Distância de decolagem = até 35 ft de altura (15 ft em pista molhada) ;; Distância de aceleração e parada = acelerar até a V1 e parar ;; Primeiro segmento = dos 35 ft até o recolhimento do trem ;; Segundo segmento = do trem recolhido até pelo menos 400 ft, à V2 ;; Terceiro segmento = aceleração e recolhimento dos flapes ;; Segmento final = configuração limpa até 1.500 ft ;; Trajetória líquida = trajetória bruta reduzida por uma margem regulamentar
+exp: Em pista seca, a distância de decolagem é a maior entre a distância com motor inoperante até 35 ft e 115% da distância com todos os motores. ¶ Gradientes mínimos dos bimotores com um motor inoperante: positivo no primeiro segmento, 2,4% no segundo e 1,2% no final. Trimotores: 0,3%, 2,7% e 1,5%. Quadrimotores: 0,5%, 3,0% e 1,7%. A trajetória líquida reduz a bruta em 0,8%, 0,9% ou 1,0% e deve livrar os obstáculos por 35 ft. ¶ A distância aumenta com peso, altitude pressão, temperatura, vento de cauda e aclive. No cálculo credita-se no máximo 50% do vento de proa e debita-se no mínimo 150% do vento de cauda. ¶ O peso máximo do dia é o menor entre os limites de estrutura, pista, subida, obstáculos, pneus, freios e peso de pouso no destino mais o consumo.
+rel: prf-vel, prf-pista, prf-sub, met-atm
+form: Líquida = bruta − 0,8% (bimotor) ;; Segundo segmento: 2,4% (bimotor) ;; Vento: 50% da proa, 150% da cauda
+diag: segmentos
+apl: Com sobra de pista e de subida usa-se empuxo reduzido por temperatura assumida, que poupa o motor. Mais flape encurta a corrida e piora a subida.
+err: Confundir 2,4% (segundo segmento) com 2,1% (approach climb) e 3,2% (landing climb). ;; Achar que vento de proa é creditado integralmente.
+peg: Gradiente de SID (3,3%, todos os motores) misturado aos de certificação. ;; 35 ft trocado por 50 ft, que é do pouso.
+res: 35 ft em pista seca, 15 ft em molhada. ;; Segundo segmento do bimotor: 2,4%. ;; Líquida = bruta − 0,8%. ;; 50% da proa e 150% da cauda. ;; O menor limite define o peso.
+
+#M prf-sub | Subida, cruzeiro e driftdown
+intro: Depois da decolagem, a performance passa a ser questão de eficiência e de margens: quanto se sobe, a que custo se voa e o que acontece se um motor falhar em rota.
+def: VX = velocidade de melhor ângulo de subida ;; VY = velocidade de melhor razão de subida ;; Teto absoluto = altitude em que a razão de subida máxima é zero ;; Teto de serviço = altitude com uma razão de subida residual definida ;; Alcance específico = distância percorrida por unidade de combustível ;; MRC e LRC = cruzeiro de máximo alcance e de longo alcance ;; Driftdown = descida gradual após falha de motor acima do teto com motor inoperante
+exp: O gradiente de subida vale, aproximadamente, o excesso de empuxo dividido pelo peso. A razão de subida depende do excesso de potência. O vento não altera a razão de subida, só o ângulo em relação ao solo. ¶ Em cruzeiro, a altitude ótima sobe à medida que o peso diminui, e por isso se sobe em degraus. A LRC aceita perder 1% de alcance específico para ganhar velocidade. O índice de custo pondera custo de tempo e de combustível. ¶ No driftdown usa-se empuxo máximo contínuo e a velocidade de menor ângulo de descida até estabilizar no novo teto. A trajetória líquida deve livrar o terreno com as margens do regulamento de operação.
+rel: prf-dec, aer-mach, aer-choque, sis-121
+form: Gradiente ≈ (empuxo − arrasto) ÷ peso
+apl: Em rotas sobre terreno elevado, o despacho verifica a trajetória de driftdown e define pontos de decisão e rotas de escape.
+err: Usar a VX para subir mais rápido. ;; Achar que a altitude ótima diminui com a redução de peso.
+peg: Teto absoluto (zero) e de serviço (razão residual) trocados. ;; Vento de proa apresentado como fator que aumenta a razão de subida.
+res: VX: ângulo. VY: razão. ;; Gradiente: excesso de empuxo sobre o peso. ;; Altitude ótima sobe com o consumo. ;; LRC: 1% menos alcance, mais velocidade. ;; Driftdown: empuxo máximo contínuo e descida gradual.
+
+#M prf-pouso | Pouso, landing climb, approach climb e arremetida
+intro: Dois relatos dos candidatos tratam das subidas de arremetida exigidas na certificação. São requisitos parecidos no nome e diferentes em tudo o mais.
+def: Landing climb = arremetida com todos os motores, em configuração de pouso ;; Approach climb = arremetida com um motor inoperante, em configuração de aproximação e trem recolhido ;; Distância de pouso demonstrada = de 50 ft sobre a cabeceira, na VREF, até a parada ;; Distância de pouso requerida = distância demonstrada acrescida dos fatores de despacho ;; Hidroplanagem dinâmica = perda de contato do pneu com o pavimento sobre lâmina de água
+exp: Landing climb (14 CFR 25.119, adotado pelo RBAC 25): gradiente de 3,2%, todos os motores, trem baixado e flapes de pouso, com o empuxo disponível 8 segundos após o avanço das manetes, na VREF. ¶ Approach climb (25.121(d)): motor crítico inoperante, flapes de aproximação, trem recolhido, velocidade de até 1,4 VSR e gradiente de 2,1% nos bimotores, 2,4% nos trimotores e 2,7% nos quadrimotores. ¶ Bancos antigos dão 1,3 Vs como velocidade da landing climb. É a redação anterior à VSR, equivalente a 1,23 VSR. ¶ No despacho de jatos, a distância demonstrada deve caber em 60% da pista disponível. Para pista molhada somam-se 15%.
+rel: prf-vel, prf-pista, met-ws, reg-ad
+form: Requerida (seca) = demonstrada ÷ 0,6 ;; Requerida (molhada) = requerida seca × 1,15 ;; Hidroplanagem dinâmica: V (kt) = 9 × √pressão do pneu (psi)
+ex: Demonstrada de 1.200 m: 2.000 m em pista seca e 2.300 m em pista molhada. ;; Pneu com 144 psi: 9 × 12 = 108 kt.
+apl: O peso máximo de pouso pode ser limitado pela approach climb em aeroportos altos e quentes, e pela distância de pouso em pistas curtas ou molhadas.
+err: Trocar as condições de motor entre as duas subidas. ;; Aplicar 60% como multiplicador.
+peg: 1,3 Vs e VREF na mesma questão: a resposta depende da geração do banco. ;; 1,4 VSR, que é teto da approach climb, apresentado como velocidade da landing climb.
+res: Landing climb: 3,2%, todos os motores, pouso, VREF. ;; Approach climb: 2,1%, um motor fora, aproximação, até 1,4 VSR. ;; Pouso de jato: 60% da pista; molhada, mais 15%. ;; Referência de 50 ft sobre a cabeceira.
+
+#M peb-def | Pesos estruturais e operacionais
+intro: O carregamento parte de uma cadeia de pesos e de três limites. O cálculo de carga paga máxima é o exercício típico.
+def: Peso básico operacional (PBO) = aeronave vazia mais tripulação e itens operacionais ;; Carga paga = passageiros, bagagens e carga ;; Peso zero combustível = PBO mais carga paga ;; Peso de decolagem = peso zero combustível mais combustível de decolagem ;; Peso de pouso = peso de decolagem menos o consumo da etapa ;; Peso de táxi = peso de decolagem mais combustível de táxi
+exp: Há três limites máximos principais: zero combustível, decolagem e pouso. O peso máximo zero combustível protege a raiz das asas: o combustível nas asas alivia a flexão, e todo peso acima desse limite precisa ser combustível. ¶ O peso de decolagem permitido é o menor entre: o máximo de decolagem do dia; o máximo de pouso mais o consumo da etapa; e o máximo zero combustível mais o combustível de decolagem. ¶ A carga paga máxima é o peso de decolagem permitido menos o PBO e menos o combustível de decolagem. Etapas curtas costumam ser limitadas pelo peso de pouso; etapas longas, pelo de decolagem.
+rel: peb-cg, prf-dec, sis-121
+form: Peso de decolagem permitido = menor entre (máximo de decolagem), (máximo de pouso + consumo), (máximo zero combustível + combustível de decolagem) ;; Carga paga máxima = peso de decolagem permitido − PBO − combustível de decolagem
+ex: PBO 30.000; zero combustível 40.000; decolagem 52.000; pouso 45.000; combustível 9.000; consumo 6.000. Limites: 52.000, 51.000 e 49.000. Carga paga: 49.000 − 30.000 − 9.000 = 10.000 kg.
+apl: O despacho ajusta combustível e carga para respeitar os três limites e ainda os limites de performance do dia.
+err: Usar só o peso máximo de decolagem. ;; Esquecer de somar o consumo ao peso máximo de pouso.
+peg: Alternativas que correspondem a cada limite tomado isoladamente. ;; Peso de pouso calculado subtraindo todo o combustível.
+res: Zero combustível = PBO + carga paga. ;; Três limites: zero combustível, decolagem e pouso. ;; Vale o menor. ;; Carga paga = permitido − PBO − combustível de decolagem.
+
+#M peb-cg | Centro de gravidade: cálculo, limites e efeitos
+intro: A posição do centro de gravidade define a estabilidade e a controlabilidade em arfagem. A prova cobra o cálculo e os efeitos de um CG dianteiro ou traseiro.
+def: Datum = plano de referência a partir do qual se medem os braços ;; Braço = distância de um item ao datum ;; Momento = peso multiplicado pelo braço ;; CG = momento total dividido pelo peso total ;; CMA = corda média aerodinâmica ;; Limites de CG = posições extremas dianteira e traseira aprovadas
+exp: CG dianteiro: mais estabilidade, comandos mais pesados, maior força de cauda para baixo e, por isso, mais arrasto, mais consumo e velocidade de estol maior. No limite, falta profundor para rodar e arredondar. ¶ CG traseiro: menos estabilidade, comandos leves, menor arrasto e menor velocidade de estol. Além do limite, a aeronave pode rodar sozinha antes da VR, tocar a cauda e ficar incontrolável em arfagem. ¶ O limite dianteiro é definido pela autoridade do profundor. O traseiro, pela estabilidade mínima. O compensador do estabilizador é ajustado para a decolagem conforme o CG calculado.
+rel: peb-def, aer-estab, prf-vel
+form: CG = Σ momentos ÷ Σ pesos ;; %CMA = (CG − bordo de ataque da CMA) ÷ CMA × 100 ;; Deslocamento do CG = (peso movido × distância) ÷ peso total ;; Novo CG = (peso × CG + peso adicionado × braço) ÷ (peso + peso adicionado)
+ex: 2.000 kg a 3,0 m, 400 kg a 2,0 m e 600 kg a 4,0 m: CG = 9.200 ÷ 3.000 = 3,07 m. ;; 500 kg movidos 10 m para trás em 50.000 kg: CG 0,10 m para trás.
+diag: cg
+apl: Um erro de carregamento ou de ajuste do compensador aparece na rotação. Tendência de sair do solo antes da VR indica CG mais traseiro que o calculado.
+err: Fazer média simples dos braços sem ponderar pelos pesos. ;; Atribuir maior velocidade de estol ao CG traseiro.
+peg: Deslocamento da carga apresentado como deslocamento do CG. ;; Efeitos de CG dianteiro e traseiro trocados.
+res: CG = momento total ÷ peso total. ;; Dianteiro: estável, mais arrasto, estol mais alto. ;; Traseiro: menos estável, eficiente, risco de rotação antecipada. ;; Limite dianteiro: profundor. Traseiro: estabilidade.
+
+#M aer-forcas | Forças, vento relativo e sustentação
+intro: As quatro forças e o vento relativo são a base da teoria de voo. As questões costumam depender de uma palavra: direção, sentido ou referência.
+def: Vento relativo = escoamento do ar em relação ao aerofólio, paralelo à trajetória e de sentido oposto ao do deslocamento ;; Ângulo de ataque = ângulo entre a corda e o vento relativo ;; Sustentação = componente da resultante aerodinâmica perpendicular ao vento relativo ;; Arrasto = componente paralela ao vento relativo, no mesmo sentido dele ;; Tração = força propulsiva, aproximadamente oposta ao arrasto ;; Ângulo de incidência = ângulo fixo entre a corda e o eixo longitudinal
+exp: Pelo teorema de Bernoulli, em escoamento subsônico, onde a velocidade aumenta a pressão estática diminui. No extradorso o ar acelera e a pressão cai, o que gera a maior parte da sustentação. No tubo de Venturi, a garganta tem velocidade máxima e pressão mínima. ¶ A sustentação depende da densidade, do quadrado da velocidade, da área e do coeficiente de sustentação, que cresce com o ângulo de ataque até o ângulo crítico. ¶ Em voo reto e nivelado sem aceleração, a sustentação equilibra o peso e a tração equilibra o arrasto. Em subida estabilizada, a tração supera o arrasto para sustentar a componente do peso ao longo da trajetória.
+rel: aer-arrasto, aer-estab, met-atm
+form: L = ½ × ρ × V² × S × CL ;; Pressão total = pressão estática + pressão dinâmica (constante)
+diag: forcas, aoa
+apl: Como a sustentação varia com V², pequenas perdas de velocidade em baixa velocidade exigem grandes aumentos de ângulo de ataque.
+err: Definir a sustentação como força vertical. ;; Medir o ângulo de ataque em relação ao horizonte.
+peg: Mesma direção e mesmo sentido do vento relativo é arrasto; sentido contrário é tração. Foi a questão relatada. ;; Ângulo de ataque confundido com atitude ou incidência.
+res: Vento relativo: paralelo e oposto à trajetória. ;; Sustentação: perpendicular ao vento relativo. ;; Arrasto: paralelo, mesmo sentido. ;; Ângulo de ataque: corda e vento relativo. ;; Sustentação varia com V².
+
+#M aer-arrasto | Camada limite, arrasto, estol e dispositivos
+intro: O comportamento da fina camada de ar junto à asa explica o arrasto, o estol e a função de quase todos os dispositivos instalados sobre ela.
+def: Camada limite = região junto à superfície em que a velocidade do ar vai de zero à do escoamento livre ;; Separação = descolamento do escoamento da superfície ;; Arrasto parasita = de forma, de atrito e de interferência; cresce com V² ;; Arrasto induzido = consequência da sustentação; maior em baixa velocidade ;; Fator de carga = razão entre a sustentação e o peso ;; Ângulo de ataque crítico = ângulo a partir do qual a asa estola
+exp: A camada laminar tem pouco atrito e separa-se com facilidade. A turbulenta tem mais atrito e mais energia, e resiste à separação. Geradores de vórtices energizam a camada limite. ¶ O estol ocorre sempre no mesmo ângulo de ataque. A velocidade de estol varia com o peso, o fator de carga e a configuração. Em curva nivelada, n = 1 ÷ cos da inclinação, e a velocidade de estol cresce com a raiz de n. ¶ Flapes aumentam o coeficiente de sustentação máximo e o arrasto. Slats adiam a separação. Spoilers destroem sustentação. O efeito solo reduz o arrasto induzido. A esteira é mais forte com a aeronave pesada, limpa e lenta.
+rel: aer-forcas, aer-choque, reg-ats, met-gelo
+form: n = 1 ÷ cos φ ;; Vs em curva = Vs × √n ;; Arrasto total mínimo onde induzido = parasita
+ex: Curva de 60°: n = 2; velocidade de estol 41% maior.
+apl: Gelo e contaminação antecipam a separação e reduzem o ângulo de estol. Em jatos, os geradores de vórtices também controlam a separação atrás da onda de choque.
+err: Associar o estol a uma velocidade fixa. ;; Dizer que o arrasto induzido aumenta com a velocidade.
+peg: Fator de carga e multiplicador da velocidade de estol trocados (2 e 1,41). ;; Esteira mais forte atribuída a aeronave com flapes.
+res: Estol: ângulo de ataque crítico. ;; Curva de 60°: 2 g e estol 41% maior. ;; Induzido cai com a velocidade; parasita sobe. ;; Geradores de vórtices retardam a separação. ;; Esteira forte: pesada, limpa e lenta.
+
+#M aer-estab | Estabilidade, Dutch roll e yaw damper
+intro: Estabilidade é a resposta da aeronave a uma perturbação sem ação do piloto. Nos jatos de asa enflechada, o equilíbrio entre estabilidade lateral e direcional produz o Dutch roll.
+def: Estabilidade estática = tendência inicial após a perturbação ;; Estabilidade dinâmica = comportamento ao longo do tempo ;; Equilíbrio estável, instável e indiferente = retorna, afasta-se ou permanece ;; Estabilidade longitudinal = em arfagem, em torno do eixo lateral ;; Estabilidade lateral = em rolamento, em torno do eixo longitudinal ;; Estabilidade direcional = em guinada, em torno do eixo vertical ;; Dutch roll = oscilação acoplada de rolamento e guinada ;; Yaw damper = sistema que amortece oscilações de guinada
+exp: A estabilidade longitudinal vem do estabilizador horizontal e exige o CG à frente do ponto neutro. A lateral vem do diedro, do enflechamento e da posição da asa. A direcional vem da deriva. ¶ Quando a estabilidade lateral é forte em relação à direcional, uma guinada provoca rolamento, que provoca guinada oposta, e a aeronave oscila: é o Dutch roll. É mais evidente em asas enflechadas e em grande altitude, onde o amortecimento é menor. Quando ocorre o contrário, direcional forte e lateral fraca, a tendência é a instabilidade espiral. ¶ O yaw damper mede a razão de guinada e aplica leme contrário. A ação manual com o sistema inoperante varia entre fontes e depende do manual de cada aeronave.
+rel: aer-choque, peb-cg, sis-motor
+diag: dutchroll
+apl: Com o yaw damper inoperante, os manuais costumam limitar altitude e velocidade. A descida para ar mais denso aumenta o amortecimento.
+err: Associar estabilidade longitudinal ao eixo longitudinal. ;; Confundir Dutch roll com instabilidade espiral.
+peg: Pergunta relatada sobre a ação do piloto em Dutch roll: as alternativas não foram lembradas, e as fontes divergem. ;; Mach trim oferecido como solução para o Dutch roll.
+res: Estática: tendência inicial. Dinâmica: evolução no tempo. ;; Longitudinal: eixo lateral, estabilizador, CG. ;; Dutch roll: lateral forte, direcional fraca. ;; Yaw damper amortece o Dutch roll.
+
+#M aer-mach | Número de Mach, velocidade do som e velocidades
+intro: Em jatos, o número de Mach passa a ser o limite que importa em altitude. Tudo parte de uma razão simples e da dependência da velocidade do som com a temperatura.
+def: Número de Mach = velocidade verdadeira dividida pela velocidade do som local ;; Velocidade do som = depende só da temperatura do ar ;; Velocidade calibrada = velocidade indicada corrigida de erros de posição e de instrumento ;; Velocidade verdadeira = velocidade em relação à massa de ar ;; MMO e VMO = limites operacionais de Mach e de velocidade ;; Regime transônico = do Mach crítico até cerca de Mach 1,2
+exp: A velocidade do som vale cerca de 39 vezes a raiz da temperatura absoluta, em nós: 661 kt a 15 °C e cerca de 574 kt a −56,5 °C. ¶ Em subida com velocidade calibrada constante, a velocidade verdadeira e o Mach aumentam. Em subida com Mach constante na troposfera, a velocidade verdadeira e a calibrada diminuem. Por isso os jatos sobem com velocidade indicada constante até a altitude de transição e, dali em diante, com Mach constante. ¶ Em baixa altitude o limite é a VMO; em alta, o MMO. Os efeitos de compressibilidade tornam-se relevantes em números de Mach elevados.
+rel: aer-choque, met-atm, prf-sub
+form: M = TAS ÷ a ;; a (kt) ≈ 39 × √T (K) ;; TAS = M × a
+ex: TAS de 600 e velocidade do som de 800: M = 0,75. ;; Mach 0,80 com a = 580 kt: TAS = 464 kt.
+apl: O mesmo Mach em ar mais frio corresponde a menor velocidade verdadeira. O planejamento de cruzeiro usa o Mach, e o tempo de voo depende da temperatura em rota.
+err: Inverter a razão e obter Mach maior que 1 em voo subsônico. ;; Dizer que a velocidade do som depende da pressão ou da altitude em si.
+peg: Números didáticos sem unidade, como no relato: basta a razão. ;; Subida com velocidade calibrada constante e subida com Mach constante trocadas.
+res: M = TAS ÷ velocidade do som. ;; Velocidade do som depende só da temperatura. ;; Velocidade calibrada constante na subida: TAS e Mach aumentam. ;; Mach constante na subida: TAS e velocidade calibrada diminuem.
+
+#M aer-choque | Mach crítico, ondas de choque e Mach tuck
+intro: Acima do Mach crítico surgem ondas de choque sobre a asa. Delas decorrem o arrasto de onda, o buffet e a tendência de picar que o Mach trim compensa.
+def: Mach crítico = menor Mach de voo em que o escoamento local atinge a velocidade do som ;; Onda de choque normal = perpendicular ao escoamento; atrás dela o fluxo é subsônico ;; Arrasto de onda = arrasto associado às ondas de choque ;; Mach tuck ou tuck under = tendência de picar em regime transônico ;; Mach trim = sistema que compensa automaticamente essa tendência ;; Coffin corner = região em que o buffet de baixa e o de alta velocidade se aproximam ;; Ângulo de Mach = ângulo do cone de perturbação em voo supersônico
+exp: O ar acelera sobre o extradorso e atinge Mach 1 localmente antes de a aeronave chegar lá. Forma-se uma onda de choque, com aumento brusco de pressão e possível separação atrás dela. O arrasto cresce depressa. ¶ Com o avanço da velocidade, o centro de pressão recua e o fluxo descendente sobre a cauda diminui. O nariz tende a baixar, o que aumenta a velocidade e agrava o efeito: é o Mach tuck. O Mach trim atua no compensador em função do Mach. ¶ O enflechamento aumenta o Mach crítico, pois só a componente do escoamento perpendicular ao bordo de ataque conta. Em troca, favorece o estol de ponta, o fluxo transversal e o Dutch roll. Perfis supercríticos também adiam o aumento de arrasto.
+rel: aer-mach, aer-estab, aer-arrasto, prf-sub
+form: sen μ = 1 ÷ M
+ex: Mach 2: sen μ = 0,5, logo μ = 30°.
+diag: choque, machtuck
+apl: Com o Mach trim inoperante, os manuais limitam o Mach. Voar alto demais para o peso estreita a margem entre os dois limites de buffet.
+err: Confundir Mach crítico com MMO. ;; Atribuir ao yaw damper a correção do tuck under.
+peg: Tuck under e Mach tuck são o mesmo fenômeno. ;; Enflechamento apresentado como melhoria das características de estol.
+res: Mach crítico: primeiro ponto sônico local. ;; Onda de choque: arrasto de onda e separação. ;; Mach tuck: centro de pressão recua, nariz baixa. ;; Mach trim compensa. ;; Enflechamento eleva o Mach crítico.
+
+#M nav-basica | Navegação básica e cálculos
+intro: Alguns cálculos mentais sustentam toda a navegação: tempo e distância, correção de rumo, vento e planejamento de descida.
+def: Rumo = direção da trajetória sobre o solo ;; Proa = direção para onde aponta o nariz ;; Declinação magnética = diferença entre o norte verdadeiro e o magnético ;; Deriva = ângulo entre a proa e o rumo, causado pelo vento ;; Velocidade em relação ao solo = velocidade verdadeira corrigida pelo vento
+exp: Para passar de rumo verdadeiro a magnético soma-se a declinação oeste e subtrai-se a leste. No Brasil a declinação é oeste em quase todo o território. ¶ A regra do 1 em 60 diz que um desvio de 1 NM após 60 NM equivale a 1° de erro. ¶ A componente de vento de través é a velocidade do vento multiplicada pelo seno do ângulo entre o vento e a pista. ¶ Para uma descida de 3° usam-se 3 NM por 1.000 ft a perder, e razão de descida de cerca de 5 vezes a velocidade em relação ao solo.
+rel: nav-radio, met-vento, nav-proc
+form: Tempo = distância ÷ velocidade ;; Erro (graus) = desvio ÷ distância × 60 ;; Través = vento × sen do ângulo ;; Distância de descida (NM) = milhares de pés × 3 ;; Razão de descida (ft/min) ≈ velocidade no solo × 5
+ex: 240 kt e 60 NM: 15 minutos. ;; FL330 a 3.000 ft: 30 × 3 = 90 NM. ;; Vento a 30° com 20 kt: 10 kt de través.
+apl: Esses cálculos servem de verificação cruzada do computador de bordo e são pedidos em entrevistas técnicas.
+err: Subtrair a declinação oeste. ;; Usar a altitude inicial inteira no cálculo de descida, sem descontar a final.
+peg: Rumo recíproco entre as alternativas. ;; Componente de proa no lugar da de través.
+res: Declinação oeste soma. ;; 1 em 60. ;; Través = vento × seno do ângulo. ;; Descida a 3°: 3 NM por 1.000 ft.
+
+#M nav-radio | Auxílios-rádio: VOR, DME, NDB e ADF
+intro: Os auxílios convencionais continuam na base dos procedimentos e das avaliações em simulador. Cada um tem um princípio, uma faixa de frequência e erros típicos.
+def: VOR = radiofarol omnidirecional em VHF, que fornece radiais magnéticas ;; Radial = marcação magnética a partir da estação ;; DME = equipamento que mede a distância inclinada até a estação ;; NDB = radiofarol não direcional em baixa e média frequência ;; ADF = receptor de bordo cuja agulha aponta para o NDB ;; QDM = rumo magnético para a estação ;; QDR = marcação magnética a partir da estação
+exp: O VOR opera de 108 a 117,95 MHz e depende de linha de visada. A posição em relação à estação não depende da proa. Para voar para a estação seleciona-se o recíproco da radial, com indicação TO. ¶ O DME mede em linha direta. O erro em relação à distância no solo é maior perto e acima da estação. ¶ O NDB sofre efeito noturno, refração costeira e interferência de trovoadas. O QDM é a proa magnética somada à marcação relativa.
+rel: nav-basica, nav-ils, nav-proc
+form: QDM = proa magnética + marcação relativa ;; QDR = QDM ± 180° ;; Alcance VHF (NM) ≈ 1,23 × √altura (ft)
+ex: Proa de 040° e marcação relativa de 100°: QDM de 140° e QDR de 320°.
+apl: Interceptar e manter radiais e marcações, com correção de vento, é o núcleo das avaliações de voo por instrumentos.
+err: Dizer que a radial depende da proa. ;; Tratar a distância do DME como distância no solo.
+peg: QDM e QDR com definições trocadas. ;; Erros do NDB atribuídos ao VOR.
+res: Radial parte da estação. ;; QDM = proa + marcação relativa. ;; DME: distância inclinada. ;; VOR: linha de visada. NDB: efeito noturno e costeiro.
+
+#M nav-ils | ILS e tipos de aproximação
+intro: A distinção entre aproximação de precisão e de não precisão define o tipo de mínimo e a conduta ao atingi-lo.
+def: Localizador = orientação lateral do ILS, em VHF ;; Glide slope = orientação vertical do ILS, em UHF ;; DA ou DH = altitude ou altura de decisão ;; MDA ou MDH = altitude ou altura mínima de descida ;; Ponto de aproximação perdida = ponto em que a arremetida deve ser iniciada, no máximo ;; Categorias I, II e III = classes de operação ILS por altura de decisão e RVR
+exp: Nas aproximações de precisão há guia vertical, e o mínimo é uma altitude de decisão: ao atingi-la, pousa-se ou arremete-se. Nas de não precisão o mínimo é um piso, a MDA, que só se abandona com referências visuais. ¶ Categoria I: altura de decisão de 200 ft ou mais e RVR de 550 m ou mais. Categoria II: abaixo de 200 ft e não inferior a 100 ft, com RVR de 300 m ou mais. Categoria III: abaixo de 100 ft ou sem altura de decisão. ¶ A rampa padrão é de 3°, cerca de 300 ft por milha náutica. A captura da rampa por cima pode levar a uma falsa rampa.
+rel: nav-radio, nav-pbn, nav-proc, reg-ad
+form: Altura na rampa de 3° ≈ distância (NM) × 300 ft
+ex: A 5 NM da zona de toque: cerca de 1.500 ft.
+apl: A conferência de altura e distância na final é uma barreira simples contra rampa falsa e erro de altímetro.
+err: Tratar a MDA como altitude de decisão. ;; Inverter as frequências de localizador e glide slope.
+peg: Valores da categoria II apresentados como da categoria I. ;; Arremetida imediata ao atingir a MDA, antes do ponto de aproximação perdida.
+res: Precisão: guia vertical e DA. Não precisão: MDA. ;; Categoria I: 200 ft e 550 m. ;; Rampa de 3°: 300 ft por NM. ;; Localizador em VHF; glide slope em UHF.
+
+#M nav-pbn | RNAV, RNP, PBN e GNSS
+intro: A navegação baseada em performance descreve o que a aeronave precisa cumprir em cada rota ou procedimento, em vez de dizer que equipamento usar.
+def: PBN = navegação baseada em performance ;; RNAV = navegação de área, sem exigência de monitoramento a bordo ;; RNP = navegação de área com monitoramento e alerta de performance a bordo ;; GNSS = sistema global de navegação por satélite ;; RAIM = monitoramento autônomo de integridade do receptor ;; LNAV, LNAV/VNAV e LPV = linhas de mínimos das aproximações RNP
+exp: O conceito PBN tem três componentes: a infraestrutura de auxílios, a especificação de navegação e a aplicação de navegação. ¶ O número da especificação é a precisão lateral, em milhas náuticas, a manter em 95% do tempo de voo. O que diferencia RNP de RNAV é o monitoramento e o alerta a bordo. ¶ O receptor precisa de quatro satélites para posição em três dimensões, de cinco para detectar um satélite defeituoso e de seis para excluí-lo. ¶ Nas aproximações RNP, a linha LNAV é de não precisão. LNAV/VNAV e LPV têm guia vertical.
+rel: nav-ils, nav-proc, nav-rota
+apl: SID, STAR e aproximações de aeroportos de grande movimento são hoje procedimentos PBN. A aprovação operacional e a base de dados atualizada são pré-requisitos.
+err: Dizer que RNP é simplesmente mais precisa que RNAV. ;; Tratar LNAV como aproximação com guia vertical.
+peg: Número da especificação interpretado como quantidade de satélites. ;; Quatro satélites oferecidos como suficientes para RAIM.
+res: PBN: infraestrutura, especificação e aplicação. ;; RNP = RNAV com monitoramento e alerta a bordo. ;; RNP 1: 1 NM em 95% do tempo. ;; RAIM: cinco satélites. ;; LNAV: sem guia vertical.
+
+#M nav-proc | Procedimentos IFR: espera, SID, STAR e IAC
+intro: Os procedimentos por instrumentos padronizam saídas, chegadas, esperas e aproximações. Os números da espera e a sequência de segmentos são cobrança certa.
+def: SID = saída padrão por instrumentos ;; STAR = chegada padrão por instrumentos ;; IAC = carta de aproximação por instrumentos ;; Espera = manobra predeterminada que mantém a aeronave em espaço definido ;; Fixo de aproximação final = ponto em que começa o segmento final ;; Segmentos = chegada, inicial, intermediário, final e aproximação perdida
+exp: Espera padrão: curvas à direita, perna de afastamento de 1 minuto até 14.000 ft e de 1 minuto e meio acima. Entradas: direta, paralela e deslocada, conforme o setor de chegada. ¶ Velocidades máximas de espera na AIP Brasil: 230 kt até 14.000 ft, 240 kt de 14.000 a 20.000 ft, 265 kt de 20.000 a 34.000 ft e Mach 0,83 acima. A razão de subida ou descida em espera fica entre 500 e 1.000 ft/min. ¶ O gradiente mínimo padrão de subida em SID é de 3,3%, salvo valor maior publicado. A STAR liga a rota ao início da aproximação.
+rel: nav-ils, nav-pbn, nav-rota, reg-alt
+diag: espera
+apl: Ajustar a velocidade antes do fixo de espera e identificar a entrada correta são itens observados em qualquer avaliação em simulador.
+err: Espera padrão com curvas à esquerda. ;; Confundir o gradiente de SID com os gradientes de certificação com motor inoperante.
+peg: 265 kt oferecido para a faixa até 14.000 ft. ;; Segmentos em ordem trocada.
+res: Espera padrão: direita, 1 minuto até 14.000 ft. ;; 230, 240, 265 kt e Mach 0,83. ;; Entradas: direta, paralela e deslocada. ;; SID: 3,3% padrão. ;; Segmentos: chegada, inicial, intermediário, final e aproximação perdida.
+
+#M nav-rota | Aerovias, níveis mínimos, cartas e NOTAM
+intro: Em rota, a segurança depende de altitudes mínimas corretas e de informação atualizada. Cartas e NOTAM são as fontes.
+def: Aerovia = área de controle em forma de corredor ;; MEA = altitude mínima em rota, que garante obstáculos e recepção de auxílios ;; MSA = altitude mínima de setor, com 1.000 ft de margem em raio de 25 NM ;; ERC, ARC, SID, STAR, IAC, ADC e PDC = cartas de rota, área, saída, chegada, aproximação, aeródromo e estacionamento ;; NOTAM = aviso de informação temporária essencial
+exp: No Brasil, segundo a AIP, as aerovias inferiores até o FL145 são classe D e, acima dele, classe A, como as aerovias superiores. ¶ Fora de aerovia, o nível mínimo IFR considera a maior elevação em 8 km para cada lado da rota, mais 1.000 ft, ou 2.000 ft em região montanhosa. ¶ A MSA é altitude de orientação e de emergência. Não garante recepção de auxílios. ¶ O NOTAM informa mudanças temporárias em instalações, serviços, procedimentos e perigos.
+rel: reg-esp, reg-vfrifr, nav-proc, reg-com
+apl: O briefing de qualquer voo inclui as altitudes mínimas da rota, a MSA do destino e os NOTAM de partida, destino, alternativas e rota.
+err: Confundir MSA com altitude de procedimento. ;; Aplicar 1.000 ft de margem em região montanhosa.
+peg: Raio da MSA trocado por 10 NM. ;; Siglas de cartas parecidas (IAC e ADC).
+res: Aerovia inferior até o FL145: classe D. ;; Fora de aerovia: 8 km para cada lado, mais 1.000 ou 2.000 ft. ;; MSA: 25 NM e 1.000 ft. ;; IAC é a carta de aproximação por instrumentos.
+
+#M sis-motor | Sistemas de aeronaves a reação
+intro: A prova de seleção não é um exame de tipo, mas espera noções gerais de motores a reação, pressurização, instrumentos e sistemas de alerta.
+def: Turbofan = motor em que parte do ar passa só pelo fan, por fora do núcleo ;; Razão de derivação = massa de ar derivada dividida pela massa que passa pelo núcleo ;; Estol de compressor = perturbação do escoamento nas palhetas do compressor ;; Ar de sangria = ar extraído do compressor para sistemas ;; Válvula de saída de fluxo = controla a pressão da cabine ;; TCAS = sistema anticolisão de bordo ;; TAWS = sistema de alerta de proximidade do terreno
+exp: O empuxo cai com a altitude e, acima de uma temperatura de referência, com a temperatura. O ar de sangria alimenta pressurização, ar condicionado, antigelo e partida, e seu uso reduz o empuxo. ¶ Com o pitot totalmente obstruído, o velocímetro passa a reagir como altímetro: sobe na subida e cai na descida. Com as tomadas estáticas obstruídas, o altímetro fica parado e o variômetro indica zero. ¶ O aviso de resolução do TCAS tem precedência sobre a instrução do controle e comanda manobra só no plano vertical.
+rel: sis-gelo, aer-estab, reg-ssr
+apl: Reconhecer indicações não confiáveis de velocidade e seguir o aviso de resolução sem hesitar são respostas treinadas porque a intuição costuma apontar para o lado errado.
+err: Reduzir potência com velocidade crescente por pitot obstruído. ;; Seguir a instrução do controle contra o aviso de resolução.
+peg: Pitot obstruído com dreno aberto, caso em que a indicação cai a zero, misturado ao bloqueio total. ;; Aviso de tráfego tratado como ordem de manobra.
+res: Alta derivação: eficiência e menos ruído. ;; Sangria reduz o empuxo. ;; Pitot bloqueado: velocímetro vira altímetro. ;; Aviso de resolução prevalece sobre o controle.
+
+#M sis-gelo | Proteção contra gelo e fluidos de degelo
+intro: A proteção contra gelo começa no solo, com a aeronave limpa, e continua em voo com sistemas térmicos, pneumáticos e elétricos.
+def: Antigelo = impede a formação do gelo ;; Degelo = remove o gelo formado ;; Botas pneumáticas = câmaras infláveis no bordo de ataque, típicas de turboélices ;; Fluido tipo I = pouco viscoso, usado sobretudo para degelo ;; Fluidos tipos II e IV = espessados, usados para antigelo ;; Tempo de proteção = tempo estimado em que o fluido impede a aderência de contaminação
+exp: Nos jatos, bordos de ataque e entradas de ar dos motores usam ar quente de sangria. Sondas e para-brisas são aquecidos eletricamente. Em turboélices são comuns botas pneumáticas e aquecimento elétrico das hélices. ¶ No solo, o tempo de proteção começa no início da aplicação final do fluido e depende do tipo, da diluição, da temperatura e da precipitação. Os fluidos espessados protegem por mais tempo e desprendem-se na corrida de decolagem. ¶ Vale o conceito de aeronave limpa: não se decola com gelo, neve ou geada nas superfícies críticas.
+rel: met-gelo, sis-motor, prf-dec
+apl: O uso de antigelo de motor e de asa tem penalidade de performance que entra no cálculo de decolagem e de arremetida.
+err: Contar o tempo de proteção a partir do fim da aplicação. ;; Atribuir ao fluido tipo I o maior tempo de proteção.
+peg: Definições de antigelo e degelo trocadas. ;; Botas pneumáticas atribuídas a jatos.
+res: Antigelo previne; degelo remove. ;; Jatos: ar de sangria. Turboélices: botas. ;; Tipos II e IV protegem por mais tempo. ;; Tempo de proteção conta do início da aplicação final.
+
+#M sis-121 | RBAC 121: combustível, reservas e alternados
+intro: O RBAC 121 rege a operação das empresas aéreas. Para a prova, interessam principalmente a composição do combustível, as regras de alternativa, a cabine estéril e os limites de rota dos bimotores.
+def: Combustível de táxi = consumo previsto antes da decolagem ;; Combustível da etapa = da decolagem ao pouso no destino ;; Contingência = para fatores imprevistos; 10% do combustível da etapa, ou 5% com programa de monitoramento, e nunca menos que 5 minutos de espera ;; Alternativa = para arremeter no destino, subir, voar até a alternativa, descer e pousar ;; Reserva final = para aviões a turbina, 30 minutos em espera a 450 m (1.500 ft) sobre o aeródromo, em atmosfera padrão ;; Combustível adicional e discricionário = exigido por cenários de falha, ou acrescentado a critério do piloto em comando ;; MEL = lista de equipamentos mínimos do operador, aprovada pela ANAC ;; ETOPS = operação de bimotores além do limite básico de tempo até um aeródromo adequado
+exp: O combustível requerido soma táxi, etapa, contingência, alternativa e reserva final, mais o adicional quando aplicável (seção 121.645). ¶ A alternativa de decolagem é exigida quando o tempo na partida está abaixo dos mínimos de pouso, ou quando não for possível retornar por outro motivo. Para bimotores, deve estar a até uma hora de voo com um motor inoperante; para aviões com três ou mais motores, a até duas horas (seção 121.617). ¶ Sem aprovação ETOPS, um bimotor a turbina não pode ter na rota ponto a mais de 75 minutos de voo de um aeródromo adequado, com um motor inoperante e ar calmo (seção 121.161). ¶ Em voo, MINIMUM FUEL avisa que não há margem para atrasos, e MAYDAY FUEL declara que o pouso ocorrerá abaixo da reserva final. ¶ A cabine estéril proíbe tarefas e conversas não essenciais nas fases críticas: táxi, decolagem, pouso e todas as operações abaixo de 10.000 ft, exceto o voo de cruzeiro (seção 121.542).
+rel: reg-ssr, reg-fpl, peb-def, met-taf
+apl: A leitura do TAF do destino e das alternativas define se a alternativa é exigida e quanto combustível levar.
+err: Tratar a contingência como combustível que não pode ser usado. ;; Confundir reserva final com combustível de alternativa. ;; Aplicar 5% de contingência como regra geral.
+peg: 45 minutos, valor de motor convencional, oferecido para turbina. ;; Alternativa de decolagem associada à duração do voo. ;; 60 minutos como limite de bimotores sem ETOPS: no RBAC 121 são 75 minutos.
+res: Táxi, etapa, contingência, alternativa e reserva final. ;; Contingência: 10% da etapa; 5% com monitoramento; mínimo de 5 minutos de espera. ;; Reserva final de turbina: 30 minutos em espera a 1.500 ft. ;; Alternativa de decolagem: partida abaixo dos mínimos de pouso; até 1 hora para bimotores. ;; Sem ETOPS: 75 minutos para bimotores. ;; Cabine estéril: táxi, decolagem, pouso e abaixo de 10.000 ft, exceto cruzeiro.
+
+#M sis-crm | Fatores humanos e CRM
+intro: A maior parte dos acidentes envolve desempenho humano. CRM e gerenciamento de ameaças e erros são as ferramentas que a tripulação usa para manter as margens.
+def: CRM = uso eficaz de todos os recursos disponíveis para a segurança e a eficiência do voo ;; TEM = gerenciamento de ameaças e erros ;; Ameaça = evento externo à tripulação que aumenta a complexidade ;; Erro = ação ou omissão da tripulação ;; Estado indesejado da aeronave = desvio de posição, velocidade ou configuração ;; Consciência situacional = percepção, compreensão e projeção ;; Hipóxia = deficiência de oxigênio nos tecidos
+exp: No modelo do queijo suíço, falhas ativas e condições latentes atravessam as camadas de defesa quando os furos se alinham. ¶ A comunicação assertiva permite que qualquer tripulante exponha dúvidas e discordâncias relevantes. Um gradiente de autoridade muito acentuado bloqueia esse fluxo. ¶ Fisiologia: a hipóxia de altitude é a hipóxica, e seus sintomas incluem euforia. O tempo de consciência útil no FL350 é de 30 a 60 segundos. A ilusão somatogravítica faz a aceleração parecer cabragem e leva o piloto a baixar o nariz.
+rel: sis-motor, reg-com, sis-121
+apl: Briefings, chamadas padronizadas, verificação cruzada e cabine estéril são a aplicação prática desses conceitos.
+err: Confundir ameaça, que vem de fora, com erro, que é da tripulação. ;; Achar que a hipóxia é sempre percebida por quem a sofre.
+peg: Tipos de hipóxia com as causas trocadas. ;; Ilusão somatogravítica descrita como sensação de descida.
+res: TEM: ameaças, erros e estados indesejados. ;; Consciência situacional: perceber, compreender e projetar. ;; Hipóxia de altitude: hipóxica. ;; FL350: 30 a 60 segundos de consciência útil. ;; Assertividade vence o gradiente de autoridade.
+
+#M sis-ing | Inglês técnico aeronáutico
+intro: A Azul exige proficiência em inglês, e relatos antigos mencionam prova e entrevista nesse idioma. Dominar a fraseologia padrão e o vocabulário técnico básico evita perder pontos fáceis.
+def: ROGER = recebi toda a sua última transmissão ;; WILCO = entendi e vou cumprir ;; AFFIRM e NEGATIVE = sim e não ;; UNABLE = não posso cumprir ;; SAY AGAIN = repita ;; STANDBY = aguarde ;; HOLD SHORT = pare antes do ponto indicado ;; LINE UP AND WAIT = alinhe e aguarde ;; GO AROUND = arremeta
+exp: A palavra takeoff só é usada na autorização de decolagem ou no seu cancelamento. Nos demais casos usa-se departure. ¶ Vocabulário frequente: headwind, tailwind e crosswind (vento de proa, de cauda e de través); gust (rajada); wind shear (cortante de vento); landing gear (trem de pouso); flaps e slats; thrust reverser (reversor); bleed air (ar de sangria); stall (estol); yaw damper; braking action (ação de frenagem); runway excursion e runway incursion. ¶ Emergência: MAYDAY para socorro e PAN PAN para urgência, três vezes cada.
+rel: reg-com, reg-ssr, sis-crm
+apl: Em voo internacional e em avaliações, a fraseologia padrão reduz a carga de interpretação. Quando ela não basta, usa-se inglês simples e direto.
+err: Usar ROGER como sim. ;; Responder a uma instrução de pista só com WILCO, sem cotejar.
+peg: ROGER, WILCO e AFFIRM lado a lado. ;; HOLD SHORT confundido com espera em voo.
+res: ROGER: recebido. WILCO: cumprirei. ;; UNABLE: não posso cumprir. ;; HOLD SHORT: não ingressar. ;; Takeoff só na autorização de decolagem.

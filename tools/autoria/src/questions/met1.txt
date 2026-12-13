@@ -1,0 +1,466 @@
+#Q met-atm 2 o=R st=calculo key=c30 sub=Atmosfera padrão ISA
+E: Uma aeronave voa no FL310 com temperatura do ar externo de −32 °C. Considerando a razão padrão de 2 °C por 1.000 ft, a condição de temperatura é:
+A: ISA +15 °C
+B: ISA −15 °C :: O sinal está trocado: −32 °C é mais quente que a temperatura padrão do nível (−47 °C).
+C: ISA +17 °C :: Resultaria de usar −49 °C como temperatura padrão; o correto é 15 − 62 = −47 °C.
+D: ISA +30 °C :: Não corresponde a nenhuma diferença entre −32 °C e −47 °C.
+X: A temperatura ISA no FL310 é 15 − (2 × 31) = −47 °C. O desvio é a temperatura real menos a padrão: −32 − (−47) = +15 °C. Ar mais quente que o padrão significa menor densidade e pior performance.
+K: Desvio ISA = OAT − temperatura ISA do nível
+P: Errar o sinal. Temperatura menos negativa que a padrão é ISA positivo.
+S: Temperatura ISA no FL310 = 15 − 2 × 31 = −47 °C || Desvio = OAT − ISA = −32 − (−47) = +15 °C
+V: 15 - 2*31 == -47 and -32 - (-47) == 15
+R: m-sky-isa ; modelo de temperatura da atmosfera padrão
+
+#Q met-atm 1 sub=Atmosfera padrão ISA
+E: Ao nível médio do mar, a atmosfera padrão ISA considera:
+A: 15 °C, 1013,25 hPa e gradiente térmico de cerca de 2 °C por 1.000 ft
+B: 0 °C, 1013,25 hPa e gradiente de 3 °C por 1.000 ft :: 0 °C não é a temperatura padrão; 3 °C/1.000 ft é a razão adiabática seca.
+C: 15 °C, 1000 hPa e gradiente de 1 °C por 1.000 ft :: A pressão padrão é 1013,25 hPa e o gradiente é de 1,98 °C/1.000 ft.
+D: 20 °C, 1013,25 hPa e gradiente de 2 °C por 1.000 ft :: A temperatura padrão ao nível do mar é 15 °C.
+X: A ISA define 15 °C, 1013,25 hPa (29,92 inHg) e densidade de 1,225 kg/m³ ao nível do mar, com queda de 1,98 °C por 1.000 ft (6,5 °C por km) até a tropopausa.
+K: Valores de referência da ISA ao nível do mar
+R: m-sky-isa ; valores ao nível médio do mar
+
+#Q met-atm 2 sub=Atmosfera padrão ISA
+E: Na ISA, a tropopausa situa-se a cerca de 36.090 ft (11 km). A temperatura padrão nesse nível, que se mantém constante na baixa estratosfera, é de:
+A: −56,5 °C
+B: −44,5 °C :: É a temperatura ISA de aproximadamente 30.000 ft, ainda na troposfera.
+C: −65,5 °C :: A ISA não chega a esse valor; a temperatura para de cair na tropopausa.
+D: −36,5 °C :: Corresponde a cerca de 26.000 ft na ISA.
+X: Com 6,5 °C por km, em 11 km a temperatura cai 71,5 °C: 15 − 71,5 = −56,5 °C. Acima da tropopausa, a ISA considera temperatura constante até 20 km.
+K: Tropopausa ISA: 11 km e −56,5 °C
+S: Queda total = 6,5 °C/km × 11 km = 71,5 °C || 15 − 71,5 = −56,5 °C
+V: abs(15 - 6.5*11 - (-56.5)) < 1e-9
+R: m-sky-isa ; tropopausa
+
+#Q met-atm 2 st=calculo sub=Temperatura e pressão
+E: Um aeródromo tem elevação de 2.500 ft e QNH de 1003 hPa. Usando 30 ft por hPa, a altitude pressão do aeródromo é:
+A: 2.800 ft
+B: 2.200 ft :: A correção foi subtraída; com QNH abaixo de 1013 hPa a altitude pressão é maior que a elevação.
+C: 2.500 ft :: Só seria igual à elevação com QNH de 1013 hPa.
+D: 3.513 ft :: Soma indevida do valor da pressão padrão à elevação.
+X: Altitude pressão é a altitude lida com 1013 hPa ajustado. A diferença de 10 hPa vale cerca de 300 ft. Como a pressão real é menor que a padrão, o nível de 1013 hPa está abaixo do nível do mar e a altitude pressão fica maior: 2.500 + 300 = 2.800 ft.
+K: Altitude pressão = elevação + (1013 − QNH) × 30 ft
+P: QNH baixo, altitude pressão alta. Inverter o sinal é o erro típico.
+S: 1013 − 1003 = 10 hPa || 10 × 30 = 300 ft || 2.500 + 300 = 2.800 ft
+V: 2500 + (1013-1003)*30 == 2800
+R: m-phak11 ; pressure altitude
+
+#Q met-atm 3 st=calculo sub=Altitude densidade
+E: Em um aeródromo com altitude pressão de 3.000 ft, a temperatura é de 29 °C. Usando 120 ft por °C de desvio ISA, a altitude densidade aproximada é:
+A: 5.400 ft
+B: 3.000 ft :: Só seria igual à altitude pressão se a temperatura fosse a padrão do nível (9 °C).
+C: 600 ft :: A correção foi subtraída; ar mais quente que o padrão aumenta a altitude densidade.
+D: 6.480 ft :: Resultaria de aplicar 120 ft sobre os 29 °C, e não sobre o desvio de 20 °C.
+X: A temperatura ISA a 3.000 ft é 15 − 6 = 9 °C. O desvio é 29 − 9 = +20 °C. Cada grau acima da ISA eleva a altitude densidade em cerca de 120 ft: 3.000 + 2.400 = 5.400 ft. A aeronave se comporta como se estivesse a 5.400 ft.
+K: Altitude densidade = altitude pressão + 120 × desvio ISA
+S: ISA a 3.000 ft = 15 − 2 × 3 = 9 °C || Desvio = 29 − 9 = +20 °C || 20 × 120 = 2.400 ft || 3.000 + 2.400 = 5.400 ft
+V: 3000 + 120*(29-(15-2*3)) == 5400
+R: m-phak11 ; density altitude
+
+#Q met-atm 2 sub=Densidade do ar
+E: Mantidas as demais condições, a densidade do ar diminui quando:
+A: a temperatura aumenta, a pressão diminui ou a umidade aumenta
+B: a temperatura diminui e a pressão aumenta :: Essas são as condições que aumentam a densidade.
+C: a umidade diminui e a pressão aumenta :: Ar seco e pressão alta tornam o ar mais denso.
+D: a temperatura e a pressão aumentam na mesma proporção :: Nesse caso os efeitos se compensam e a densidade tende a não variar.
+X: A densidade é diretamente proporcional à pressão e inversamente proporcional à temperatura. O vapor d'água é mais leve que o ar seco, portanto ar úmido é menos denso. Quente, alto e úmido é a pior combinação para a performance.
+K: Fatores que reduzem a densidade do ar
+P: Muitos candidatos acham que ar úmido é mais pesado. É o contrário.
+R: m-phak11 ; density of air
+
+#Q met-atm 1 sub=Atmosfera terrestre
+E: A camada da atmosfera em que ocorre a quase totalidade dos fenômenos meteorológicos e em que a temperatura normalmente diminui com a altitude é a:
+A: troposfera
+B: estratosfera :: Nela a temperatura fica constante e depois aumenta com a altitude, e há muito pouco vapor d'água.
+C: tropopausa :: É a superfície de transição entre troposfera e estratosfera, não a camada dos fenômenos.
+D: mesosfera :: Fica acima da estratosfera, muito acima dos níveis de voo.
+X: A troposfera concentra quase todo o vapor d'água e a maior parte da massa da atmosfera. Sua espessura é maior no equador (cerca de 16 a 18 km) e menor nos polos (cerca de 8 km).
+K: Troposfera: camada do tempo
+R: m-awh ; estrutura da atmosfera
+
+#Q met-atm 2 sub=Atmosfera terrestre
+E: Em relação à altura da tropopausa, é correto afirmar que ela é:
+A: mais alta e mais fria sobre o equador do que sobre os polos
+B: mais alta e mais quente sobre os polos :: Sobre os polos a tropopausa é mais baixa.
+C: constante em 11 km em qualquer latitude :: 11 km é o valor da ISA, uma média para latitudes médias.
+D: mais baixa no verão do que no inverno :: Ocorre o contrário: o aquecimento eleva a tropopausa.
+X: O aquecimento intenso nos trópicos expande a troposfera, que chega a 16 a 18 km. Como o resfriamento com a altitude continua por mais tempo, a tropopausa equatorial é mais fria (cerca de −75 °C) que a polar.
+K: Variação da tropopausa com a latitude
+R: m-awh ; tropopausa
+
+#Q met-atm 2 st=calculo sub=Temperatura e pressão
+E: Uma aeronave mantém o FL100 com temperatura do ar externo de +5 °C. O desvio em relação à ISA é de:
+A: ISA +10 °C
+B: ISA −10 °C :: Sinal invertido: +5 °C é mais quente que −5 °C.
+C: ISA +5 °C :: Confunde a própria OAT com o desvio.
+D: ISA 0 °C :: A temperatura padrão do FL100 é −5 °C, não +5 °C.
+X: A temperatura ISA no FL100 é 15 − 20 = −5 °C. Desvio = 5 − (−5) = +10 °C.
+K: Cálculo do desvio ISA em nível baixo
+S: ISA no FL100 = 15 − 2 × 10 = −5 °C || Desvio = +5 − (−5) = +10 °C
+V: 5 - (15 - 2*10) == 10
+R: m-sky-isa ; modelo de temperatura
+
+#Q met-umid 2 o=R st=calculo key=c33 sub=Cálculo da base de nuvens
+E: A base de nuvens cumuliformes está a 875 m de altura e a temperatura no solo é de 35 °C. O ponto de orvalho no solo é de aproximadamente:
+A: 28 °C
+B: 42 °C :: O ponto de orvalho nunca é maior que a temperatura do ar; a diferença foi somada.
+C: 7 °C :: 7 °C é a diferença entre temperatura e ponto de orvalho, não o ponto de orvalho.
+D: 26 °C :: Resultaria de usar 100 m por °C; a relação é de 125 m por °C.
+X: A base das nuvens convectivas fica a cerca de 125 m para cada 1 °C de diferença entre temperatura e ponto de orvalho no solo. 875 ÷ 125 = 7 °C de diferença, logo o ponto de orvalho é 35 − 7 = 28 °C.
+K: Base (m) = 125 × (T − PO)
+P: A pergunta pede o ponto de orvalho, não a diferença.
+S: T − PO = 875 ÷ 125 = 7 °C || PO = 35 − 7 = 28 °C
+V: 875/125 == 7 and 35 - 7 == 28
+R: m-phak12 ; estimativa da base de nuvens pela diferença entre temperatura e ponto de orvalho
+
+#Q met-umid 2 st=calculo sub=Cálculo da base de nuvens
+E: Em um aeródromo, a temperatura é de 30 °C e o ponto de orvalho é de 22 °C. A altura estimada da base das nuvens cumulus é de:
+A: 1.000 m
+B: 800 m :: Usa 100 m por °C em vez de 125 m por °C.
+C: 3.200 m :: 8 × 400 dá 3.200, mas em pés, não em metros.
+D: 2.750 m :: Não decorre da relação entre temperatura e ponto de orvalho.
+X: Diferença de 8 °C × 125 m = 1.000 m (cerca de 3.200 ft, usando 400 ft por °C).
+K: Base de nuvens convectivas pela diferença T − PO
+S: 30 − 22 = 8 °C || 8 × 125 = 1.000 m
+V: (30-22)*125 == 1000
+R: m-phak12 ; estimativa da base de nuvens
+
+#Q met-umid 1 sub=Ponto de orvalho
+E: Ponto de orvalho é a temperatura:
+A: até a qual o ar deve ser resfriado, à pressão constante, para ficar saturado
+B: em que a água congela em qualquer altitude :: Isso é o ponto de congelamento, não o de orvalho.
+C: do ar medida por um termômetro de bulbo seco :: Essa é a própria temperatura do ar.
+D: mínima prevista para o período noturno :: É um dado de previsão, sem relação com a saturação.
+X: Quando a temperatura do ar cai até o ponto de orvalho, a umidade relativa chega a 100% e começa a condensação: orvalho, nevoeiro ou nuvem.
+K: Definição de ponto de orvalho
+R: m-phak12 ; dew point
+
+#Q met-umid 2 sub=Umidade relativa
+E: Em uma massa de ar cuja quantidade de vapor d'água não varia, a umidade relativa:
+A: aumenta quando a temperatura diminui
+B: aumenta quando a temperatura aumenta :: Ar mais quente comporta mais vapor, e a umidade relativa cai.
+C: não depende da temperatura :: Depende, pois a capacidade de reter vapor varia com a temperatura.
+D: é sempre igual ao ponto de orvalho :: São grandezas diferentes: uma é percentual, a outra é temperatura.
+X: Umidade relativa é a razão entre o vapor presente e o máximo que o ar pode conter naquela temperatura. Ao resfriar, a capacidade diminui e a umidade relativa sobe. Por isso o nevoeiro de radiação se forma na madrugada.
+K: Umidade relativa varia inversamente com a temperatura
+R: m-phak12 ; relative humidity
+
+#Q met-umid 2 sub=Ponto de orvalho
+E: Quando a diferença entre a temperatura do ar e o ponto de orvalho à superfície é pequena e está diminuindo, com vento fraco e céu claro à noite, deve-se esperar:
+A: formação de nevoeiro ou de nuvens baixas
+B: aumento da visibilidade :: A aproximação da saturação reduz a visibilidade.
+C: formação de cumulonimbus :: Trovoadas exigem instabilidade e levantamento, não apenas saturação junto ao solo.
+D: redução da umidade relativa :: A umidade relativa está aumentando rumo a 100%.
+X: Diferença pequena e em queda indica ar próximo da saturação. Com resfriamento noturno, a temperatura alcança o ponto de orvalho e ocorre condensação junto ao solo.
+K: Spread pequeno indica saturação próxima
+R: m-phak12 ; temperatura e ponto de orvalho
+
+#Q met-umid 3 st=calculo sub=Cálculo da base de nuvens
+E: A base de cumulus foi observada a 4.000 ft de altura. Sabendo que o ponto de orvalho no solo é de 14 °C e usando 400 ft por °C, a temperatura no solo é de aproximadamente:
+A: 24 °C
+B: 4 °C :: A diferença foi subtraída do ponto de orvalho; a temperatura é sempre igual ou maior.
+C: 10 °C :: 10 °C é a diferença entre temperatura e ponto de orvalho.
+D: 46 °C :: Resultaria de usar 125 ft por °C, confundindo a relação em metros com a em pés.
+X: 4.000 ÷ 400 = 10 °C de diferença. Temperatura = 14 + 10 = 24 °C.
+K: Base (ft) = 400 × (T − PO)
+S: T − PO = 4.000 ÷ 400 = 10 °C || T = 14 + 10 = 24 °C
+V: 4000/400 == 10 and 14 + 10 == 24
+R: m-phak12 ; estimativa da base de nuvens
+
+#Q met-estab 2 sub=Razão adiabática seca e saturada
+E: Uma parcela de ar não saturado que sobe na atmosfera resfria-se segundo a razão adiabática seca, de aproximadamente:
+A: 3 °C por 1.000 ft (1 °C por 100 m)
+B: 2 °C por 1.000 ft (0,65 °C por 100 m) :: É o gradiente térmico da atmosfera padrão, não um processo adiabático.
+C: 1,5 °C por 1.000 ft (0,5 °C por 100 m) :: É o valor médio da razão adiabática úmida (saturada).
+D: 0,5 °C por 1.000 ft :: É a variação aproximada do ponto de orvalho com a altitude.
+X: A expansão do ar que sobe consome energia interna e o resfria em 1 °C a cada 100 m enquanto não houver condensação. Depois de saturado, a liberação de calor latente reduz o resfriamento para cerca de 0,6 °C por 100 m.
+K: Razão adiabática seca: 1 °C/100 m
+P: A alternativa de 2 °C por 1.000 ft atrai quem confunde gradiente ISA com processo adiabático.
+R: m-awh ; processos adiabáticos
+
+#Q met-estab 2 sub=Razão adiabática seca e saturada
+E: A razão adiabática úmida (saturada) é menor que a seca porque:
+A: a condensação libera calor latente, que reduz o resfriamento da parcela
+B: o ar saturado é mais denso e sobe mais devagar :: Ar úmido é menos denso, e a velocidade de subida não define a razão de resfriamento.
+C: a parcela troca calor com o ar ao redor :: Por definição, processo adiabático não tem troca de calor com o ambiente.
+D: a pressão deixa de diminuir com a altitude dentro da nuvem :: A pressão continua diminuindo normalmente.
+X: Ao condensar, o vapor devolve o calor latente absorvido na evaporação. Esse calor compensa parte do resfriamento por expansão.
+K: Calor latente de condensação
+R: m-awh ; processos adiabáticos
+
+#Q met-estab 3 sub=Estabilidade atmosférica
+E: Uma camada em que a temperatura do ambiente cai 4 °C por 1.000 ft é classificada como:
+A: absolutamente instável
+B: absolutamente estável :: Seria estável se o gradiente fosse menor que a razão adiabática úmida (cerca de 1,5 °C por 1.000 ft).
+C: condicionalmente instável :: Seria condicional se o gradiente estivesse entre 1,5 e 3 °C por 1.000 ft.
+D: neutra :: A neutralidade exige gradiente igual à razão adiabática aplicável.
+X: Se o ambiente esfria mais depressa que a razão adiabática seca (3 °C por 1.000 ft), qualquer parcela deslocada para cima fica mais quente que o ar ao redor e continua subindo, saturada ou não.
+K: Gradiente maior que a adiabática seca = instabilidade absoluta
+R: m-awh ; estabilidade atmosférica
+
+#Q met-estab 2 sub=Estabilidade atmosférica
+E: São características típicas de ar estável:
+A: nuvens estratiformes, precipitação contínua, ar calmo e visibilidade restrita
+B: nuvens cumuliformes, pancadas e boa visibilidade :: Essas são as características de ar instável.
+C: trovoadas, turbulência forte e visibilidade ilimitada :: Trovoadas e turbulência convectiva pertencem ao ar instável.
+D: nuvens cumuliformes, precipitação contínua e nevoeiro :: Mistura características de ar instável com as de ar estável.
+X: No ar estável não há movimentos verticais expressivos. A umidade e os poluentes ficam retidos nas camadas baixas, formando nuvens em camadas, chuva leve contínua, névoa e nevoeiro.
+K: Tempo associado a ar estável e instável
+R: m-phak12 ; atmospheric stability
+
+#Q met-estab 2 sub=Estabilidade atmosférica
+E: Uma inversão térmica junto à superfície está normalmente associada a:
+A: forte estabilidade, com retenção de névoa, fumaça e nevoeiro abaixo dela
+B: forte convecção e formação de cumulonimbus :: A inversão bloqueia os movimentos verticais.
+C: excelente visibilidade na camada abaixo dela :: Os poluentes e a umidade ficam presos e reduzem a visibilidade.
+D: ausência de cortante de vento :: O topo da inversão é local clássico de windshear em baixa altura.
+X: Na inversão, a temperatura aumenta com a altura. A camada é muito estável, impede a mistura vertical e pode produzir cortante de vento no seu topo.
+K: Inversão térmica e seus efeitos
+R: m-awh ; inversões de temperatura
+
+#Q met-pres 1 o=R st=fonte key=a2 sub=Cavados, cunhas e cristas
+E: Qual das alternativas caracteriza corretamente um cavado?
+A: Área alongada de baixa pressão, com isóbaras abertas e pressões que aumentam do eixo para a periferia
+B: Área alongada de alta pressão, com isóbaras abertas e pressões que diminuem para a periferia :: Essa é a definição de crista ou cunha.
+C: Sistema fechado de alta pressão :: É a definição de anticiclone, um centro de alta com isóbaras fechadas.
+D: Região de pressão uniforme entre duas altas e duas baixas :: Essa região é o colo.
+X: O cavado é um prolongamento de uma baixa: sistema aberto, com a pressão mais baixa ao longo do eixo. Favorece convergência, ar ascendente e mau tempo. A crista (ou cunha) é o oposto: prolongamento de uma alta, associada a tempo estável.
+K: Cavado = baixa alongada; crista = alta alongada
+P: Os relatos dos candidatos traziam a definição invertida. Em cavado a pressão aumenta para fora do eixo.
+R: m-anac-glossmet ; verbetes cavado e crista
+M: m-cptec-gloss
+
+#Q met-pres 1 st=fonte sub=Cavados, cunhas e cristas
+E: A crista (ou cunha) é um sistema de pressão:
+A: aberto, de alta pressão, em que as pressões diminuem do eixo para a periferia
+B: aberto, de baixa pressão, em que as pressões aumentam para a periferia :: Descreve o cavado.
+C: fechado, de alta pressão, com ventos convergentes :: Sistema fechado de alta é anticiclone, e nele os ventos divergem.
+D: fechado, de baixa pressão, com ar descendente :: Sistema fechado de baixa é ciclone, e nele o ar sobe.
+X: Crista é uma área alongada de alta pressão. Como toda alta, apresenta subsidência e divergência, com tempo geralmente bom.
+K: Definição de crista ou cunha
+R: m-anac-glossmet ; verbete crista
+
+#Q met-pres 2 sub=Sistemas de alta e baixa pressão
+E: No hemisfério sul, a circulação do ar em torno de um centro de baixa pressão à superfície é:
+A: no sentido horário e convergente
+B: no sentido anti-horário e divergente :: Essa é a circulação em torno de uma alta no hemisfério sul.
+C: no sentido horário e divergente :: Nas baixas o ar converge para o centro.
+D: no sentido anti-horário e convergente :: Essa é a circulação das baixas no hemisfério norte.
+X: A força de Coriolis desvia o ar para a esquerda no hemisfério sul. Em torno de uma baixa, o resultado é giro horário, com o atrito fazendo o ar convergir para o centro e subir.
+K: Circulação ciclônica no hemisfério sul
+P: Os sentidos se invertem entre os hemisférios. Leia qual hemisfério o enunciado indica.
+R: m-phak12 ; circulação em altas e baixas
+
+#Q met-pres 2 sub=Sistemas de alta e baixa pressão
+E: Um centro de alta pressão (anticiclone) caracteriza-se por:
+A: ar descendente, divergência à superfície e tempo geralmente bom
+B: ar ascendente, convergência e nebulosidade extensa :: Características de centro de baixa pressão.
+C: ar ascendente, divergência e trovoadas :: Ar ascendente não ocorre em anticiclones.
+D: ar descendente, convergência e chuva contínua :: À superfície o ar diverge, e a subsidência inibe a chuva.
+X: A subsidência aquece o ar por compressão, dissipa nuvens e estabiliza a atmosfera. Pode haver névoa e nevoeiro sob inversões de subsidência.
+K: Características do anticiclone
+R: m-phak12 ; sistemas de pressão
+
+#Q met-pres 3 sub=Sistemas de alta e baixa pressão
+E: No hemisfério sul, uma aeronave em voo nivelado apresenta deriva persistente para a esquerda, com o altímetro mantido no mesmo ajuste. Nessa situação ela está:
+A: voando em direção a uma área de baixa pressão, e a altitude verdadeira está diminuindo
+B: voando em direção a uma área de alta pressão, e a altitude verdadeira está aumentando :: No hemisfério sul, vento da direita indica baixa pressão à frente.
+C: voando ao longo de uma isóbara, sem variação de altitude verdadeira :: Com vento de través constante no nível, a aeronave cruza o campo de pressão.
+D: voando em direção a uma baixa, e a altitude verdadeira está aumentando :: Rumo à baixa, a superfície isobárica desce, e a aeronave também.
+X: Pela lei de Buys Ballot, no hemisfério sul quem fica de costas para o vento tem a baixa à direita. Deriva para a esquerda significa vento da direita, portanto a baixa está à frente. Sem atualizar o ajuste, a aeronave acompanha a superfície de pressão, que desce em direção à baixa.
+K: Lei de Buys Ballot e erro altimétrico
+P: Do alto para o baixo, cuidado embaixo.
+R: m-sky-altset ; efeito da pressão no altímetro
+
+#Q met-pres 2 sub=Sistemas de alta e baixa pressão
+E: As linhas que unem pontos de mesma pressão atmosférica reduzida ao nível do mar em uma carta sinótica denominam-se:
+A: isóbaras
+B: isotermas :: Unem pontos de mesma temperatura.
+C: isoípsas :: Unem pontos de mesma altitude de uma superfície de pressão constante.
+D: isógonas :: Unem pontos de mesma declinação magnética.
+X: O espaçamento das isóbaras indica o gradiente de pressão: quanto mais próximas, mais forte o vento.
+K: Isóbaras e gradiente de pressão
+R: m-phak12 ; cartas de pressão
+
+#Q met-vento 2 sub=Efeito Coriolis
+E: A força de Coriolis, no hemisfério sul:
+A: desvia o ar em movimento para a esquerda, é nula no equador e máxima nos polos
+B: desvia o ar para a direita, é máxima no equador e nula nos polos :: O desvio à direita é do hemisfério norte, e a variação com a latitude está invertida.
+C: desvia o ar para a esquerda e é máxima no equador :: No equador a força de Coriolis é nula.
+D: atua somente sobre ar parado :: Ela só atua sobre corpos em movimento e cresce com a velocidade.
+X: Coriolis é uma força aparente, resultado da rotação da Terra. É proporcional à velocidade do vento e ao seno da latitude.
+K: Força de Coriolis
+R: m-phak12 ; Coriolis force
+
+#Q met-vento 2 sub=Vento barostrófico, geostrófico e de gradiente
+E: O vento que sopra paralelamente a isóbaras retas, acima da camada de atrito, resultante do equilíbrio entre a força do gradiente de pressão e a força de Coriolis, é o vento:
+A: geostrófico
+B: barostrófico :: Resulta apenas do gradiente de pressão e sopra perpendicularmente às isóbaras, em baixas latitudes.
+C: de gradiente :: Ocorre com isóbaras curvas, quando entra também a força centrífuga.
+D: de superfície :: Sofre atrito e cruza as isóbaras em direção à baixa pressão.
+X: Acima de cerca de 600 m (2.000 ft) o atrito deixa de atuar. Com isóbaras retas, o vento se ajusta até que Coriolis equilibre o gradiente de pressão, e passa a soprar paralelo às isóbaras.
+K: Vento geostrófico
+R: m-awh ; vento geostrófico
+
+#Q met-vento 2 sub=Vento barostrófico, geostrófico e de gradiente
+E: O vento barostrófico:
+A: é causado apenas pela força do gradiente de pressão e flui da alta para a baixa, perpendicular às isóbaras
+B: sopra paralelo às isóbaras retas por equilíbrio com a força de Coriolis :: Definição de vento geostrófico.
+C: sopra paralelo às isóbaras curvas com ação da força centrífuga :: Definição de vento de gradiente.
+D: ocorre principalmente em altas latitudes :: Ocorre em baixas latitudes, onde a força de Coriolis é desprezível.
+X: Próximo ao equador, a força de Coriolis é quase nula e o ar se desloca diretamente da alta para a baixa pressão.
+K: Vento barostrófico
+R: m-awh ; forças que atuam no vento
+
+#Q met-vento 2 sub=Vento barostrófico, geostrófico e de gradiente
+E: Em relação ao vento geostrófico do mesmo local, o vento à superfície, por causa do atrito, é:
+A: mais fraco e cruza as isóbaras em direção à baixa pressão
+B: mais forte e paralelo às isóbaras :: O atrito reduz a velocidade e quebra o paralelismo.
+C: mais fraco e cruza as isóbaras em direção à alta pressão :: O ar flui para a baixa, não para a alta.
+D: igual em direção e velocidade :: O atrito altera as duas.
+X: O atrito reduz a velocidade, o que diminui a força de Coriolis. O gradiente de pressão passa a predominar e o vento se inclina para a baixa, cerca de 10° sobre o mar e 30° sobre a terra.
+K: Efeito do atrito no vento de superfície
+R: m-awh ; camada de atrito
+
+#Q met-vento 1 sub=Brisas e ventos locais
+E: A brisa marítima ocorre:
+A: durante o dia, soprando do mar para a terra
+B: durante a noite, soprando da terra para o mar :: Essa é a brisa terrestre.
+C: durante o dia, soprando da terra para o mar :: De dia a terra aquece mais, a pressão cai sobre ela e o ar vem do mar.
+D: somente com passagem de frente fria :: É um fenômeno local de aquecimento diferencial, independente de frentes.
+X: De dia a terra aquece mais depressa que o mar. O ar sobre a terra sobe, a pressão cai e o ar mais frio do mar avança para o continente.
+K: Brisa marítima e terrestre
+R: m-phak12 ; brisas
+
+#Q met-vento 3 sub=Corrente de jato
+E: A corrente de jato (jet stream) é um fluxo estreito de ventos fortes que:
+A: ocorre próximo à tropopausa, e a turbulência de céu claro é mais provável no seu lado frio (polar)
+B: ocorre junto à superfície, associada às brisas :: A corrente de jato é fenômeno de altitude.
+C: ocorre na estratosfera média, sem relação com turbulência :: Situa-se perto da tropopausa e é fonte clássica de turbulência de céu claro.
+D: sopra sempre de leste para oeste nas latitudes médias :: Nas latitudes médias sopra de oeste para leste.
+X: A corrente de jato tem ventos de pelo menos 60 kt e forte cortante vertical e horizontal. A turbulência de céu claro concentra-se no lado polar, próximo e abaixo do núcleo.
+K: Corrente de jato e CAT
+R: m-sky-cat ; jet stream
+
+#Q met-nuvens 2 o=R st=fonte key=c35 sub=Visibilidade predominante
+E: O valor de visibilidade horizontal informado no METAR corresponde à visibilidade:
+A: predominante
+B: mínima :: A mínima só é acrescentada em casos específicos, quando muito inferior à predominante.
+C: máxima :: O METAR não informa a maior visibilidade observada.
+D: oblíqua :: É a visibilidade vista do ar em direção ao solo, não informada no METAR.
+X: Visibilidade predominante é o maior valor alcançado em pelo menos metade do círculo do horizonte do aeródromo. A visibilidade mínima é informada adicionalmente, com a direção, quando for inferior a 1.500 m ou inferior a 50% da predominante e menor que 5.000 m.
+K: Visibilidade predominante no METAR
+P: A existência do grupo de visibilidade mínima direcional leva muita gente a marcar mínima.
+R: m-ica10516 ; grupo de visibilidade do METAR
+
+#Q met-nuvens 2 sub=Nevoeiro e névoa úmida
+E: Segundo os critérios usados nas mensagens meteorológicas, nevoeiro (FG) e névoa úmida (BR) diferenciam-se porque:
+A: no nevoeiro a visibilidade é inferior a 1.000 m e na névoa úmida fica entre 1.000 m e 5.000 m
+B: no nevoeiro a visibilidade é inferior a 5.000 m e na névoa úmida, inferior a 10 km :: Os limites corretos são 1.000 m e 5.000 m.
+C: o nevoeiro é formado por partículas sólidas e a névoa úmida por gotículas :: Ambos são formados por gotículas de água; partículas sólidas formam névoa seca.
+D: o nevoeiro só ocorre com temperatura negativa :: Nevoeiro ocorre com qualquer temperatura, desde que o ar sature.
+X: Os dois são suspensões de gotículas junto ao solo. O critério é a visibilidade. A névoa seca (HZ) é formada por partículas sólidas, com umidade relativa baixa.
+K: FG < 1.000 m; BR de 1.000 a 5.000 m
+R: m-ica10516 ; tempo presente: obscurecedores
+
+#Q met-nuvens 2 sub=Nevoeiro e névoa úmida
+E: As condições mais favoráveis à formação de nevoeiro de radiação são:
+A: noite de céu claro, vento fraco e ar úmido sobre a terra
+B: ar quente e úmido deslocando-se sobre superfície fria, com vento moderado :: Essas condições formam nevoeiro de advecção.
+C: céu encoberto e vento forte :: Nuvens reduzem a perda de calor do solo e o vento forte mistura o ar.
+D: ar frio deslocando-se sobre água quente :: Essas condições formam nevoeiro de vapor.
+X: Com céu claro o solo perde calor por radiação e resfria o ar adjacente até o ponto de orvalho. Vento de 2 a 5 kt espalha o resfriamento por uma camada. Dissipa-se com o aquecimento solar ou aumento do vento.
+K: Nevoeiro de radiação
+R: m-sky-fog ; radiation fog
+
+#Q met-nuvens 2 sub=Classificação das nuvens
+E: Precipitação contínua, de intensidade leve a moderada, que dura várias horas, é típica de qual gênero de nuvem?
+A: Nimbostratus
+B: Cumulonimbus :: Produz pancadas, de início e fim repentinos.
+C: Cirrostratus :: Nuvem alta, de cristais de gelo, que não produz precipitação que chegue ao solo.
+D: Altocumulus :: Nuvem média que raramente produz precipitação à superfície.
+X: O nimbostratus é uma camada espessa e escura, associada a ar estável em levantamento lento, como nas frentes quentes. As nuvens cumuliformes produzem pancadas.
+K: Nuvens estratiformes: precipitação contínua
+R: m-phak12 ; clouds
+
+#Q met-nuvens 1 sub=Classificação das nuvens
+E: Pertencem ao estágio alto, sendo formadas essencialmente por cristais de gelo, as nuvens:
+A: cirrus, cirrocumulus e cirrostratus
+B: altocumulus e altostratus :: São nuvens do estágio médio.
+C: stratus e stratocumulus :: São nuvens do estágio baixo.
+D: cumulus e cumulonimbus :: São nuvens de desenvolvimento vertical.
+X: O prefixo cirro identifica as nuvens altas. O prefixo alto identifica as médias. Stratus e stratocumulus são baixas.
+K: Classificação das nuvens por estágio
+P: O prefixo alto designa nuvens médias, não altas.
+R: m-phak12 ; clouds
+
+#Q met-nuvens 2 sub=RVR
+E: O alcance visual na pista (RVR) representa:
+A: a distância até a qual o piloto, sobre o eixo da pista, pode ver a sinalização ou as luzes que a delimitam ou identificam seu eixo
+B: a maior visibilidade em pelo menos metade do horizonte do aeródromo :: Definição de visibilidade predominante.
+C: a visibilidade vertical em céu obscurecido :: É outro parâmetro, informado pelo grupo VV.
+D: a visibilidade observada da torre em direção à cabeceira :: O RVR é medido por instrumentos ao longo da pista, não estimado da torre.
+X: O RVR é medido por transmissômetros ou medidores de espalhamento e considera a intensidade das luzes da pista. É informado no METAR quando a visibilidade ou o próprio RVR for inferior a 1.500 m.
+K: Definição de RVR
+R: m-ica10516 ; grupo de alcance visual na pista
+
+#Q met-nuvens 2 sub=Classificação das nuvens
+E: Em mensagens meteorológicas, a camada de nuvens que constitui teto é a mais baixa que cobre:
+A: mais da metade do céu (BKN ou OVC), abaixo de 20.000 ft
+B: qualquer fração do céu, inclusive FEW :: FEW e SCT não constituem teto.
+C: todo o céu (somente OVC) :: BKN também constitui teto.
+D: de 3 a 4 oitavos (SCT) :: SCT cobre até metade do céu e não constitui teto.
+X: FEW corresponde a 1 a 2 oitavos, SCT a 3 a 4, BKN a 5 a 7 e OVC a 8 oitavos. Teto é a altura da base da camada mais baixa BKN ou OVC abaixo de 6.000 m (20.000 ft).
+K: Teto: BKN ou OVC
+R: m-ica10516 ; grupo de nuvens
+
+#Q met-massas 2 sub=Frente fria
+E: A passagem de uma frente fria no hemisfério sul é normalmente caracterizada por:
+A: nuvens cumuliformes e pancadas, seguidas de queda de temperatura, aumento de pressão e vento do quadrante sul
+B: nuvens estratiformes extensas, chuva contínua e aumento da temperatura :: Essas são características da frente quente.
+C: queda de pressão contínua e vento do quadrante norte após a passagem :: Após a passagem a pressão sobe e o vento gira para o quadrante sul.
+D: ausência de nebulosidade, pela subsidência do ar frio :: O ar frio em cunha levanta o ar quente e forma nuvens de desenvolvimento vertical.
+X: O ar frio, mais denso, avança sob o ar quente com rampa íngreme, forçando levantamento rápido. Antes da frente a pressão cai e o vento é de noroeste; depois, a pressão sobe, a temperatura cai e o vento passa a sudoeste ou sul.
+K: Características da frente fria
+R: m-phak12 ; fronts
+
+#Q met-massas 2 sub=Frente quente
+E: A sequência típica de nuvens observada com a aproximação de uma frente quente é:
+A: cirrus, cirrostratus, altostratus e nimbostratus
+B: cumulus, cumulus congestus e cumulonimbus :: Sequência de desenvolvimento convectivo, típica de frente fria ou ar instável.
+C: stratus, cumulus e cirrus :: Não representa o rebaixamento gradual da nebulosidade da frente quente.
+D: nimbostratus, altostratus, cirrostratus e cirrus :: Está na ordem inversa.
+X: A rampa da frente quente é suave. O ar quente sobe lentamente sobre o ar frio e forma nuvens em camadas, que baixam à medida que a frente se aproxima, com chuva contínua adiante da frente.
+K: Nebulosidade da frente quente
+R: m-phak12 ; warm front
+
+#Q met-massas 2 sub=Frente oclusa e estacionária
+E: Uma frente oclusa forma-se quando:
+A: a frente fria, mais rápida, alcança a frente quente e eleva o ar quente da superfície
+B: duas massas de ar de mesma temperatura se encontram :: Sem contraste térmico não há frente.
+C: a frente deixa de se deslocar :: Essa é a frente estacionária.
+D: uma frente quente ultrapassa uma frente fria :: A frente quente é mais lenta; é a fria que a alcança.
+X: Na oclusão, o setor quente é levantado do solo e o tempo combina características das duas frentes.
+K: Formação da frente oclusa
+R: m-phak12 ; occluded front
+
+#Q met-massas 1 sub=Massas de ar
+E: Uma massa de ar que se desloca sobre uma superfície mais quente que ela tende a ficar:
+A: instável nos níveis baixos, com nuvens cumuliformes e boa visibilidade fora das pancadas
+B: estável, com nuvens estratiformes e nevoeiro :: Isso ocorre quando a massa se desloca sobre superfície mais fria.
+C: sem qualquer alteração de suas propriedades :: A massa de ar se modifica pelo contato com a superfície.
+D: estável, com trovoadas embutidas :: Estabilidade e trovoadas são incompatíveis.
+X: O aquecimento por baixo aumenta o gradiente térmico e gera convecção. É a chamada massa fria (mais fria que a superfície). A massa quente, resfriada por baixo, estabiliza-se.
+K: Modificação das massas de ar
+R: m-phak12 ; air masses
+
+#Q met-massas 3 sub=Frente fria
+E: Linha de instabilidade (squall line) é:
+A: uma faixa de trovoadas organizadas em linha, não frontal, que costuma se formar adiante de uma frente fria
+B: o próprio limite entre a massa fria e a massa quente :: Esse limite é a frente; a linha de instabilidade forma-se no ar quente, adiante dela.
+C: uma linha de nuvens estratiformes sem precipitação :: É formada por cumulonimbus, com tempo severo.
+D: a zona de calmaria equatorial :: Refere-se à zona de convergência intertropical.
+X: As linhas de instabilidade produzem algumas das condições mais severas para a aviação: turbulência forte, granizo, rajadas e cortante de vento. No SIGMET aparecem como SQL TS.
+K: Linha de instabilidade
+R: m-awh ; squall lines

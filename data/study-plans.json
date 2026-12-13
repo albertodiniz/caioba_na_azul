@@ -1,0 +1,1855 @@
+[
+ {
+  "id": "plano-7",
+  "titulo": "Preparação intensiva de 7 dias",
+  "descricao": "Cerca de 5 horas por dia. Prioriza os assuntos mais frequentes nos relatos: mensagens meteorológicas, regras do ar e performance.",
+  "dias": [
+   {
+    "dia": 1,
+    "titulo": "Diagnóstico e base de meteorologia",
+    "assuntos": [
+     "met-atm",
+     "met-umid",
+     "met-pres"
+    ],
+    "modulos": [
+     "mod-met-atm",
+     "mod-met-umid",
+     "mod-met-pres"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-phak",
+     "m-phak12",
+     "m-anac-glossmet"
+    ],
+    "questoes": 30,
+    "flashcards": 20,
+    "simulado": "sim-azul-1",
+    "tempo_min": 300,
+    "metas": [
+     "Medir o ponto de partida com o simulado diagnóstico",
+     "Calcular desvio ISA, altitude pressão e base de nuvens sem consulta",
+     "Definir cavado e crista sem inverter"
+    ],
+    "revisoes": [],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 2,
+    "titulo": "Mensagens meteorológicas",
+    "assuntos": [
+     "met-metar",
+     "met-taf",
+     "met-sig",
+     "met-serv"
+    ],
+    "modulos": [
+     "mod-met-metar",
+     "mod-met-taf",
+     "mod-met-sig",
+     "mod-met-serv"
+    ],
+    "videos": [
+     "m-yt-metar171",
+     "m-yt-taf182",
+     "m-yt-sigmet"
+    ],
+    "documentos": [
+     "m-ica10516",
+     "m-aip-gen35"
+    ],
+    "questoes": 45,
+    "flashcards": 25,
+    "simulado": null,
+    "tempo_min": 300,
+    "metas": [
+     "Decodificar METAR, TAF e SIGMET grupo a grupo",
+     "Diferenciar BECMG, TEMPO, PROB e FM",
+     "Saber quem elabora cada produto, na estrutura antiga e na atual"
+    ],
+    "revisoes": [
+     "met-atm",
+     "met-umid",
+     "met-pres"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 3,
+    "titulo": "Regras do ar, espaço aéreo e altimetria",
+    "assuntos": [
+     "reg-regras",
+     "reg-esp",
+     "reg-vfrifr",
+     "reg-alt",
+     "reg-sinais"
+    ],
+    "modulos": [
+     "mod-reg-regras",
+     "mod-reg-esp",
+     "mod-reg-vfrifr",
+     "mod-reg-alt",
+     "mod-reg-sinais"
+    ],
+    "videos": [
+     "m-yt-esp1",
+     "m-yt-altim"
+    ],
+    "documentos": [
+     "m-ica10012",
+     "m-ica10037"
+    ],
+    "questoes": 40,
+    "flashcards": 25,
+    "simulado": null,
+    "tempo_min": 300,
+    "metas": [
+     "Recitar a tabela de sinais luminosos para voo e solo",
+     "Descrever as classes A, C, D e G",
+     "Explicar a relação entre QNH e nível de transição"
+    ],
+    "revisoes": [
+     "met-metar",
+     "met-taf",
+     "met-sig",
+     "met-serv"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 4,
+    "titulo": "Performance de jatos",
+    "assuntos": [
+     "prf-vel",
+     "prf-pista",
+     "prf-dec",
+     "prf-pouso"
+    ],
+    "modulos": [
+     "mod-prf-vel",
+     "mod-prf-pista",
+     "mod-prf-dec",
+     "mod-prf-pouso"
+    ],
+    "videos": [
+     "m-yt-vspeeds",
+     "m-yt-prepazul",
+     "m-yt-pista15"
+    ],
+    "documentos": [
+     "m-rbac25",
+     "m-rbac154"
+    ],
+    "questoes": 40,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 300,
+    "metas": [
+     "Definir V1, VR, V2 e VREF e seus limites",
+     "Calcular TODA, ASDA e LDA",
+     "Diferenciar landing climb de approach climb"
+    ],
+    "revisoes": [
+     "reg-regras",
+     "reg-esp",
+     "reg-vfrifr",
+     "reg-alt",
+     "reg-sinais",
+     "met-atm",
+     "met-umid",
+     "met-pres"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 5,
+    "titulo": "Alta velocidade, estabilidade e peso e balanceamento",
+    "assuntos": [
+     "aer-forcas",
+     "aer-estab",
+     "aer-mach",
+     "aer-choque",
+     "peb-def",
+     "peb-cg"
+    ],
+    "modulos": [
+     "mod-aer-forcas",
+     "mod-aer-estab",
+     "mod-aer-mach",
+     "mod-aer-choque",
+     "mod-peb-def",
+     "mod-peb-cg"
+    ],
+    "videos": [
+     "m-yt-aerofolio",
+     "m-yt-altavel",
+     "m-yt-peb1"
+    ],
+    "documentos": [
+     "m-afh",
+     "m-phak05",
+     "m-phak10"
+    ],
+    "questoes": 40,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 300,
+    "metas": [
+     "Explicar Mach crítico, Mach tuck e Dutch roll",
+     "Calcular número de Mach e CG",
+     "Calcular a carga paga máxima pelos três limites"
+    ],
+    "revisoes": [
+     "prf-vel",
+     "prf-pista",
+     "prf-dec",
+     "prf-pouso",
+     "met-metar",
+     "met-taf",
+     "met-sig",
+     "met-serv"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 6,
+    "titulo": "Fenômenos adversos, ATS e navegação IFR",
+    "assuntos": [
+     "met-ws",
+     "met-cb",
+     "met-gelo",
+     "reg-fpl",
+     "reg-ats",
+     "nav-radio",
+     "nav-proc"
+    ],
+    "modulos": [
+     "mod-met-ws",
+     "mod-met-cb",
+     "mod-met-gelo",
+     "mod-reg-fpl",
+     "mod-reg-ats",
+     "mod-nav-radio",
+     "mod-nav-proc"
+    ],
+    "videos": [
+     "m-yt-metar174",
+     "m-yt-trov163",
+     "m-yt-gelo162",
+     "m-yt-sep"
+    ],
+    "documentos": [
+     "m-awh",
+     "m-ica10011",
+     "m-ica10037",
+     "m-phak16"
+    ],
+    "questoes": 40,
+    "flashcards": 20,
+    "simulado": "sim-azul-2",
+    "tempo_min": 300,
+    "metas": [
+     "Descrever a sequência do microburst",
+     "Conhecer validade do plano de voo e os prazos em transição",
+     "Resolver QDM, radiais e velocidades de espera"
+    ],
+    "revisoes": [
+     "aer-forcas",
+     "aer-estab",
+     "aer-mach",
+     "aer-choque",
+     "peb-def",
+     "peb-cg",
+     "reg-regras",
+     "reg-esp",
+     "reg-vfrifr",
+     "reg-alt",
+     "reg-sinais"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 7,
+    "titulo": "Revisão geral e simulado final",
+    "assuntos": [
+     "reg-ssr",
+     "reg-ad",
+     "sis-121",
+     "sis-crm"
+    ],
+    "modulos": [
+     "mod-reg-ssr",
+     "mod-reg-ad",
+     "mod-sis-121",
+     "mod-sis-crm"
+    ],
+    "videos": [
+     "m-yt-crm"
+    ],
+    "documentos": [
+     "m-ica10037",
+     "m-aip-ad11",
+     "m-rbac121",
+     "m-phak17"
+    ],
+    "questoes": 20,
+    "flashcards": 40,
+    "simulado": "sim-azul-3",
+    "tempo_min": 240,
+    "metas": [
+     "Zerar o caderno de erros",
+     "Rever as pegadinhas de bancos antigos",
+     "Atingir 80% no simulado final"
+    ],
+    "revisoes": [
+     "met-ws",
+     "met-cb",
+     "met-gelo",
+     "reg-fpl",
+     "reg-ats",
+     "nav-radio",
+     "nav-proc",
+     "prf-vel",
+     "prf-pista",
+     "prf-dec",
+     "prf-pouso"
+    ],
+    "criterio": "Pelo menos 80% no simulado e nenhuma disciplina abaixo de 70%."
+   }
+  ]
+ },
+ {
+  "id": "plano-15",
+  "titulo": "Preparação intermediária de 15 dias",
+  "descricao": "Cerca de 3 horas por dia. Cobre todas as disciplinas, com um simulado a cada quatro ou cinco dias.",
+  "dias": [
+   {
+    "dia": 1,
+    "titulo": "Diagnóstico e atmosfera",
+    "assuntos": [
+     "met-atm",
+     "met-umid"
+    ],
+    "modulos": [
+     "mod-met-atm",
+     "mod-met-umid"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-phak",
+     "m-phak12"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "simulado": "sim-azul-1",
+    "tempo_min": 180,
+    "metas": [
+     "Medir o ponto de partida",
+     "Dominar ISA, altitude pressão e base de nuvens"
+    ],
+    "revisoes": [],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 2,
+    "titulo": "Estabilidade, pressão e ventos",
+    "assuntos": [
+     "met-estab",
+     "met-pres",
+     "met-vento"
+    ],
+    "modulos": [
+     "mod-met-estab",
+     "mod-met-pres",
+     "mod-met-vento"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-awh",
+     "m-anac-glossmet"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Classificar a estabilidade pelo gradiente térmico",
+     "Definir cavado, crista e os três tipos de vento"
+    ],
+    "revisoes": [
+     "met-atm",
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 3,
+    "titulo": "Nuvens, frentes e trovoadas",
+    "assuntos": [
+     "met-nuvens",
+     "met-massas",
+     "met-cb"
+    ],
+    "modulos": [
+     "mod-met-nuvens",
+     "mod-met-massas",
+     "mod-met-cb"
+    ],
+    "videos": [
+     "m-yt-trov163"
+    ],
+    "documentos": [
+     "m-anac-glossmet",
+     "m-cptec-gloss",
+     "m-awh"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Identificar teto e visibilidade predominante",
+     "Descrever frente fria e frente quente"
+    ],
+    "revisoes": [
+     "met-estab",
+     "met-pres",
+     "met-vento"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 4,
+    "titulo": "Windshear, gelo e serviço meteorológico",
+    "assuntos": [
+     "met-ws",
+     "met-gelo",
+     "met-serv"
+    ],
+    "modulos": [
+     "mod-met-ws",
+     "mod-met-gelo",
+     "mod-met-serv"
+    ],
+    "videos": [
+     "m-yt-metar174",
+     "m-yt-gelo162"
+    ],
+    "documentos": [
+     "m-awh",
+     "m-aip-gen35"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Descrever o microburst",
+     "Diferenciar gelo claro de escarcha"
+    ],
+    "revisoes": [
+     "met-nuvens",
+     "met-massas",
+     "met-cb",
+     "met-atm",
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 5,
+    "titulo": "METAR e SPECI",
+    "assuntos": [
+     "met-metar"
+    ],
+    "modulos": [
+     "mod-met-metar"
+    ],
+    "videos": [
+     "m-yt-metar171"
+    ],
+    "documentos": [
+     "m-ica10516"
+    ],
+    "questoes": 20,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 150,
+    "metas": [
+     "Decodificar qualquer METAR brasileiro sem consulta"
+    ],
+    "revisoes": [
+     "met-ws",
+     "met-gelo",
+     "met-serv",
+     "met-estab",
+     "met-pres",
+     "met-vento"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 6,
+    "titulo": "TAF, SIGMET e SIGWX",
+    "assuntos": [
+     "met-taf",
+     "met-sig"
+    ],
+    "modulos": [
+     "mod-met-taf",
+     "mod-met-sig"
+    ],
+    "videos": [
+     "m-yt-taf182",
+     "m-yt-sigmet"
+    ],
+    "documentos": [
+     "m-ica10516"
+    ],
+    "questoes": 25,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Ler o TAF em ordem cronológica",
+     "Decodificar SIGMET e anotações de SIGWX"
+    ],
+    "revisoes": [
+     "met-metar",
+     "met-nuvens",
+     "met-massas",
+     "met-cb"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 7,
+    "titulo": "Regras do ar e espaço aéreo",
+    "assuntos": [
+     "reg-regras",
+     "reg-esp",
+     "reg-sinais"
+    ],
+    "modulos": [
+     "mod-reg-regras",
+     "mod-reg-esp",
+     "mod-reg-sinais"
+    ],
+    "videos": [
+     "m-yt-esp1"
+    ],
+    "documentos": [
+     "m-ica10012"
+    ],
+    "questoes": 25,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Aplicar o direito de passagem",
+     "Descrever as classes de espaço aéreo"
+    ],
+    "revisoes": [
+     "met-taf",
+     "met-sig",
+     "met-ws",
+     "met-gelo",
+     "met-serv"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 8,
+    "titulo": "VFR, IFR e altimetria",
+    "assuntos": [
+     "reg-vfrifr",
+     "reg-alt"
+    ],
+    "modulos": [
+     "mod-reg-vfrifr",
+     "mod-reg-alt"
+    ],
+    "videos": [
+     "m-yt-altim"
+    ],
+    "documentos": [
+     "m-ica10012",
+     "m-ica10037"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "simulado": "sim-azul-2",
+    "tempo_min": 180,
+    "metas": [
+     "Memorizar mínimos e níveis de cruzeiro",
+     "Usar a tabela de nível de transição"
+    ],
+    "revisoes": [
+     "reg-regras",
+     "reg-esp",
+     "reg-sinais",
+     "met-metar",
+     "met-atm",
+     "met-umid"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 9,
+    "titulo": "ATS, plano de voo e emergências",
+    "assuntos": [
+     "reg-ats",
+     "reg-fpl",
+     "reg-ssr"
+    ],
+    "modulos": [
+     "mod-reg-ats",
+     "mod-reg-fpl",
+     "mod-reg-ssr"
+    ],
+    "videos": [
+     "m-yt-sep"
+    ],
+    "documentos": [
+     "m-ica10037",
+     "m-ica10011"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Conhecer separações e responsabilidades na vetoração",
+     "Dominar prazos do plano de voo e códigos de emergência"
+    ],
+    "revisoes": [
+     "reg-vfrifr",
+     "reg-alt",
+     "met-taf",
+     "met-sig",
+     "met-estab",
+     "met-pres",
+     "met-vento"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 10,
+    "titulo": "Aeroportos, comunicações e velocidades de decolagem",
+    "assuntos": [
+     "reg-ad",
+     "reg-com",
+     "prf-vel"
+    ],
+    "modulos": [
+     "mod-reg-ad",
+     "mod-reg-com",
+     "mod-prf-vel"
+    ],
+    "videos": [
+     "m-yt-vspeeds"
+    ],
+    "documentos": [
+     "m-aip-ad11",
+     "m-ica10037",
+     "m-rbac25"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Conhecer barras de parada e mínimos de decolagem",
+     "Definir as velocidades de decolagem"
+    ],
+    "revisoes": [
+     "reg-ats",
+     "reg-fpl",
+     "reg-ssr",
+     "reg-regras",
+     "reg-esp",
+     "reg-sinais",
+     "met-nuvens",
+     "met-massas",
+     "met-cb"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 11,
+    "titulo": "Pista e decolagem",
+    "assuntos": [
+     "prf-pista",
+     "prf-dec"
+    ],
+    "modulos": [
+     "mod-prf-pista",
+     "mod-prf-dec"
+    ],
+    "videos": [
+     "m-yt-prepazul"
+    ],
+    "documentos": [
+     "m-rbac154",
+     "m-rbac25"
+    ],
+    "questoes": 30,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Calcular distâncias declaradas",
+     "Conhecer segmentos e gradientes"
+    ],
+    "revisoes": [
+     "reg-ad",
+     "reg-com",
+     "prf-vel",
+     "reg-vfrifr",
+     "reg-alt",
+     "met-ws",
+     "met-gelo",
+     "met-serv"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 12,
+    "titulo": "Subida, cruzeiro, pouso e arremetida",
+    "assuntos": [
+     "prf-sub",
+     "prf-pouso"
+    ],
+    "modulos": [
+     "mod-prf-sub",
+     "mod-prf-pouso"
+    ],
+    "videos": [
+     "m-yt-pista15"
+    ],
+    "documentos": [
+     "m-ecfr25b",
+     "m-rbac25"
+    ],
+    "questoes": 25,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Diferenciar landing climb e approach climb",
+     "Calcular distância de pouso requerida"
+    ],
+    "revisoes": [
+     "prf-pista",
+     "prf-dec",
+     "reg-ats",
+     "reg-fpl",
+     "reg-ssr",
+     "met-metar"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 13,
+    "titulo": "Peso e balanceamento e teoria de voo",
+    "assuntos": [
+     "peb-def",
+     "peb-cg",
+     "aer-forcas",
+     "aer-arrasto"
+    ],
+    "modulos": [
+     "mod-peb-def",
+     "mod-peb-cg",
+     "mod-aer-forcas",
+     "mod-aer-arrasto"
+    ],
+    "videos": [
+     "m-yt-peb1",
+     "m-yt-aerofolio"
+    ],
+    "documentos": [
+     "m-phak10",
+     "m-afh",
+     "m-phak05"
+    ],
+    "questoes": 30,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 210,
+    "metas": [
+     "Calcular carga paga e CG",
+     "Explicar forças, estol e fator de carga"
+    ],
+    "revisoes": [
+     "prf-sub",
+     "prf-pouso",
+     "reg-ad",
+     "reg-com",
+     "prf-vel",
+     "met-taf",
+     "met-sig"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 14,
+    "titulo": "Estabilidade e alta velocidade",
+    "assuntos": [
+     "aer-estab",
+     "aer-mach",
+     "aer-choque"
+    ],
+    "modulos": [
+     "mod-aer-estab",
+     "mod-aer-mach",
+     "mod-aer-choque"
+    ],
+    "videos": [
+     "m-yt-altavel"
+    ],
+    "documentos": [
+     "m-phak05"
+    ],
+    "questoes": 30,
+    "flashcards": 20,
+    "simulado": "sim-azul-3",
+    "tempo_min": 210,
+    "metas": [
+     "Explicar Dutch roll, Mach crítico e Mach tuck",
+     "Calcular Mach e TAS"
+    ],
+    "revisoes": [
+     "peb-def",
+     "peb-cg",
+     "aer-forcas",
+     "aer-arrasto",
+     "prf-pista",
+     "prf-dec",
+     "reg-regras",
+     "reg-esp",
+     "reg-sinais"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 15,
+    "titulo": "Navegação IFR, sistemas e revisão final",
+    "assuntos": [
+     "nav-radio",
+     "nav-ils",
+     "nav-proc",
+     "nav-pbn",
+     "sis-motor",
+     "sis-121",
+     "sis-crm"
+    ],
+    "modulos": [
+     "mod-nav-radio",
+     "mod-nav-ils",
+     "mod-nav-proc",
+     "mod-nav-pbn",
+     "mod-sis-motor",
+     "mod-sis-121",
+     "mod-sis-crm"
+    ],
+    "videos": [
+     "m-yt-vor",
+     "m-yt-procifr",
+     "m-yt-espera1",
+     "m-yt-crm"
+    ],
+    "documentos": [
+     "m-phak16",
+     "m-aip-enr15",
+     "m-iph",
+     "m-afh13"
+    ],
+    "questoes": 35,
+    "flashcards": 40,
+    "simulado": "sim-azul-4",
+    "tempo_min": 240,
+    "metas": [
+     "Fechar as lacunas de navegação e sistemas",
+     "Zerar o caderno de erros"
+    ],
+    "revisoes": [
+     "aer-estab",
+     "aer-mach",
+     "aer-choque",
+     "prf-sub",
+     "prf-pouso",
+     "reg-vfrifr",
+     "reg-alt",
+     "met-atm",
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 80% no simulado final."
+   }
+  ]
+ },
+ {
+  "id": "plano-30",
+  "titulo": "Preparação completa de 30 dias",
+  "descricao": "Cerca de 2 horas por dia. Um assunto por dia, com revisões espaçadas e quatro simulados.",
+  "dias": [
+   {
+    "dia": 1,
+    "titulo": "Diagnóstico inicial",
+    "assuntos": [
+     "met-atm"
+    ],
+    "modulos": [
+     "mod-met-atm"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-phak"
+    ],
+    "questoes": 15,
+    "flashcards": 10,
+    "simulado": "sim-azul-1",
+    "tempo_min": 150,
+    "metas": [
+     "Medir o ponto de partida",
+     "Rever a atmosfera padrão"
+    ],
+    "revisoes": [],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 2,
+    "titulo": "Umidade e base de nuvens",
+    "assuntos": [
+     "met-umid"
+    ],
+    "modulos": [
+     "mod-met-umid"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-phak12"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Calcular base de nuvens e ponto de orvalho"
+    ],
+    "revisoes": [
+     "met-atm"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 3,
+    "titulo": "Processos adiabáticos e estabilidade",
+    "assuntos": [
+     "met-estab"
+    ],
+    "modulos": [
+     "mod-met-estab"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-awh"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Classificar a estabilidade"
+    ],
+    "revisoes": [
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 4,
+    "titulo": "Sistemas de pressão",
+    "assuntos": [
+     "met-pres"
+    ],
+    "modulos": [
+     "mod-met-pres"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-anac-glossmet"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Definir cavado, crista, alta e baixa"
+    ],
+    "revisoes": [
+     "met-estab",
+     "met-atm"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 5,
+    "titulo": "Ventos e circulação",
+    "assuntos": [
+     "met-vento"
+    ],
+    "modulos": [
+     "mod-met-vento"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-awh"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Diferenciar os tipos de vento"
+    ],
+    "revisoes": [
+     "met-pres",
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 6,
+    "titulo": "Nuvens, nevoeiro e visibilidade",
+    "assuntos": [
+     "met-nuvens"
+    ],
+    "modulos": [
+     "mod-met-nuvens"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-anac-glossmet"
+    ],
+    "questoes": 14,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 100,
+    "metas": [
+     "Identificar teto, RVR e visibilidade predominante"
+    ],
+    "revisoes": [
+     "met-vento",
+     "met-estab"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 7,
+    "titulo": "Massas de ar, frentes e trovoadas",
+    "assuntos": [
+     "met-massas",
+     "met-cb"
+    ],
+    "modulos": [
+     "mod-met-massas",
+     "mod-met-cb"
+    ],
+    "videos": [
+     "m-yt-trov163"
+    ],
+    "documentos": [
+     "m-cptec-gloss",
+     "m-awh"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Descrever frentes e estágios da trovoada"
+    ],
+    "revisoes": [
+     "met-nuvens",
+     "met-pres"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 8,
+    "titulo": "Windshear e gelo",
+    "assuntos": [
+     "met-ws",
+     "met-gelo"
+    ],
+    "modulos": [
+     "mod-met-ws",
+     "mod-met-gelo"
+    ],
+    "videos": [
+     "m-yt-metar174",
+     "m-yt-gelo162"
+    ],
+    "documentos": [
+     "m-awh"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Descrever o microburst e os tipos de gelo"
+    ],
+    "revisoes": [
+     "met-massas",
+     "met-cb",
+     "met-vento",
+     "met-atm"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 9,
+    "titulo": "METAR e SPECI",
+    "assuntos": [
+     "met-metar"
+    ],
+    "modulos": [
+     "mod-met-metar"
+    ],
+    "videos": [
+     "m-yt-metar171"
+    ],
+    "documentos": [
+     "m-ica10516"
+    ],
+    "questoes": 20,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Decodificar METAR e SPECI"
+    ],
+    "revisoes": [
+     "met-ws",
+     "met-gelo",
+     "met-nuvens",
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 10,
+    "titulo": "TAF",
+    "assuntos": [
+     "met-taf"
+    ],
+    "modulos": [
+     "mod-met-taf"
+    ],
+    "videos": [
+     "m-yt-taf182"
+    ],
+    "documentos": [
+     "m-ica10516"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Ler o TAF em ordem cronológica"
+    ],
+    "revisoes": [
+     "met-metar",
+     "met-massas",
+     "met-cb",
+     "met-estab"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 11,
+    "titulo": "SIGMET, SIGWX e serviço meteorológico",
+    "assuntos": [
+     "met-sig",
+     "met-serv"
+    ],
+    "modulos": [
+     "mod-met-sig",
+     "mod-met-serv"
+    ],
+    "videos": [
+     "m-yt-sigmet"
+    ],
+    "documentos": [
+     "m-ica10516",
+     "m-aip-gen35"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "simulado": "sim-azul-2",
+    "tempo_min": 120,
+    "metas": [
+     "Decodificar SIGMET",
+     "Saber quem elabora cada produto"
+    ],
+    "revisoes": [
+     "met-taf",
+     "met-ws",
+     "met-gelo",
+     "met-pres"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 12,
+    "titulo": "Regras do ar e sinais luminosos",
+    "assuntos": [
+     "reg-regras",
+     "reg-sinais"
+    ],
+    "modulos": [
+     "mod-reg-regras",
+     "mod-reg-sinais"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-ica10012"
+    ],
+    "questoes": 18,
+    "flashcards": 20,
+    "simulado": null,
+    "tempo_min": 110,
+    "metas": [
+     "Aplicar o direito de passagem",
+     "Recitar a tabela de sinais"
+    ],
+    "revisoes": [
+     "met-sig",
+     "met-serv",
+     "met-metar",
+     "met-vento"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 13,
+    "titulo": "Espaço aéreo",
+    "assuntos": [
+     "reg-esp"
+    ],
+    "modulos": [
+     "mod-reg-esp"
+    ],
+    "videos": [
+     "m-yt-esp1"
+    ],
+    "documentos": [
+     "m-ica10012"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Descrever as classes A a G"
+    ],
+    "revisoes": [
+     "reg-regras",
+     "reg-sinais",
+     "met-taf",
+     "met-nuvens"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 14,
+    "titulo": "Regras VFR e IFR",
+    "assuntos": [
+     "reg-vfrifr"
+    ],
+    "modulos": [
+     "mod-reg-vfrifr"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-ica10012"
+    ],
+    "questoes": 14,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 100,
+    "metas": [
+     "Memorizar mínimos, alturas e níveis"
+    ],
+    "revisoes": [
+     "reg-esp",
+     "met-sig",
+     "met-serv",
+     "met-massas",
+     "met-cb"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 15,
+    "titulo": "Altimetria",
+    "assuntos": [
+     "reg-alt"
+    ],
+    "modulos": [
+     "mod-reg-alt"
+    ],
+    "videos": [
+     "m-yt-altim"
+    ],
+    "documentos": [
+     "m-ica10037"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Usar a tabela de nível de transição"
+    ],
+    "revisoes": [
+     "reg-vfrifr",
+     "reg-regras",
+     "reg-sinais",
+     "met-ws",
+     "met-gelo",
+     "met-atm"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 16,
+    "titulo": "ATS e separações",
+    "assuntos": [
+     "reg-ats"
+    ],
+    "modulos": [
+     "mod-reg-ats"
+    ],
+    "videos": [
+     "m-yt-sep"
+    ],
+    "documentos": [
+     "m-ica10037"
+    ],
+    "questoes": 14,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 100,
+    "metas": [
+     "Conhecer serviços, separações e vetoração"
+    ],
+    "revisoes": [
+     "reg-alt",
+     "reg-esp",
+     "met-metar",
+     "met-umid"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 17,
+    "titulo": "Plano de voo e emergências",
+    "assuntos": [
+     "reg-fpl",
+     "reg-ssr"
+    ],
+    "modulos": [
+     "mod-reg-fpl",
+     "mod-reg-ssr"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-ica10011",
+     "m-ica10037"
+    ],
+    "questoes": 18,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Dominar prazos do plano de voo e códigos especiais"
+    ],
+    "revisoes": [
+     "reg-ats",
+     "reg-vfrifr",
+     "met-taf",
+     "met-estab"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 18,
+    "titulo": "Aeroportos e comunicações",
+    "assuntos": [
+     "reg-ad",
+     "reg-com"
+    ],
+    "modulos": [
+     "mod-reg-ad",
+     "mod-reg-com"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-aip-ad11",
+     "m-ica10037"
+    ],
+    "questoes": 16,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 110,
+    "metas": [
+     "Conhecer barras de parada, luzes e cotejamento"
+    ],
+    "revisoes": [
+     "reg-fpl",
+     "reg-ssr",
+     "reg-alt",
+     "met-sig",
+     "met-serv",
+     "met-pres"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 19,
+    "titulo": "Velocidades de decolagem",
+    "assuntos": [
+     "prf-vel"
+    ],
+    "modulos": [
+     "mod-prf-vel"
+    ],
+    "videos": [
+     "m-yt-vspeeds"
+    ],
+    "documentos": [
+     "m-rbac25"
+    ],
+    "questoes": 15,
+    "flashcards": 10,
+    "simulado": "sim-azul-3",
+    "tempo_min": 100,
+    "metas": [
+     "Definir V1, VR, V2, VREF e VSR"
+    ],
+    "revisoes": [
+     "reg-ad",
+     "reg-com",
+     "reg-ats",
+     "reg-regras",
+     "reg-sinais",
+     "met-vento"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 20,
+    "titulo": "Distâncias declaradas",
+    "assuntos": [
+     "prf-pista"
+    ],
+    "modulos": [
+     "mod-prf-pista"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-rbac154"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 100,
+    "metas": [
+     "Calcular TORA, TODA, ASDA e LDA"
+    ],
+    "revisoes": [
+     "prf-vel",
+     "reg-fpl",
+     "reg-ssr",
+     "reg-esp",
+     "met-nuvens"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 21,
+    "titulo": "Performance de decolagem",
+    "assuntos": [
+     "prf-dec"
+    ],
+    "modulos": [
+     "mod-prf-dec"
+    ],
+    "videos": [
+     "m-yt-prepazul"
+    ],
+    "documentos": [
+     "m-rbac25"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 110,
+    "metas": [
+     "Conhecer segmentos, gradientes e fatores"
+    ],
+    "revisoes": [
+     "prf-pista",
+     "reg-ad",
+     "reg-com",
+     "reg-vfrifr",
+     "met-massas",
+     "met-cb"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 22,
+    "titulo": "Subida, cruzeiro, pouso e arremetida",
+    "assuntos": [
+     "prf-sub",
+     "prf-pouso"
+    ],
+    "modulos": [
+     "mod-prf-sub",
+     "mod-prf-pouso"
+    ],
+    "videos": [
+     "m-yt-pista15"
+    ],
+    "documentos": [
+     "m-ecfr25b",
+     "m-rbac25"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Diferenciar landing climb e approach climb"
+    ],
+    "revisoes": [
+     "prf-dec",
+     "prf-vel",
+     "reg-alt",
+     "met-ws",
+     "met-gelo"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 23,
+    "titulo": "Peso e balanceamento",
+    "assuntos": [
+     "peb-def",
+     "peb-cg"
+    ],
+    "modulos": [
+     "mod-peb-def",
+     "mod-peb-cg"
+    ],
+    "videos": [
+     "m-yt-peb1"
+    ],
+    "documentos": [
+     "m-phak10"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Calcular carga paga e CG"
+    ],
+    "revisoes": [
+     "prf-sub",
+     "prf-pouso",
+     "prf-pista",
+     "reg-ats",
+     "met-metar"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 24,
+    "titulo": "Forças, arrasto e estol",
+    "assuntos": [
+     "aer-forcas",
+     "aer-arrasto"
+    ],
+    "modulos": [
+     "mod-aer-forcas",
+     "mod-aer-arrasto"
+    ],
+    "videos": [
+     "m-yt-aerofolio"
+    ],
+    "documentos": [
+     "m-afh",
+     "m-phak05"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 110,
+    "metas": [
+     "Explicar forças, camada limite e fator de carga"
+    ],
+    "revisoes": [
+     "peb-def",
+     "peb-cg",
+     "prf-dec",
+     "reg-fpl",
+     "reg-ssr",
+     "met-taf"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 25,
+    "titulo": "Estabilidade e Dutch roll",
+    "assuntos": [
+     "aer-estab"
+    ],
+    "modulos": [
+     "mod-aer-estab"
+    ],
+    "videos": [],
+    "documentos": [
+     "m-phak05"
+    ],
+    "questoes": 12,
+    "flashcards": 10,
+    "simulado": null,
+    "tempo_min": 90,
+    "metas": [
+     "Explicar estabilidade e Dutch roll"
+    ],
+    "revisoes": [
+     "aer-forcas",
+     "aer-arrasto",
+     "prf-sub",
+     "prf-pouso",
+     "reg-ad",
+     "reg-com",
+     "met-sig",
+     "met-serv"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 26,
+    "titulo": "Mach e alta velocidade",
+    "assuntos": [
+     "aer-mach",
+     "aer-choque"
+    ],
+    "modulos": [
+     "mod-aer-mach",
+     "mod-aer-choque"
+    ],
+    "videos": [
+     "m-yt-altavel"
+    ],
+    "documentos": [
+     "m-phak05"
+    ],
+    "questoes": 20,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 120,
+    "metas": [
+     "Explicar Mach crítico e Mach tuck",
+     "Calcular Mach e TAS"
+    ],
+    "revisoes": [
+     "aer-estab",
+     "peb-def",
+     "peb-cg",
+     "prf-vel",
+     "reg-regras",
+     "reg-sinais"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 27,
+    "titulo": "Auxílios-rádio e cálculos de navegação",
+    "assuntos": [
+     "nav-basica",
+     "nav-radio"
+    ],
+    "modulos": [
+     "mod-nav-basica",
+     "mod-nav-radio"
+    ],
+    "videos": [
+     "m-yt-vor"
+    ],
+    "documentos": [
+     "m-phak16"
+    ],
+    "questoes": 16,
+    "flashcards": 10,
+    "simulado": "sim-azul-4",
+    "tempo_min": 110,
+    "metas": [
+     "Resolver QDM, radiais e cálculos mentais"
+    ],
+    "revisoes": [
+     "aer-mach",
+     "aer-choque",
+     "aer-forcas",
+     "aer-arrasto",
+     "prf-pista",
+     "reg-esp"
+    ],
+    "criterio": "Registrar a nota por disciplina e levar os erros ao caderno de erros."
+   },
+   {
+    "dia": 28,
+    "titulo": "ILS, PBN e procedimentos IFR",
+    "assuntos": [
+     "nav-ils",
+     "nav-pbn",
+     "nav-proc",
+     "nav-rota"
+    ],
+    "modulos": [
+     "mod-nav-ils",
+     "mod-nav-pbn",
+     "mod-nav-proc",
+     "mod-nav-rota"
+    ],
+    "videos": [
+     "m-yt-procifr",
+     "m-yt-espera1"
+    ],
+    "documentos": [
+     "m-aip-enr15",
+     "m-iph",
+     "m-aip-enr13"
+    ],
+    "questoes": 24,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 140,
+    "metas": [
+     "Diferenciar DA e MDA",
+     "Conhecer a espera e os segmentos"
+    ],
+    "revisoes": [
+     "nav-basica",
+     "nav-radio",
+     "aer-estab",
+     "prf-dec",
+     "reg-vfrifr"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 29,
+    "titulo": "Sistemas, RBAC 121, CRM e inglês",
+    "assuntos": [
+     "sis-motor",
+     "sis-gelo",
+     "sis-121",
+     "sis-crm",
+     "sis-ing"
+    ],
+    "modulos": [
+     "mod-sis-motor",
+     "mod-sis-gelo",
+     "mod-sis-121",
+     "mod-sis-crm",
+     "mod-sis-ing"
+    ],
+    "videos": [
+     "m-yt-crm"
+    ],
+    "documentos": [
+     "m-afh13",
+     "m-phak07",
+     "m-rbac121",
+     "m-phak17"
+    ],
+    "questoes": 26,
+    "flashcards": 15,
+    "simulado": null,
+    "tempo_min": 150,
+    "metas": [
+     "Conhecer combustível, alternativas e fatores humanos"
+    ],
+    "revisoes": [
+     "nav-ils",
+     "nav-pbn",
+     "nav-proc",
+     "nav-rota",
+     "aer-mach",
+     "aer-choque",
+     "prf-sub",
+     "prf-pouso",
+     "reg-alt"
+    ],
+    "criterio": "Pelo menos 70% de acerto nas questões dos assuntos do dia."
+   },
+   {
+    "dia": 30,
+    "titulo": "Revisão final",
+    "assuntos": [
+     "met-metar",
+     "met-taf",
+     "prf-pista",
+     "reg-alt"
+    ],
+    "modulos": [
+     "mod-met-metar",
+     "mod-met-taf",
+     "mod-prf-pista",
+     "mod-reg-alt"
+    ],
+    "videos": [
+     "m-yt-metar171",
+     "m-yt-taf182",
+     "m-yt-altim"
+    ],
+    "documentos": [
+     "m-ica10516",
+     "m-rbac154",
+     "m-ica10037"
+    ],
+    "questoes": 20,
+    "flashcards": 40,
+    "simulado": null,
+    "tempo_min": 180,
+    "metas": [
+     "Zerar o caderno de erros",
+     "Refazer um simulado e atingir 80%"
+    ],
+    "revisoes": [
+     "sis-motor",
+     "sis-gelo",
+     "sis-121",
+     "sis-crm",
+     "sis-ing",
+     "nav-basica",
+     "nav-radio",
+     "peb-def",
+     "peb-cg",
+     "reg-ats"
+    ],
+    "criterio": "Pelo menos 80% em um simulado refeito e nenhuma disciplina abaixo de 70%."
+   }
+  ]
+ }
+]

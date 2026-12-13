@@ -1,0 +1,603 @@
+[
+ {
+  "id": "A1",
+  "bloco": "A",
+  "status": "contexto",
+  "status_rotulo": "Dependente do contexto",
+  "assunto": "prf-pouso",
+  "disciplina": "PRF",
+  "confiabilidade": "Média",
+  "original": "Qual a velocidade de aproximação em um procedimento Landing Climb?",
+  "resposta_candidato": "1.3 Vs",
+  "reconstruido": "Em que velocidade é demonstrado o gradiente de landing climb de um avião categoria transporte?",
+  "validacao": "A resposta 1,3 Vs corresponde à redação antiga das regras de certificação, anterior à adoção da velocidade de estol de referência (VSR). Na redação atual do 14 CFR 25.119, adotado pelo RBAC 25, a velocidade é a VREF, que não pode ser inferior a 1,23 VSR0. Os dois valores são praticamente equivalentes, porque a antiga velocidade de estol mínima valia cerca de 94% da VSR.",
+  "resposta_fundamentada": "Hoje: VREF, com gradiente mínimo de 3,2%, todos os motores, configuração de pouso e o empuxo disponível 8 segundos após o avanço das manetes. Em banco antigo: 1,3 Vs.",
+  "pegadinha": "Trocar landing climb (todos os motores, configuração de pouso, 3,2%) por approach climb (um motor inoperante, configuração de aproximação, 2,1% nos bimotores).",
+  "materiais": [
+   "m-cfr25119",
+   "m-ecfr25b",
+   "m-rbac25",
+   "m-v1-climb"
+  ],
+  "questoes": [
+   "PRF-0041"
+  ],
+  "modulo": "mod-prf-pouso"
+ },
+ {
+  "id": "A2",
+  "bloco": "A",
+  "status": "incorreta",
+  "status_rotulo": "Resposta incorreta",
+  "assunto": "met-pres",
+  "disciplina": "MET",
+  "confiabilidade": "Alta",
+  "original": "Pergunta de cavado/cunha ou crista",
+  "resposta_candidato": "Cavado: area de alta pressao, sistema aberto, pressoes diminuem pra periferia. Cunha ou crista: baixa pressao, sistema aberto, aumentam para periferia",
+  "reconstruido": "Qual alternativa caracteriza corretamente um cavado (ou uma crista)?",
+  "validacao": "O candidato inverteu as definições. O glossário de meteorologia da ANAC define cavado como área alongada de baixa pressão, oposto de crista, e crista como área alongada de alta pressão.",
+  "resposta_fundamentada": "Cavado: área alongada de baixa pressão, sistema aberto, pressões aumentam do eixo para a periferia, mau tempo. Crista ou cunha: área alongada de alta pressão, sistema aberto, pressões diminuem para a periferia, tempo estável.",
+  "pegadinha": "O enunciado pode descrever o sistema apenas pela variação de pressão para a periferia.",
+  "materiais": [
+   "m-anac-glossmet",
+   "m-cptec-gloss",
+   "m-ead-pressao"
+  ],
+  "questoes": [
+   "MET-0021"
+  ],
+  "modulo": "mod-met-pres"
+ },
+ {
+  "id": "A3",
+  "bloco": "A",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "aer-forcas",
+  "disciplina": "AER",
+  "confiabilidade": "Alta",
+  "original": "A força que atua na mesma direção e sentido contrário do vento relativo denomina-se",
+  "resposta_candidato": "Tração (Arrasto seria direção e sentido iguais)",
+  "reconstruido": null,
+  "validacao": "Correta como resposta esperada pelo banco. O arrasto é a componente da resultante aerodinâmica paralela ao vento relativo e no mesmo sentido dele. A força de mesma direção e sentido contrário é a tração. Ressalva: a rigor, a tração atua ao longo do eixo de empuxo, que só coincide com a trajetória em pequenos ângulos de ataque.",
+  "resposta_fundamentada": "Tração.",
+  "pegadinha": "A palavra decisiva é sentido. Quem lê depressa marca arrasto.",
+  "materiais": [
+   "m-phak05"
+  ],
+  "questoes": [
+   "AER-0001"
+  ],
+  "modulo": "mod-aer-forcas"
+ },
+ {
+  "id": "A4",
+  "bloco": "A",
+  "status": "insuficiente",
+  "status_rotulo": "Informação insuficiente",
+  "assunto": "reg-sinais",
+  "disciplina": "REG",
+  "confiabilidade": "Baixa",
+  "original": "Alguma de sinal luminoso",
+  "resposta_candidato": null,
+  "reconstruido": null,
+  "validacao": "O candidato não lembrou qual sinal foi cobrado. É possível apenas indicar o tema e estudar a tabela completa.",
+  "resposta_fundamentada": "Em voo: verde contínuo, livre pouso; vermelho contínuo, dê passagem e continue no circuito; verde intermitente, regresse para pousar; vermelho intermitente, aeródromo impraticável, não pouse; branco intermitente, pouse neste aeródromo e dirija-se ao pátio. No solo: verde contínuo, livre decolagem; vermelho contínuo, pare; verde intermitente, livre táxi; vermelho intermitente, afaste-se da área de pouso em uso; branco intermitente, regresse ao ponto de partida.",
+  "pegadinha": "O mesmo sinal tem significados diferentes para aeronave em voo e no solo. Não existe branco contínuo.",
+  "materiais": [
+   "m-ica10012",
+   "m-lift-sinais"
+  ],
+  "questoes": [
+   "REG-0053"
+  ],
+  "modulo": "mod-reg-sinais"
+ },
+ {
+  "id": "A5",
+  "bloco": "A",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "reg-regras",
+  "disciplina": "REG",
+  "confiabilidade": "Alta",
+  "original": "Direito de passagem com aeronaves frente a frente",
+  "resposta_candidato": "Ambas para a direita",
+  "reconstruido": null,
+  "validacao": "Correta. Conferida na ICA 100-12 (item 4.2.3.2 na edição de 2016); a regra é a do Anexo 2 da ICAO e não mudou.",
+  "resposta_fundamentada": "Ambas as aeronaves alteram o rumo para a direita.",
+  "pegadinha": null,
+  "materiais": [
+   "m-ica10012",
+   "m-ica10012-2016"
+  ],
+  "questoes": [
+   "REG-0001"
+  ],
+  "modulo": "mod-reg-regras"
+ },
+ {
+  "id": "A6",
+  "bloco": "A",
+  "status": "pendente",
+  "status_rotulo": "Validação pendente",
+  "assunto": "reg-fpl",
+  "disciplina": "REG",
+  "confiabilidade": "Média",
+  "original": "Tempo para enivar uma CNL/CHG/DLA",
+  "resposta_candidato": "35min após EOBT",
+  "reconstruido": "Até quando podem ser apresentadas as mensagens CNL, CHG e DLA de um plano de voo?",
+  "validacao": "A resposta corresponde à regra antiga. Na AIP ENR 1.10 consultada (emenda de outubro de 2026), as mensagens CHG e DLA do plano completo podiam ser apresentadas até 35 minutos além da EOBT, e o cancelamento, enquanto o plano estivesse válido. Segundo fontes secundárias, a ICA 100-11 de 2026, em vigor desde 26/11/2026, admite CHG e DLA durante toda a vigência do plano, que termina 45 minutos após a EOBT. O texto primário da nova ICA não pôde ser lido: o portal do DECEA só exibiu o primeiro artigo.",
+  "resposta_fundamentada": "Banco antigo: 35 minutos após a EOBT. Regra nova, a confirmar no texto oficial: durante a vigência do plano, até 45 minutos após a EOBT. Prazo específico de CNL na nova ICA: não verificado.",
+  "pegadinha": "A validade do plano (45 minutos) e o prazo antigo das mensagens (35 minutos) aparecem lado a lado nas alternativas.",
+  "materiais": [
+   "m-aip-enr110",
+   "m-ica10011",
+   "m-gdv-ica10011",
+   "m-esob-ica10011"
+  ],
+  "questoes": [
+   "REG-0037"
+  ],
+  "modulo": "mod-reg-fpl"
+ },
+ {
+  "id": "A7",
+  "bloco": "A",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "aer-choque",
+  "disciplina": "AER",
+  "confiabilidade": "Alta",
+  "original": "Qual mecanismo corrige/evita o tuck under?",
+  "resposta_candidato": "Mach Trimm",
+  "reconstruido": null,
+  "validacao": "Correta. O Mach trim, ou compensador de Mach, ajusta automaticamente a compensação para contrariar a tendência de picar em regime transônico.",
+  "resposta_fundamentada": "Mach trim.",
+  "pegadinha": "Yaw damper entre as alternativas: ele trata do Dutch roll, não do tuck under.",
+  "materiais": [
+   "m-afh-gloss",
+   "m-sky-machtuck",
+   "m-ac61107"
+  ],
+  "questoes": [
+   "AER-0033"
+  ],
+  "modulo": "mod-aer-choque"
+ },
+ {
+  "id": "A8",
+  "bloco": "A",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "confiabilidade": "Alta",
+  "original": "Comprimento efetivo corrigido para obstaculos, vento e slope",
+  "resposta_candidato": "Retificado",
+  "reconstruido": null,
+  "validacao": "Correta na terminologia das apostilas brasileiras de performance: comprimento real (físico), comprimento efetivo (real corrigido para obstáculos) e comprimento retificado (efetivo corrigido para vento e declividade).",
+  "resposta_fundamentada": "Comprimento retificado.",
+  "pegadinha": "Os três termos aparecem juntos nas alternativas. O efetivo já inclui a correção de obstáculos.",
+  "materiais": [
+   "m-resumao",
+   "m-blog-perf"
+  ],
+  "questoes": [
+   "PRF-0016"
+  ],
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "A9",
+  "bloco": "A",
+  "status": "insuficiente",
+  "status_rotulo": "Informação insuficiente",
+  "assunto": "reg-ad",
+  "disciplina": "REG",
+  "confiabilidade": "Baixa",
+  "original": "SBGR com 0200 de RVR sem stop bar, pode solicitar autorização de trafego?…",
+  "resposta_candidato": null,
+  "reconstruido": "Enunciado truncado. Cenário: Guarulhos com RVR de 200 m e sem barras de parada; pergunta-se se pode ser solicitada a autorização de tráfego.",
+  "validacao": "Não é possível determinar a resposta. A AIP Brasil AD 1.1 exige barras de parada em todas as posições de espera para operações com RVR inferior a 350 m, mas uma nota admite compensar a ausência por outros meios, como limitar aeronaves e veículos na área de manobras. Segundo a pesquisa anterior, a publicação de Guarulhos prevê um movimento por vez com RVR entre 400 m e 200 m. Além disso, autorização de tráfego (a autorização do plano) não é o mesmo que autorização de decolagem.",
+  "resposta_fundamentada": "Duas leituras possíveis. Se a pergunta trata da autorização de tráfego, ela em tese pode ser solicitada. Se trata da operação em si, a regra geral exige barras de parada abaixo de RVR 350 m, salvo medidas de compensação.",
+  "pegadinha": "Autorização de tráfego não é autorização de decolagem.",
+  "materiais": [
+   "m-aip-ad11",
+   "m-rbac154"
+  ],
+  "questoes": [
+   "REG-0059"
+  ],
+  "modulo": "mod-reg-ad"
+ },
+ {
+  "id": "B1",
+  "bloco": "B",
+  "status": "parcial",
+  "status_rotulo": "Resposta parcialmente correta",
+  "assunto": "met-serv",
+  "disciplina": "MET",
+  "confiabilidade": "Média",
+  "original": "1- quem confecciona o Metar, taf e sigmet, respectivamente: EMS CMA CNMA",
+  "resposta_candidato": "EMS CMA CNMA",
+  "reconstruido": null,
+  "validacao": "Parcialmente correta. O METAR é confeccionado pela EMS, o que confere com a AIP Brasil GEN 3.5. O TAF, na estrutura antiga, era do CMA-1; hoje é produto do CMI, órgão operacional do CIMAER, e do CMA-1 de Guarulhos, da NAV Brasil. O SIGMET, na estrutura antiga, era do CMV, não do CNMA; hoje também é do CMI.",
+  "resposta_fundamentada": "Estrutura atual: EMS; CMI do CIMAER; CMI do CIMAER. Banco antigo: EMS; CMA-1; CMV.",
+  "pegadinha": "CNMA como alternativa para SIGMET.",
+  "materiais": [
+   "m-aip-gen35",
+   "m-cimaer-hist",
+   "m-navbrasil-met"
+  ],
+  "questoes": [
+   "MET-0062"
+  ],
+  "modulo": "mod-met-serv"
+ },
+ {
+  "id": "B2",
+  "bloco": "B",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "confiabilidade": "Alta",
+  "original": "2- incluindo a stopway numa pista, aumentará: A) ASDA B) v1 C)v2 D) distancia de decolagem",
+  "resposta_candidato": null,
+  "reconstruido": "A inclusão de uma stopway em uma pista aumentará: A) ASDA; B) V1; C) V2; D) distância de decolagem.",
+  "validacao": "O candidato não registrou a alternativa marcada. A resposta tecnicamente defensável é ASDA: ASDA = TORA + stopway. A V1 pode aumentar como consequência, mas não é o efeito direto.",
+  "resposta_fundamentada": "ASDA.",
+  "pegadinha": "V1 é uma alternativa atraente, porque a stopway de fato permite V1 maior.",
+  "materiais": [
+   "m-rbac154",
+   "m-sky-stopway"
+  ],
+  "questoes": [
+   "PRF-0011"
+  ],
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "B3",
+  "bloco": "B",
+  "status": "pendente",
+  "status_rotulo": "Validação pendente",
+  "assunto": "aer-estab",
+  "disciplina": "AER",
+  "confiabilidade": "Baixa",
+  "original": "3- num movimento de dutch roll para a direita, como o piloto deve proceder?",
+  "resposta_candidato": null,
+  "reconstruido": null,
+  "validacao": "O candidato não lembrou as alternativas nem a resposta. O yaw damper é a proteção primária. Para a ação manual, materiais de treinamento em inglês descrevem pequenos comandos de aileron contra o rolamento, sem acompanhar a oscilação com o leme; apostilas brasileiras antigas trazem respostas diferentes. O procedimento correto depende do manual de cada aeronave.",
+  "resposta_fundamentada": "Sem as alternativas não é possível fechar o gabarito. Estude a natureza do fenômeno e a função do yaw damper.",
+  "pegadinha": "Não confundir o conceito geral com o procedimento de uma aeronave específica.",
+  "materiais": [
+   "m-sky-dutch",
+   "m-ac61107",
+   "m-v1-dutch"
+  ],
+  "questoes": [
+   "AER-0020"
+  ],
+  "modulo": "mod-aer-estab"
+ },
+ {
+  "id": "B4",
+  "bloco": "B",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "aer-estab",
+  "disciplina": "AER",
+  "confiabilidade": "Alta",
+  "original": "4- nome dado ao equilibrio em que o corpo tende a voltar a condição original. Estável.",
+  "resposta_candidato": "Estável",
+  "reconstruido": null,
+  "validacao": "Correta. É o equilíbrio estável, que em aerodinâmica corresponde à estabilidade estática positiva.",
+  "resposta_fundamentada": "Estável.",
+  "pegadinha": "Estabilidade dinâmica é outro conceito: descreve o comportamento ao longo do tempo.",
+  "materiais": [
+   "m-phak05"
+  ],
+  "questoes": [
+   "AER-0016"
+  ],
+  "modulo": "mod-aer-estab"
+ },
+ {
+  "id": "B5",
+  "bloco": "B",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "confiabilidade": "Alta",
+  "original": "5- qual a proporção maxima que a clearway pode chegar em relacao ao tamanho da pista? 0,5 (marquei 0.25 errei)",
+  "resposta_candidato": "0,5 (o candidato marcou 0,25 e errou)",
+  "reconstruido": null,
+  "validacao": "Correta. O RBAC 154, seção 154.211(b), limita o comprimento da clearway à metade da TORA.",
+  "resposta_fundamentada": "0,5, isto é, metade da TORA.",
+  "pegadinha": "Na certificação existe outro limite, sobre a parte aérea da decolagem, que não deve ser confundido com o limite físico do RBAC 154.",
+  "materiais": [
+   "m-rbac154pdf",
+   "m-sky-clearway"
+  ],
+  "questoes": [
+   "PRF-0012"
+  ],
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "B6",
+  "bloco": "B",
+  "status": "insuficiente",
+  "status_rotulo": "Informação insuficiente",
+  "assunto": "met-sig",
+  "disciplina": "MET",
+  "confiabilidade": "Baixa",
+  "original": "6- era um sigmet de observação de CB encima de SBBE",
+  "resposta_candidato": null,
+  "reconstruido": null,
+  "validacao": "O candidato lembrou apenas o tema. Não há pergunta nem alternativas.",
+  "resposta_fundamentada": "Estude a estrutura do SIGMET: é emitido para uma FIR, não para um aeródromo; traz validade, fenômeno, se é observado (OBS) ou previsto (FCST), área, topo, deslocamento e tendência. O portal traz uma mensagem sintética sobre a região de Belém para treino.",
+  "pegadinha": "SIGMET sobre a região de um aeroporto não é mensagem do aeroporto.",
+  "materiais": [
+   "m-ica10516",
+   "m-sky-sigmet",
+   "m-yt-sigmet"
+  ],
+  "questoes": [
+   "MET-0090"
+  ],
+  "modulo": "mod-met-sig"
+ },
+ {
+  "id": "B7",
+  "bloco": "B",
+  "status": "contexto",
+  "status_rotulo": "Dependente do contexto",
+  "assunto": "met-ws",
+  "disciplina": "MET",
+  "confiabilidade": "Média",
+  "original": "7- em caso de uma descendente num windshear, qual efeito na aeronave? - aumenta a sustentação - perde energia cinética - n lembro as outras.",
+  "resposta_candidato": null,
+  "reconstruido": "Em uma corrente descendente associada a windshear, qual é o efeito sobre a aeronave? Alternativas lembradas: aumenta a sustentação; perde energia cinética.",
+  "validacao": "Das duas alternativas lembradas, aumenta a sustentação está errada como efeito líquido. As fontes divergem sobre o efeito imediato da corrente descendente no ângulo de ataque, mas concordam no resultado: afundamento e perda de energia. As outras alternativas não foram lembradas.",
+  "resposta_fundamentada": "Perda de energia e de performance, com afundamento abaixo da trajetória.",
+  "pegadinha": "O aumento de sustentação ocorre com vento de proa crescente, que é a primeira fase do microburst, não com a corrente descendente.",
+  "materiais": [
+   "m-ac0054",
+   "m-sky-perfshear",
+   "m-fobn-ws"
+  ],
+  "questoes": [
+   "MET-0051"
+  ],
+  "modulo": "mod-met-ws"
+ },
+ {
+  "id": "B8",
+  "bloco": "B",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "met-taf",
+  "disciplina": "MET",
+  "confiabilidade": "Alta",
+  "original": "8- no taf de sei lá aonde prevê que a temperatura maxima era de: TX29ºC",
+  "resposta_candidato": "TX29",
+  "reconstruido": null,
+  "validacao": "Correta. No TAF, TX precede a temperatura máxima prevista, seguida de dia e hora.",
+  "resposta_fundamentada": "O grupo TX29 indica temperatura máxima de 29 °C.",
+  "pegadinha": "TN é a mínima. Dia e hora vêm depois da barra.",
+  "materiais": [
+   "m-ica10516"
+  ],
+  "questoes": [
+   "MET-0080"
+  ],
+  "modulo": "mod-met-taf"
+ },
+ {
+  "id": "B9",
+  "bloco": "B",
+  "status": "insuficiente",
+  "status_rotulo": "Informação insuficiente",
+  "assunto": "reg-ats",
+  "disciplina": "REG",
+  "confiabilidade": "Baixa",
+  "original": "9-uma aeronave sob servico de vetoracao estara em espaço…",
+  "resposta_candidato": null,
+  "reconstruido": "Enunciado truncado.",
+  "validacao": "Não é possível determinar a pergunta. Leituras possíveis: a vetoração é prestada em espaço aéreo controlado, a aeronaves identificadas; ou a pergunta trata de quem responde pela separação de obstáculos durante a vetoração.",
+  "resposta_fundamentada": "A vetoração é um serviço de vigilância ATS prestado a aeronaves identificadas. Ao vetorar um voo IFR, o controlador responde pela separação de obstáculos até a aeronave retomar a navegação própria.",
+  "pegadinha": null,
+  "materiais": [
+   "m-ica10037",
+   "m-aip-enr16"
+  ],
+  "questoes": [
+   "REG-0023"
+  ],
+  "modulo": "mod-reg-ats"
+ },
+ {
+  "id": "C29",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "met-taf",
+  "disciplina": "MET",
+  "confiabilidade": "Média",
+  "original": "29- tinha um TAF perguntando a alternativa correta. E tinha FM171214 3000 A partir das 1214Z redução da visibilidade",
+  "resposta_candidato": "A partir das 1214Z redução da visibilidade",
+  "reconstruido": null,
+  "validacao": "Correta, com precisão a acrescentar: FM171214 significa a partir das 12h14 UTC do dia 17. O grupo FM substitui todas as condições anteriores por um novo conjunto completo, não apenas a visibilidade.",
+  "resposta_fundamentada": "A partir das 12h14 UTC do dia 17, as condições passam a ser as que seguem o grupo, com visibilidade de 3.000 m.",
+  "pegadinha": "Ler 1214 como intervalo das 12h às 14h, que seria BECMG 1712/1714.",
+  "materiais": [
+   "m-ica10516",
+   "m-gdv-taf"
+  ],
+  "questoes": [
+   "MET-0084"
+  ],
+  "modulo": "mod-met-taf"
+ },
+ {
+  "id": "C30",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "met-atm",
+  "disciplina": "MET",
+  "confiabilidade": "Alta",
+  "original": "30- no FL310 a -32ºC, tem-se: ISA + 15",
+  "resposta_candidato": "ISA + 15",
+  "reconstruido": null,
+  "validacao": "Correta. Temperatura ISA no FL310: 15 − 2 × 31 = −47 °C. Desvio: −32 − (−47) = +15 °C. Com 1,98 °C por 1.000 ft o resultado é +14,4 °C, arredondado para +15.",
+  "resposta_fundamentada": "ISA +15 °C.",
+  "pegadinha": "ISA −15 entre as alternativas.",
+  "materiais": [
+   "m-sky-isa"
+  ],
+  "questoes": [
+   "MET-0001"
+  ],
+  "modulo": "mod-met-atm"
+ },
+ {
+  "id": "C32",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "peb-cg",
+  "disciplina": "PEB",
+  "confiabilidade": "Alta",
+  "original": "32- aeronave tende a despregar antes da VR, por causa: CG atras",
+  "resposta_candidato": "CG atrás",
+  "reconstruido": null,
+  "validacao": "Correta. O CG traseiro reduz o momento picador e a força necessária no profundor. Outra causa possível é o compensador ajustado demais para cabrar.",
+  "resposta_fundamentada": "Centro de gravidade atrás do previsto.",
+  "pegadinha": null,
+  "materiais": [
+   "m-wbh",
+   "m-phak10"
+  ],
+  "questoes": [
+   "PEB-0007"
+  ],
+  "modulo": "mod-peb-cg"
+ },
+ {
+  "id": "C33",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "met-umid",
+  "disciplina": "MET",
+  "confiabilidade": "Alta",
+  "original": "33- base nuvem 875m e temperatura no solo 35ºC. Calcule PO no solo: 28ºC",
+  "resposta_candidato": "28 °C",
+  "reconstruido": null,
+  "validacao": "Correta. Base ≈ 125 m por grau de diferença entre temperatura e ponto de orvalho: 875 ÷ 125 = 7; 35 − 7 = 28 °C.",
+  "resposta_fundamentada": "28 °C.",
+  "pegadinha": "A alternativa 7 °C, que é a diferença.",
+  "materiais": [
+   "m-phak12"
+  ],
+  "questoes": [
+   "MET-0010"
+  ],
+  "modulo": "mod-met-umid"
+ },
+ {
+  "id": "C34",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "aer-mach",
+  "disciplina": "AER",
+  "confiabilidade": "Alta",
+  "original": "34- considere TAS 600 Vel Som 800. Informe MACH: 0.75",
+  "resposta_candidato": "0,75",
+  "reconstruido": null,
+  "validacao": "Correta. Mach = TAS ÷ velocidade do som = 600 ÷ 800 = 0,75. Os números são didáticos: não correspondem a temperaturas reais, mas a razão é o que importa.",
+  "resposta_fundamentada": "0,75.",
+  "pegadinha": "A razão invertida, 1,33.",
+  "materiais": [
+   "m-ac61107"
+  ],
+  "questoes": [
+   "AER-0025"
+  ],
+  "modulo": "mod-aer-mach"
+ },
+ {
+  "id": "C35",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "met-nuvens",
+  "disciplina": "MET",
+  "confiabilidade": "Alta",
+  "original": "35- metar usa a visibilidade: Predominante ✅ Minima Maxima Obliqua",
+  "resposta_candidato": "Predominante",
+  "reconstruido": null,
+  "validacao": "Correta. O METAR informa a visibilidade predominante. A visibilidade mínima é acrescentada, com a direção, quando for inferior a 1.500 m ou inferior a 50% da predominante e menor que 5.000 m.",
+  "resposta_fundamentada": "Predominante.",
+  "pegadinha": null,
+  "materiais": [
+   "m-ica10516"
+  ],
+  "questoes": [
+   "MET-0033"
+  ],
+  "modulo": "mod-met-nuvens"
+ },
+ {
+  "id": "C36",
+  "bloco": "C",
+  "status": "validada",
+  "status_rotulo": "Resposta validada",
+  "assunto": "reg-alt",
+  "disciplina": "REG",
+  "confiabilidade": "Alta",
+  "original": "36- olhando a tabela de altitude de transição e nivel de transição: (nao tinha a tabela, era pra lembrar dos conceitos) - quanto maior o qnh, menor o nivel de transição.",
+  "resposta_candidato": "Quanto maior o QNH, menor o nível de transição",
+  "reconstruido": null,
+  "validacao": "Correta. A AIP Brasil ENR 1.7 registra a mesma relação na forma inversa: quanto menor o QNH, maior o nível de transição.",
+  "resposta_fundamentada": "Quanto maior o QNH, menor o nível de transição.",
+  "pegadinha": "A tabela não foi fornecida na prova. Vale conhecer ao menos a faixa de QNH em torno de 1013 hPa.",
+  "materiais": [
+   "m-aip-enr17",
+   "m-anacpedia-nt"
+  ],
+  "questoes": [
+   "REG-0039"
+  ],
+  "modulo": "mod-reg-alt"
+ },
+ {
+  "id": "C37",
+  "bloco": "C",
+  "status": "insuficiente",
+  "status_rotulo": "Informação insuficiente",
+  "assunto": "prf-pouso",
+  "disciplina": "PRF",
+  "confiabilidade": "Baixa",
+  "original": "37- Durante a subida de arremetida, a velocidade da aeronave deve manter uma margem mínima de segurança equivalente a não podendo ultrapassar 1,4 vezes em configurações de aprox…",
+  "resposta_candidato": null,
+  "reconstruido": "Enunciado truncado. O trecho lembrado corresponde ao requisito de approach climb.",
+  "validacao": "O texto coincide com o 14 CFR 25.121(d): com o motor crítico inoperante, em configuração de aproximação e com o trem recolhido, a velocidade de subida não pode exceder 1,4 VSR, com gradiente mínimo de 2,1% nos bimotores. Não se sabe o que a questão perguntava.",
+  "resposta_fundamentada": "O limite de 1,4 refere-se à VSR, na approach climb.",
+  "pegadinha": "Confundir com a landing climb, demonstrada na VREF.",
+  "materiais": [
+   "m-ecfr25b",
+   "m-v1-climb"
+  ],
+  "questoes": [
+   "PRF-0043"
+  ],
+  "modulo": "mod-prf-pouso"
+ }
+]
