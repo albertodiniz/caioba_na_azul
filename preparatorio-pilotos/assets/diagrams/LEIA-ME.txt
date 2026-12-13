@@ -1,2 +1,0 @@
-Os diagramas do portal são gerados em SVG pelo arquivo js/diagrams.js.
-Esta pasta fica reservada para figuras estáticas que venham a ser adicionadas.
