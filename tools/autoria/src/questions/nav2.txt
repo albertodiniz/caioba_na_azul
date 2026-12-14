@@ -1,0 +1,182 @@
+#Q nav-basica 2 st=calculo sub=Rumos e proas
+E: Uma aeronave voa com velocidade verdadeira de 240 kt e componente de vento de través de 20 kt. Pela regra do 1 em 60, a correção de deriva necessária é de aproximadamente:
+A: 5°
+B: 12° :: Divide a velocidade pelo vento, sem aplicar a regra.
+C: 2° :: Subestima a deriva; não corresponde à proporção entre vento e velocidade.
+D: 20° :: Usa o valor do vento como se fosse o ângulo.
+X: Deriva ≈ (vento de través × 60) ÷ velocidade verdadeira = (20 × 60) ÷ 240 = 5°. A proa deve ser corrigida 5° para o lado de onde sopra o vento.
+K: Correção de deriva pela regra do 1 em 60
+S: 20 × 60 = 1.200 || 1.200 ÷ 240 = 5°
+V: 20*60/240 == 5
+R: m-phak16 ; dead reckoning – wind correction
+
+#Q nav-basica 2 st=calculo sub=Tempo, velocidade e distância
+E: Uma etapa tem 720 NM. A velocidade verdadeira é de 420 kt e há componente de vento de proa de 60 kt. O tempo de voo previsto é de:
+A: 2 h 00 min
+B: 1 h 43 min :: Ignora o vento e usa a velocidade verdadeira.
+C: 1 h 30 min :: Soma o vento de proa à velocidade verdadeira.
+D: 2 h 24 min :: Subtrai o vento duas vezes.
+X: Velocidade em relação ao solo: 420 − 60 = 360 kt. Tempo: 720 ÷ 360 = 2 horas.
+K: Tempo de voo com vento de proa
+S: 420 − 60 = 360 kt || 720 ÷ 360 = 2 h
+V: 720/(420-60) == 2
+R: m-phak16 ; time, speed and distance
+
+#Q nav-radio 2 sub=VOR
+E: Em um indicador de VOR convencional, com cinco pontos para cada lado, a deflexão total da barra de desvio corresponde a um afastamento de:
+A: 10° ou mais em relação ao curso selecionado
+B: 2,5° em relação ao curso selecionado :: Essa é a sensibilidade do localizador do ILS.
+C: 5° em relação ao curso selecionado :: Cada ponto vale 2°, e são cinco pontos.
+D: 20° em relação ao curso selecionado :: O valor é o dobro do correto.
+X: Cada ponto equivale a 2° de desvio. Perto da estação, os mesmos graus representam poucos metros, e a barra fica muito sensível.
+K: Sensibilidade do indicador de VOR
+R: m-ifh ; VOR – course deviation indicator
+
+#Q nav-radio 2 sub=VOR
+E: A indicação TO ou FROM e a posição da barra de desvio de um indicador de VOR convencional dependem:
+A: da posição da aeronave em relação à estação e do curso selecionado, e não da proa
+B: da proa da aeronave :: O indicador convencional não considera a proa.
+C: da velocidade em relação ao solo :: A velocidade não influi na indicação.
+D: da altitude da aeronave :: A altitude afeta apenas o alcance de recepção.
+X: Com o mesmo curso selecionado, a indicação é igual para qualquer proa. Por isso, voar com a proa oposta ao curso selecionado produz indicação reversa: a barra passa a se mover no sentido contrário ao esperado.
+K: Independência da proa no VOR
+P: Barra centralizada com TO não significa que a aeronave está voando para a estação.
+R: m-ifh ; VOR orientation
+
+#Q nav-radio 3 st=calculo sub=DME
+E: Uma aeronave passa exatamente sobre uma estação DME, 12.000 ft acima dela. A indicação do DME nesse momento é de aproximadamente:
+A: 2 NM
+B: 0 NM :: O equipamento mede a distância inclinada, que aqui é a própria altura.
+C: 12 NM :: Confunde milhares de pés com milhas náuticas.
+D: 0,2 NM :: Erro de uma ordem de grandeza.
+X: O DME mede a distância em linha reta até a estação. Na vertical, essa distância é a altura: 12.000 ft ÷ 6.076 ft por milha náutica ≈ 2 NM.
+K: Distância inclinada na vertical da estação
+S: 1 NM ≈ 6.076 ft || 12.000 ÷ 6.076 ≈ 2 NM
+V: abs(12000/6076 - 2) < 0.05
+R: m-sky-dme ; slant range
+
+#Q nav-radio 2 sub=QDM e QDR
+E: Em um RMI sintonizado em uma estação VOR, a ponta da agulha indica:
+A: o QDM, e a cauda indica a radial em que a aeronave se encontra
+B: a radial, e a cauda indica o QDM :: As indicações estão trocadas.
+C: a proa da aeronave :: A proa é lida no cartão giratório, sob o índice superior.
+D: a marcação relativa da estação :: A marcação relativa é lida em indicador de cartão fixo.
+X: O RMI combina o cartão de proa magnética com agulhas que apontam para as estações. A ponta dá o rumo magnético para a estação; a cauda dá o rumo a partir dela.
+K: Leitura do RMI
+R: m-ifh ; ADF and VOR bearings
+
+#Q nav-ils 2 st=calculo sub=ILS
+E: Para manter uma rampa de 3° com velocidade em relação ao solo de 140 kt, a razão de descida, pela regra prática de multiplicar a velocidade por 5, é de aproximadamente:
+A: 700 ft/min
+B: 350 ft/min :: Corresponde à metade do valor necessário.
+C: 1.400 ft/min :: Multiplica a velocidade por 10.
+D: 280 ft/min :: Multiplica a velocidade por 2.
+X: Razão de descida ≈ velocidade em relação ao solo × 5 = 140 × 5 = 700 ft/min. O valor exato para 3° fica em torno de 740 ft/min. Com vento de cauda, a velocidade em relação ao solo e a razão necessária aumentam.
+K: Razão de descida na rampa de 3°
+S: 140 × 5 = 700 ft/min
+V: 140*5 == 700 and abs(140*101.27*0.0524 - 700) < 60
+R: m-ifh ; glide path
+
+#Q nav-ils 2 sub=ILS
+E: No localizador de um ILS, a deflexão total da barra corresponde a um desvio de aproximadamente:
+A: 2,5° para cada lado do eixo, o que o torna cerca de quatro vezes mais sensível que o VOR
+B: 10° para cada lado do eixo :: Essa é a sensibilidade do VOR.
+C: 0,7° para cada lado do eixo :: Esse valor corresponde à rampa de planeio.
+D: 5° para cada lado do eixo :: Não corresponde à largura típica do localizador.
+X: A largura total do feixe do localizador fica, em geral, entre 3° e 6°, conforme o comprimento da pista, ajustada para cerca de 210 m (700 ft) de um extremo ao outro da escala na cabeceira. Por ser muito mais sensível que o VOR, exige correções pequenas de proa.
+K: Sensibilidade do localizador
+R: m-ifh ; ILS – localizer
+
+#Q nav-ils 2 sub=ILS
+E: Em um ILS equipado com marcadores, a passagem pelo marcador externo (OM) é indicada por:
+A: luz azul e sinal de áudio em traços
+B: luz âmbar e sinal alternado de pontos e traços :: Essa é a indicação do marcador médio.
+C: luz branca e sinal de pontos :: Essa é a indicação do marcador interno.
+D: luz verde contínua, sem áudio :: Não é indicação de marcador.
+X: No marcador externo, a rampa passa a cerca de 1.400 ft acima da elevação da pista; no marcador médio, a cerca de 200 ft. Em muitos procedimentos atuais, os marcadores foram substituídos por distâncias DME.
+K: Marcadores do ILS
+R: m-ifh ; ILS – marker beacons
+
+#Q nav-pbn 2 sub=RNAV
+E: Em procedimentos de navegação de área, o waypoint do tipo fly-by é aquele em que:
+A: a curva é antecipada, e a aeronave passa por dentro do ponto, sem sobrevoá-lo
+B: a aeronave deve sobrevoar o ponto antes de iniciar a curva :: Essa é a definição do waypoint fly-over.
+C: a aeronave deve entrar em espera :: O tipo de waypoint não determina espera.
+D: a navegação lateral é interrompida :: A navegação continua normalmente.
+X: O sistema calcula a antecipação da curva em função da velocidade e do ângulo. O waypoint fly-over, representado nas cartas dentro de um círculo, é usado quando a proteção de obstáculos exige o sobrevoo, como em pontos de aproximação perdida.
+K: Waypoints fly-by e fly-over
+R: m-iph1 ; RNAV – fly-by e fly-over waypoints
+M: m-sky-pbn
+
+#Q nav-pbn 3 sub=RNP
+E: Nas aproximações com orientação vertical barométrica (Baro-VNAV), a carta publica um limite de temperatura porque:
+A: em temperatura muito baixa, a trajetória vertical real fica mais baixa que a publicada
+B: o receptor de satélites perde precisão com o frio :: A precisão do receptor não depende da temperatura do ar.
+C: a função RAIM não opera abaixo de 0 °C :: O RAIM não tem relação com a temperatura.
+D: o localizador sofre interferência em ar frio :: Não há localizador nesse tipo de aproximação.
+X: A orientação vertical vem do altímetro barométrico. Em ar frio, a altitude verdadeira é menor que a indicada, e o ângulo real da trajetória diminui. Abaixo do limite publicado, a orientação vertical barométrica não pode ser usada sem compensação de temperatura.
+K: Limite de temperatura do Baro-VNAV
+R: m-iph4 ; RNAV approaches – temperature limits
+
+#Q nav-proc 3 sub=Procedimentos de espera
+E: Uma espera padrão, com curvas à direita, está estabelecida na radial 090 de um VOR, com curso de aproximação de 270°. A aeronave chega ao fixo com proa de 050°. A entrada indicada é a:
+A: deslocada
+B: paralela :: Seria a entrada para proas entre 090° e 200°, aproximadamente.
+C: direta :: Seria a entrada para proas entre 200° e 020°, passando por 270°.
+D: direta ou paralela, à escolha do piloto :: A proa de 050° está dentro do setor da entrada deslocada.
+X: Em relação ao rumo de afastamento de 090°, o setor da entrada deslocada cobre as proas de 020° a 090°, com 70° de abertura. O setor da entrada paralela tem 110° e o da entrada direta, 180°. Na entrada deslocada, a aeronave cruza o fixo, voa cerca de 1 minuto em rumo 30° aberto em relação ao afastamento, do lado da espera, e curva à direita para interceptar o curso de aproximação.
+K: Setores de entrada na espera
+S: Rumo de afastamento: 090° || Setor da entrada deslocada: de 090° − 70° = 020° até 090° || A proa de 050° está nesse setor
+R: m-ifh ; holding procedures – entry
+M: m-sky-hold
+
+#Q nav-proc 2 sub=Procedimentos de espera
+E: Pelo padrão da ICAO, em ar calmo, o tempo da perna de afastamento de um procedimento de espera é de:
+A: 1 minuto até 14.000 ft, inclusive, e 1 minuto e 30 segundos acima
+B: 2 minutos em qualquer altitude :: Não corresponde ao padrão.
+C: 1 minuto em qualquer altitude :: Acima de 14.000 ft o tempo aumenta.
+D: 30 segundos até 14.000 ft e 1 minuto acima :: Os valores são menores que os do padrão.
+X: O tempo começa a ser contado no través do fixo ou ao nivelar as asas no rumo de afastamento, o que ocorrer por último. O piloto corrige o tempo e a proa para o vento. Algumas esperas são limitadas por distância DME, e não por tempo.
+K: Tempo de afastamento na espera
+P: Nas publicações dos Estados Unidos, o tempo de referência é o da perna de aproximação, e não o da perna de afastamento.
+R: m-sky-hold ; timing
+
+#Q nav-proc 2 sub=IAC
+E: A aproximação para circular (circling) é:
+A: a fase visual de uma aproximação por instrumentos, em que a aeronave manobra para pousar em pista não alinhada com o procedimento
+B: um procedimento de espera sobre o aeródromo :: A espera não faz parte da manobra.
+C: uma aproximação de precisão categoria II :: É manobra visual, com mínimos mais altos.
+D: a trajetória de arremetida publicada :: A arremetida é o procedimento seguido quando o pouso não é possível.
+X: A manobra é feita na altitude mínima de circulação ou acima dela, dentro da área protegida para a categoria da aeronave, com as referências da pista à vista. Se perder as referências, o piloto inicia a arremetida com curva inicial em direção à pista.
+K: Aproximação para circular
+R: m-iph4 ; circling approaches
+
+#Q nav-rota 1 sub=Interpretação de cartas
+E: Nas cartas de rota, o ponto de notificação compulsório é representado por:
+A: um triângulo cheio
+B: um triângulo vazado :: Representa o ponto de notificação a pedido.
+C: um círculo com um ponto no centro :: Não é o símbolo de ponto de notificação.
+D: um quadrado cheio :: Não é o símbolo de ponto de notificação.
+X: No ponto compulsório, a aeronave sem vigilância ATS reporta a posição sem necessidade de solicitação. No ponto a pedido, só reporta quando o órgão de controle solicitar.
+K: Símbolos de pontos de notificação
+R: m-ifh ; IFR en route charts – reporting points
+
+#Q nav-rota 2 sub=Interpretação de cartas
+E: Em um trecho de aerovia definido por dois VOR, quando a carta não indica outro ponto, a troca do auxílio de navegação é feita:
+A: no ponto médio entre os dois auxílios
+B: sobre o primeiro auxílio, logo após o bloqueio :: O auxílio de origem é usado até a metade do trecho.
+C: a 10 NM do segundo auxílio :: Não há essa regra geral.
+D: somente quando o controle determinar :: A troca é responsabilidade do piloto, conforme a carta.
+X: Quando o ponto de troca não fica no meio do trecho, por limitações de sinal, a carta traz o símbolo do ponto de troca com as distâncias a cada auxílio.
+K: Ponto de troca de auxílio
+R: m-iph2 ; changeover points
+
+#Q nav-rota 3 sub=Altitudes mínimas de segurança
+E: Em comparação com a altitude mínima em rota (MEA), a altitude mínima de livramento de obstáculos (MOCA):
+A: garante o livramento de obstáculos no trecho, mas não assegura a recepção dos auxílios à navegação em toda a sua extensão
+B: garante recepção de auxílios e comunicações em todo o trecho :: Essa garantia é da altitude mínima em rota.
+C: é sempre superior à altitude mínima em rota :: A altitude mínima de livramento de obstáculos é igual ou inferior.
+D: aplica-se apenas a voos visuais :: É altitude de referência para o voo por instrumentos.
+X: A altitude mínima em rota cobre obstáculos e recepção de sinais. A de livramento de obstáculos cobre apenas os obstáculos; no critério usado nos Estados Unidos, a recepção só é assegurada a até 22 NM do auxílio.
+K: MEA e MOCA
+R: m-iph2 ; en route altitudes – MOCA

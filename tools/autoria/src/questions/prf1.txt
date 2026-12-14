@@ -1,0 +1,690 @@
+#Q prf-vel 2 sub=V1, VR, V2 e VREF
+E: A velocidade V1 é definida como a velocidade:
+A: máxima na decolagem em que o piloto deve tomar a primeira ação para parar a aeronave dentro da distância de aceleração e parada, e mínima em que pode prosseguir após falha do motor crítico
+B: em que o piloto inicia a rotação da aeronave :: Essa é a VR.
+C: de segurança de decolagem, a ser mantida com um motor inoperante :: Essa é a V2.
+D: em que a aeronave deixa o solo :: Essa é a VLOF.
+X: V1 delimita a decisão: até ela, com a primeira ação de parada já iniciada, a aeronave para na distância disponível; depois dela, a decolagem prossegue e a aeronave atinge 35 ft dentro da distância de decolagem, mesmo com falha do motor crítico reconhecida.
+K: Definição de V1
+P: V1 não é o momento de decidir, e sim o limite em que a ação de parada já deve ter começado.
+R: m-ecfr25b ; § 25.107 (takeoff speeds)
+M: m-sky-v1,m-yt-vspeeds
+
+#Q prf-vel 2 sub=V1, VR, V2 e VREF
+E: A relação correta entre as velocidades de decolagem de um avião categoria transporte é:
+A: VMCG ≤ V1 ≤ VR, e V1 não pode exceder a VMBE
+B: V1 ≤ VMCG ≤ VR :: V1 não pode ser menor que a VMCG, senão não haveria controle direcional com falha de motor no solo.
+C: VR ≤ V1 ≤ V2 :: V1 não pode ser maior que a VR.
+D: V2 ≤ VR ≤ V1 :: A ordem está totalmente invertida.
+X: V1 tem limite inferior na VMCG (controle no solo com motor inoperante) e limites superiores na VR e na VMBE (velocidade máxima de energia de frenagem). A VR, por sua vez, não pode ser inferior a 1,05 VMCA.
+K: Limites da V1
+R: m-ecfr25b ; § 25.107 (takeoff speeds)
+
+#Q prf-vel 2 sub=VMCG e VMCA
+E: A VMCG é a velocidade mínima de controle no solo, na qual, com falha súbita do motor crítico, é possível manter o controle direcional usando:
+A: apenas os comandos aerodinâmicos primários, sem o auxílio do comando da roda do nariz
+B: o leme e o comando da roda do nariz :: A certificação não admite o uso do comando da roda do nariz, pois em pista molhada sua eficácia é incerta.
+C: empuxo assimétrico reduzido no motor remanescente :: A demonstração é feita com empuxo de decolagem no motor operante.
+D: os freios diferenciais :: O controle é demonstrado com comandos aerodinâmicos, não com freios.
+X: A VMCG garante que, abaixo de V1, uma falha de motor não leve a um desvio lateral excessivo. Ela aumenta com mais empuxo e diminui com menor empuxo, por isso altitude e temperatura elevadas reduzem a VMCG.
+K: Definição de VMCG
+R: m-ecfr25b ; § 25.149 (minimum control speed)
+
+#Q prf-vel 2 sub=VMCG e VMCA
+E: A VMCA (velocidade mínima de controle no ar) é determinada com o motor crítico inoperante, empuxo de decolagem no remanescente e inclinação lateral de, no máximo:
+A: 5° para o lado do motor operante
+B: 5° para o lado do motor inoperante :: Inclinar para o motor inoperante aumenta a velocidade mínima de controle.
+C: 15° para o lado do motor operante :: O limite de certificação é 5°.
+D: 0°, asas niveladas obrigatoriamente :: A certificação admite até 5° de inclinação para o motor bom.
+X: A pequena inclinação para o motor operante usa a componente lateral do peso para ajudar o leme. Abaixo da VMCA não é possível manter voo reto com o motor crítico inoperante.
+K: Definição de VMCA
+R: m-ecfr25b ; § 25.149 (minimum control speed)
+
+#Q prf-vel 2 sub=V1, VR, V2 e VREF
+E: A V2 é a velocidade:
+A: de segurança de decolagem, a ser atingida a 35 ft de altura com um motor inoperante, garantindo os gradientes de subida exigidos
+B: de decisão na decolagem :: Essa é a V1.
+C: máxima com flapes estendidos :: Essa é a VFE.
+D: de melhor razão de subida com todos os motores :: A V2 é uma velocidade de segurança com motor inoperante, não de melhor razão.
+X: A V2 mínima é limitada por margens sobre a velocidade de estol de referência (1,13 VSR nos bimotores) e sobre a VMCA (1,10 VMCA). É a velocidade mantida no segundo segmento com motor inoperante.
+K: Definição de V2
+R: m-ecfr25b ; § 25.107 (takeoff speeds)
+
+#Q prf-vel 3 st=fonte sub=V1, VR, V2 e VREF
+E: Na redação atual do 14 CFR Part 25, adotado pelo RBAC 25, a velocidade de referência de pouso (VREF) não pode ser inferior a:
+A: 1,23 VSR0
+B: 1,3 VSR0 :: O fator 1,3 pertencia à redação antiga, baseada na velocidade de estol mínima.
+C: 1,13 VSR0 :: O fator 1,13 é o da V2 mínima dos bimotores.
+D: 1,4 VSR0 :: O valor 1,4 VSR é o teto de velocidade da approach climb.
+X: A VSR é a velocidade de estol de referência, determinada em 1 g. Como ela é maior que a antiga velocidade de estol mínima, o fator caiu de 1,3 para 1,23, com margem real equivalente.
+K: VREF ≥ 1,23 VSR0
+P: Bancos antigos ainda cobram 1,3 Vs. Identifique se a questão usa Vs ou VSR.
+R: m-ecfr25b ; § 25.125 (landing)
+M: m-rbac25
+
+#Q prf-vel 2 sub=VS e VSR
+E: A VSR, usada como base das velocidades operacionais nos regulamentos de certificação atuais, é:
+A: a velocidade de estol de referência, determinada em voo com fator de carga de 1 g
+B: a velocidade mínima obtida durante a manobra de estol, com fator de carga menor que 1 g :: Essa era a antiga velocidade de estol mínima.
+C: a velocidade máxima em ar turbulento :: Não tem relação com estol de referência.
+D: a velocidade de melhor ângulo de subida :: Essa é a VX.
+X: A antiga velocidade de estol mínima era registrada com a aeronave já afundando, com menos de 1 g, e valia cerca de 94% da velocidade de estol a 1 g. Por isso 1,3 Vs antigo equivale a cerca de 1,23 VSR.
+K: Velocidade de estol de referência
+R: m-ecfr25b ; § 25.103 (stall speed)
+
+#Q prf-vel 2 sub=V1, VR, V2 e VREF
+E: A VMBE limita a V1 porque representa:
+A: a maior velocidade a partir da qual os freios conseguem absorver a energia de uma decolagem interrompida
+B: a menor velocidade de controle direcional no solo :: Essa é a VMCG.
+C: a maior velocidade suportada pelos pneus :: Essa é a velocidade limite de pneus.
+D: a velocidade de início da rotação :: Essa é a VR.
+X: A energia cinética a dissipar cresce com o quadrado da velocidade e com o peso. Em aeroportos altos e quentes, ou com vento de cauda, a VMBE pode limitar a V1 e o peso de decolagem.
+K: Velocidade máxima de energia de frenagem
+R: m-gtg-perf ; takeoff speeds – VMBE
+
+#Q prf-vel 2 sub=V1, VR, V2 e VREF
+E: Para uma mesma pista e um mesmo peso, a escolha de uma V1 mais alta, dentro da faixa permitida, tem como efeito:
+A: aumentar a distância de aceleração e parada e reduzir a distância de decolagem com motor inoperante
+B: reduzir a distância de aceleração e parada e aumentar a distância de decolagem :: Esse é o efeito de reduzir a V1.
+C: reduzir as duas distâncias :: As duas variam em sentidos opostos.
+D: não alterar nenhuma das distâncias :: A V1 altera diretamente as duas.
+X: Com V1 maior, a aeronave percorre mais pista e tem mais energia antes de iniciar a parada. Em compensação, se o motor falha próximo da V1, ela já está mais perto da velocidade de rotação e precisa de menos distância para decolar.
+K: Efeito da V1 nas distâncias
+R: m-gtg-perf ; influence of V1 on takeoff distances
+
+#Q prf-vel 1 sub=V1, VR, V2 e VREF
+E: A VR é a velocidade em que:
+A: o piloto inicia a rotação para a atitude de decolagem
+B: a aeronave atinge 35 ft de altura :: A 35 ft deve ser atingida a V2.
+C: a decolagem não pode mais ser interrompida :: Esse limite é a V1.
+D: os flapes começam a ser recolhidos :: O recolhimento ocorre depois, na fase de aceleração.
+X: A VR não pode ser menor que a V1 nem que 1,05 VMCA, e deve permitir atingir a V2 a 35 ft com um motor inoperante.
+K: Definição de VR
+R: m-ecfr25b ; § 25.107 (takeoff speeds)
+
+#Q prf-pista 1 o=R st=fonte key=b2 sub=Stopway
+E: A inclusão de uma stopway (zona de parada) nas distâncias declaradas de uma pista aumenta diretamente a:
+A: ASDA
+B: TORA :: A TORA é o comprimento de pista disponível para a corrida no solo; a stopway não a integra.
+C: TODA :: A TODA aumenta com a clearway.
+D: LDA :: A LDA é a distância disponível para pouso e não inclui a stopway.
+X: ASDA = TORA + stopway. A stopway só pode ser usada para desacelerar em uma decolagem interrompida. Como efeito indireto, pode permitir V1 ou peso maiores, mas a distância que aumenta é a ASDA.
+K: ASDA = TORA + stopway
+P: No relato do candidato as outras opções eram V1, V2 e distância de decolagem. A V1 pode até aumentar, mas é consequência, não definição.
+R: m-rbac154 ; distâncias declaradas
+M: m-sky-stopway
+
+#Q prf-pista 2 o=R st=fonte key=b5 sub=Clearway
+E: Segundo o RBAC 154, o comprimento de uma clearway (zona desimpedida) não deve exceder:
+A: metade da TORA
+B: um quarto da TORA :: O limite é a metade.
+C: o comprimento total da TORA :: O limite é a metade da TORA.
+D: 60 m :: Não há limite fixo em metros; o limite é proporcional à TORA.
+X: A clearway é uma área retangular além do fim da TORA, sob controle da autoridade competente, sobre a qual a aeronave pode fazer parte da subida inicial. Soma-se à TORA para formar a TODA.
+K: Clearway ≤ 50% da TORA
+P: O candidato marcou 0,25 e errou. Na certificação existe outro limite, sobre a parte aérea da decolagem, que não deve ser confundido com este.
+R: m-rbac154pdf ; seção 154.211(b)
+M: m-sky-clearway
+
+#Q prf-pista 2 st=calculo sub=TORA, TODA, ASDA e LDA
+E: Uma pista tem TORA de 2.500 m, stopway de 200 m e clearway de 400 m, sem cabeceira deslocada. A TODA e a ASDA são, respectivamente:
+A: 2.900 m e 2.700 m
+B: 2.700 m e 2.900 m :: Os valores estão trocados: a clearway entra na TODA e a stopway, na ASDA.
+C: 3.100 m e 2.500 m :: Soma indevida das duas áreas à TODA.
+D: 2.500 m e 2.500 m :: Ignora a clearway e a stopway.
+X: TODA = TORA + clearway = 2.500 + 400 = 2.900 m. ASDA = TORA + stopway = 2.500 + 200 = 2.700 m.
+K: Cálculo de TODA e ASDA
+S: TODA = 2.500 + 400 = 2.900 m || ASDA = 2.500 + 200 = 2.700 m
+V: 2500+400 == 2900 and 2500+200 == 2700
+R: m-rbac154 ; distâncias declaradas
+
+#Q prf-pista 2 st=calculo sub=TORA, TODA, ASDA e LDA
+E: Uma pista de 3.000 m tem a cabeceira 09 deslocada em 300 m. Não há stopway nem clearway. Para operações na pista 09, a TORA e a LDA são, respectivamente:
+A: 3.000 m e 2.700 m
+B: 2.700 m e 2.700 m :: O trecho antes da cabeceira deslocada pode ser usado na corrida de decolagem.
+C: 2.700 m e 3.000 m :: Os valores estão trocados.
+D: 3.300 m e 3.000 m :: Não há área adicional a somar.
+X: A cabeceira deslocada reduz apenas a distância disponível para pouso naquele sentido. A decolagem pode começar no início físico da pista, salvo restrição publicada.
+K: Efeito da cabeceira deslocada
+S: TORA = 3.000 m || LDA = 3.000 − 300 = 2.700 m
+V: 3000-300 == 2700
+R: m-rbac154 ; distâncias declaradas
+
+#Q prf-pista 1 st=fonte sub=Clearway
+E: A distância declarada que resulta da soma da TORA com a clearway é a:
+A: TODA
+B: ASDA :: Resulta da soma da TORA com a stopway.
+C: LDA :: É a distância disponível para pouso.
+D: TORA :: É a própria parcela de pista disponível para a corrida no solo.
+X: TODA (take-off distance available) é a distância disponível para a decolagem até a altura de 35 ft. A parte aérea da decolagem pode ocorrer sobre a clearway.
+K: TODA = TORA + clearway
+R: m-rbac154 ; distâncias declaradas
+M: m-sky-clearway
+
+#Q prf-pista 2 o=R st=fonte key=a8 sub=Comprimento real, efetivo e retificado
+E: Na terminologia das apostilas brasileiras de performance, o comprimento efetivo da pista corrigido para os efeitos de vento e de declividade (slope) denomina-se comprimento:
+A: retificado
+B: real :: É o comprimento físico da pista, sem correções.
+C: efetivo :: É o comprimento real corrigido apenas para obstáculos.
+D: balanceado :: Pista balanceada é conceito ligado à igualdade entre distância de decolagem e de aceleração e parada.
+X: A cadeia é: comprimento real (físico), comprimento efetivo (real corrigido para obstáculos na trajetória) e comprimento retificado (efetivo corrigido para vento e declividade). O retificado é o usado nos cálculos de peso máximo.
+K: Comprimento real, efetivo e retificado
+R: m-resumao ; comprimentos de pista
+M: m-blog-perf
+
+#Q prf-pista 2 sub=Comprimento real, efetivo e retificado
+E: Ainda na terminologia das apostilas brasileiras, o comprimento efetivo de uma pista é:
+A: o comprimento real corrigido em função dos obstáculos na trajetória de decolagem ou de aproximação
+B: o comprimento físico entre as duas cabeceiras :: Esse é o comprimento real.
+C: o comprimento corrigido para vento e declividade :: Esse é o comprimento retificado.
+D: a soma da pista com a stopway e a clearway :: Essas áreas pertencem ao conceito de distâncias declaradas.
+X: Quando não há obstáculos que penetrem o plano de referência, o comprimento efetivo é igual ao real.
+K: Comprimento efetivo
+R: m-resumao ; comprimentos de pista
+
+#Q prf-pista 2 sub=Pista balanceada
+E: Diz-se que a pista está balanceada quando, para o peso e as condições do momento:
+A: a distância de decolagem com falha de motor é igual à distância de aceleração e parada
+B: a TORA é igual à LDA :: São distâncias declaradas da pista, sem relação com o balanceamento.
+C: o peso de decolagem é igual ao peso máximo de pouso :: Não define pista balanceada.
+D: a clearway tem o mesmo comprimento da stopway :: Com clearway e stopway iguais as distâncias disponíveis são iguais, mas o conceito refere-se às distâncias requeridas.
+X: A V1 que iguala as duas distâncias é a V1 balanceada. Ela permite o maior peso de decolagem quando não há stopway nem clearway.
+K: Pista balanceada e V1 balanceada
+R: m-gtg-perf ; balanced field length
+
+#Q prf-pista 3 sub=Stopway
+E: Havendo stopway disponível e mantidas as demais condições, a otimização da decolagem tende a:
+A: permitir uma V1 mais alta e um peso de decolagem maior
+B: exigir uma V1 mais baixa :: A V1 mais baixa é favorecida pela clearway, não pela stopway.
+C: reduzir a distância de aceleração e parada disponível :: A stopway aumenta a ASDA.
+D: aumentar a TODA :: A TODA depende da clearway.
+X: Com mais distância para parar, a decisão pode ocorrer mais tarde. Uma V1 maior encurta a distância de decolagem com motor inoperante, o que libera peso.
+K: Efeito da stopway na V1 e no peso
+R: m-gtg-perf ; stopway and clearway influence
+
+#Q prf-pista 3 sub=Clearway
+E: Havendo clearway disponível e mantidas as demais condições, a otimização da decolagem tende a:
+A: permitir uma V1 mais baixa e um peso de decolagem maior
+B: exigir uma V1 mais alta :: A V1 mais alta é favorecida pela stopway.
+C: aumentar a ASDA :: A ASDA depende da stopway.
+D: reduzir a TODA :: A clearway aumenta a TODA.
+X: Com mais distância disponível para atingir 35 ft, a aeronave pode prosseguir a partir de uma velocidade de falha menor. A V1 menor reduz a distância de aceleração e parada, que passa a caber na pista com peso maior.
+K: Efeito da clearway na V1 e no peso
+R: m-gtg-perf ; stopway and clearway influence
+
+#Q prf-pista 2 sub=Stopway
+E: A stopway é uma área:
+A: retangular, no fim da pista, preparada para suportar a aeronave durante a desaceleração de uma decolagem interrompida
+B: livre de obstáculos, sobre a qual a aeronave pode voar na subida inicial, sem exigência de resistência do piso :: Essa é a clearway.
+C: destinada ao táxi de aeronaves pesadas :: Não é área de táxi.
+D: situada antes da cabeceira, usada para iniciar a corrida de decolagem :: A stopway fica além do fim da distância de corrida de decolagem.
+X: A stopway deve ter a largura da pista e suportar a aeronave em uma decolagem interrompida sem lhe causar danos estruturais. É identificada por faixas amarelas em V. Entra apenas na ASDA: não conta para a corrida de decolagem nem para o pouso.
+K: Definição de stopway
+R: m-sky-stopway ; definição
+M: m-rbac154
+
+#Q prf-dec 2 sub=Fatores de decolagem
+E: Mantidos o peso e a configuração, a distância de decolagem aumenta com:
+A: aumento da altitude pressão, aumento da temperatura e vento de cauda
+B: redução da temperatura e vento de proa :: São fatores que reduzem a distância.
+C: pista em declive no sentido da decolagem :: O declive ajuda a acelerar e reduz a corrida.
+D: aumento da densidade do ar :: Ar mais denso melhora o empuxo e a sustentação.
+X: Ar menos denso reduz o empuxo e exige velocidade verdadeira maior para a mesma velocidade indicada. O vento de cauda aumenta a velocidade em relação ao solo necessária para decolar.
+K: Fatores que aumentam a distância de decolagem
+R: m-phak11 ; takeoff performance
+
+#Q prf-dec 2 sub=Fatores de decolagem
+E: Nos cálculos de performance de decolagem, os regulamentos determinam que se considere:
+A: no máximo 50% da componente de vento de proa e no mínimo 150% da componente de vento de cauda
+B: 100% do vento de proa e 100% do vento de cauda :: A regra impõe margem conservadora nos dois casos.
+C: 150% do vento de proa e 50% do vento de cauda :: Os fatores estão invertidos, o que seria contrário à segurança.
+D: nenhum vento de proa, apenas o de cauda :: Admite-se crédito parcial de vento de proa.
+X: O benefício do vento de proa é creditado pela metade e a penalidade do vento de cauda é majorada em 50%, o que cobre variações do vento real em relação ao reportado.
+K: Fatores de vento na decolagem
+R: m-ecfr25b ; § 25.105 (takeoff)
+
+#Q prf-dec 2 sub=Segmentos de decolagem
+E: O segundo segmento da trajetória de decolagem com um motor inoperante:
+A: começa com o trem de pouso recolhido e vai até pelo menos 400 ft, com flapes de decolagem, à V2
+B: vai da liberação dos freios até a VR :: Isso é a corrida no solo.
+C: é a fase de aceleração em voo nivelado com recolhimento dos flapes :: Esse é o terceiro segmento.
+D: é a subida em configuração limpa até 1.500 ft :: Esse é o segmento final.
+X: O segundo segmento é o mais exigente em gradiente: 2,4% para bimotores, 2,7% para trimotores e 3,0% para quadrimotores. Com frequência é ele que limita o peso de decolagem em aeroportos altos e quentes.
+K: Segundo segmento de decolagem
+R: m-ecfr25b ; § 25.121(b)
+
+#Q prf-dec 3 sub=Segmentos de decolagem
+E: O gradiente mínimo de subida exigido no segundo segmento para um avião bimotor a jato, com um motor inoperante, é de:
+A: 2,4%
+B: 1,2% :: É o gradiente exigido no segmento final dos bimotores.
+C: 3,2% :: É o gradiente da landing climb, com todos os motores.
+D: 2,1% :: É o gradiente da approach climb dos bimotores.
+X: Os gradientes dos bimotores com um motor inoperante são: positivo no primeiro segmento, 2,4% no segundo e 1,2% no segmento final.
+K: Gradiente do segundo segmento
+P: 2,1%, 2,4% e 3,2% aparecem juntos nas alternativas. Cada um pertence a uma exigência diferente.
+R: m-ecfr25b ; § 25.121(b)
+
+#Q prf-dec 3 sub=Gross e Net Flight Path
+E: A trajetória líquida de decolagem (net flight path) de um bimotor é obtida reduzindo-se o gradiente da trajetória bruta em:
+A: 0,8%
+B: 2,4% :: É o gradiente mínimo do segundo segmento, não a margem entre as trajetórias.
+C: 35% :: Não há redução percentual dessa ordem.
+D: 0,1% :: A margem regulamentar é maior.
+X: A trajetória bruta é a demonstrada em ensaio. A líquida é a bruta reduzida de 0,8% (bimotores), 0,9% (trimotores) ou 1,0% (quadrimotores). É a líquida que deve livrar os obstáculos, por pelo menos 35 ft.
+K: Trajetória bruta e líquida
+R: m-ecfr25b ; § 25.115 (takeoff flight path)
+
+#Q prf-dec 2 sub=Gross e Net Flight Path
+E: Em pista seca, a distância de decolagem de certificação é medida até o ponto em que a aeronave atinge a altura de:
+A: 35 ft
+B: 50 ft :: 50 ft é a altura de referência sobre a cabeceira no pouso.
+C: 15 ft :: 15 ft é a altura considerada na decolagem em pista molhada.
+D: 400 ft :: 400 ft é a altura mínima de fim do segundo segmento.
+X: A distância de decolagem em pista seca é a maior entre a distância com falha de motor até 35 ft e 115% da distância com todos os motores até 35 ft.
+K: Altura de 35 ft na decolagem
+R: m-ecfr25b ; § 25.113 (takeoff distance and takeoff run)
+
+#Q prf-dec 2 sub=Fatores de decolagem
+E: A decolagem com empuxo reduzido pelo método da temperatura assumida consiste em:
+A: calcular o empuxo como se a temperatura fosse mais alta que a real, quando o peso real é menor que o máximo permitido
+B: decolar com potência máxima e reduzir após a V1 :: A redução é definida antes da decolagem e mantida.
+C: aumentar o empuxo acima do nominal em pistas curtas :: O método reduz o empuxo.
+D: usar flapes menores para reduzir o arrasto :: O método trata do empuxo, não da configuração.
+X: O objetivo é reduzir temperaturas e esforços no motor, prolongando sua vida útil. Não é admitido em pista contaminada, e o empuxo total continua disponível se necessário.
+K: Empuxo reduzido por temperatura assumida
+R: m-gtg-perf ; flexible takeoff
+
+#Q prf-dec 2 sub=Fatores de decolagem
+E: O uso de uma deflexão maior de flapes na decolagem, dentro das posições aprovadas, tem como efeito:
+A: reduzir a corrida no solo e reduzir o gradiente de subida
+B: aumentar a corrida no solo e aumentar o gradiente de subida :: É o efeito de usar menos flape.
+C: reduzir a corrida e aumentar o gradiente de subida :: Mais flape aumenta o arrasto e penaliza a subida.
+D: nenhum efeito sobre a performance :: A posição de flape altera as duas grandezas.
+X: Mais flape reduz a velocidade de decolagem, mas aumenta o arrasto. Em pista curta sem obstáculos, favorece. Em pista longa, quente e alta, limitada pelo segundo segmento, menos flape costuma permitir mais peso.
+K: Flape de decolagem: pista versus subida
+R: m-gtg-perf ; takeoff configuration
+
+#Q prf-dec 2 sub=Motor inoperante
+E: O peso máximo de decolagem para um dado voo é o menor entre os pesos limitados por:
+A: estrutura, comprimento de pista, subida, obstáculos, pneus, energia de frenagem e peso máximo de pouso no destino acrescido do consumo
+B: apenas o limite estrutural publicado pelo fabricante :: O limite de performance do dia pode ser menor que o estrutural.
+C: apenas o comprimento da pista :: Subida e obstáculos podem ser mais restritivos.
+D: capacidade dos tanques e número de assentos :: Não são limites de performance de decolagem.
+X: Cada limite é calculado para as condições do dia. Prevalece o menor. Em pista longa com tempo quente, costuma limitar a subida; em pista curta, o comprimento de pista.
+K: Limitações do peso de decolagem
+R: m-gtg-perf ; takeoff limitations
+
+#Q prf-dec 3 sub=Gross e Net Flight Path
+E: Em pista molhada, as regras de certificação admitem que a altura sobre o fim da distância de decolagem, com motor inoperante, seja de:
+A: 15 ft
+B: 35 ft :: É a altura de pista seca.
+C: 50 ft :: É altura de referência de pouso.
+D: 0 ft :: Exige-se altura positiva ao fim da distância.
+X: A redução para 15 ft compensa, em parte, a maior distância de aceleração e parada em pista molhada, e vem acompanhada do crédito de reversores na parada.
+K: Altura de 15 ft em pista molhada
+R: m-ecfr25b ; § 25.113 (takeoff distance and takeoff run)
+
+#Q prf-dec 2 sub=Segmentos de decolagem
+E: O primeiro segmento da trajetória de decolagem com motor inoperante estende-se:
+A: da saída do solo até o recolhimento completo do trem de pouso
+B: da liberação dos freios até a V1 :: Esse trecho pertence à corrida no solo.
+C: de 400 ft até 1.500 ft :: Corresponde às fases de aceleração e segmento final.
+D: do recolhimento dos flapes até a altitude de cruzeiro :: Está fora da trajetória de decolagem.
+X: No primeiro segmento o trem ainda está em trânsito e o arrasto é alto. O 14 CFR 25.121(a) exige, na VLOF, gradiente positivo para bimotores, 0,3% para trimotores e 0,5% para quadrimotores. A trajetória usada na análise de obstáculos começa a 35 ft, no fim da distância de decolagem.
+K: Primeiro segmento
+R: m-ecfr25b ; § 25.121(a)
+
+#Q prf-dec 2 sub=Fatores de decolagem
+E: Uma pista com declividade ascendente (aclive) no sentido da decolagem, comparada a uma pista nivelada:
+A: aumenta a distância de aceleração até a velocidade de decolagem
+B: reduz a distância de aceleração :: O aclive opõe-se à aceleração.
+C: não altera a performance :: A componente do peso ao longo da pista altera a aceleração.
+D: aumenta a velocidade de estol :: A declividade da pista não altera a velocidade de estol.
+X: No aclive, uma componente do peso atua contra o movimento. Em contrapartida, a desaceleração em uma decolagem interrompida é favorecida.
+K: Efeito da declividade
+R: m-phak11 ; runway slope
+
+#Q prf-sub 2 sub=Performance de subida
+E: A velocidade de melhor ângulo de subida (VX) é usada para:
+A: ganhar a maior altura na menor distância horizontal
+B: ganhar a maior altura no menor tempo :: Essa é a velocidade de melhor razão de subida (VY).
+C: obter o maior alcance :: É conceito de cruzeiro.
+D: reduzir o consumo horário :: É conceito de autonomia.
+X: O ângulo de subida depende do excesso de empuxo sobre o arrasto. A razão de subida depende do excesso de potência. A VX é usada para livrar obstáculos.
+K: VX e VY
+R: m-phak11 ; climb performance
+
+#Q prf-sub 2 sub=Gradientes de subida
+E: Para pequenos ângulos, o gradiente de subida de uma aeronave é aproximadamente proporcional a:
+A: (empuxo − arrasto) ÷ peso
+B: (sustentação − peso) ÷ arrasto :: Em subida estabilizada a sustentação é ligeiramente menor que o peso.
+C: empuxo ÷ arrasto :: A razão não considera o peso.
+D: peso ÷ empuxo :: A relação está invertida e ignora o arrasto.
+X: Mais peso reduz o gradiente de duas formas: aumenta o denominador e aumenta o arrasto induzido. Com um motor inoperante, o empuxo cai à metade em um bimotor, mas o excesso de empuxo cai muito mais.
+K: Gradiente = excesso de empuxo sobre o peso
+R: m-gtg-perf ; climb gradient
+
+#Q prf-sub 2 sub=Performance de subida
+E: O vento de proa, durante a subida:
+A: aumenta o ângulo de subida em relação ao solo, sem alterar a razão de subida
+B: aumenta a razão de subida :: A razão de subida depende da massa de ar, não do vento constante.
+C: reduz o ângulo de subida em relação ao solo :: É o vento de cauda que reduz o ângulo em relação ao solo.
+D: não altera nem o ângulo nem a razão :: O ângulo em relação ao solo depende da velocidade em relação ao solo.
+X: O vento constante não altera a performance em relação à massa de ar. Com vento de proa, a velocidade em relação ao solo é menor e a mesma altura é ganha em menor distância.
+K: Efeito do vento na subida
+R: m-phak11 ; climb performance
+
+#Q prf-sub 2 sub=Cruzeiro
+E: À medida que o combustível é consumido e o peso diminui, a altitude ótima de cruzeiro de um jato:
+A: aumenta, o que justifica as subidas em degraus (step climb)
+B: diminui :: Com menos peso, a aeronave é mais eficiente em níveis mais altos.
+C: permanece constante :: A altitude ótima depende do peso.
+D: depende apenas da temperatura :: O peso é o fator principal.
+X: A altitude ótima é aquela em que o alcance específico é máximo para o peso do momento. Em voos longos, sobe-se em degraus para acompanhá-la.
+K: Altitude ótima e step climb
+R: m-gtg-perf ; cruise – optimum altitude
+
+#Q prf-sub 2 sub=Cruzeiro
+E: A velocidade de cruzeiro de longo alcance (LRC) é definida como a velocidade:
+A: superior à de máximo alcance, na qual se aceita perder cerca de 1% de alcance específico em troca de voar mais rápido
+B: de máximo alcance específico :: Essa é a velocidade de máximo alcance (MRC).
+C: de máxima autonomia :: É a velocidade de mínimo consumo horário, usada em espera.
+D: máxima operacional :: Essa é a VMO ou MMO.
+X: Perto do máximo, a curva de alcance específico é quase plana. Abrindo mão de 1% de alcance obtém-se um ganho de velocidade de alguns por cento.
+K: LRC e MRC
+R: m-gtg-perf ; cruise – long range cruise
+
+#Q prf-sub 3 sub=Driftdown
+E: O procedimento de driftdown, após a falha de um motor em cruzeiro acima do teto com motor inoperante, consiste em:
+A: ajustar empuxo máximo contínuo no motor remanescente e descer na velocidade que dá o menor ângulo de descida, até estabilizar no novo teto
+B: descer com potência em marcha lenta e alta velocidade até 10.000 ft :: Esse perfil é de descida de emergência por despressurização.
+C: manter o nível de cruzeiro com empuxo de decolagem :: O nível não se sustenta, e o empuxo de decolagem tem limite de tempo.
+D: recolher imediatamente os flapes e subir :: A aeronave está em configuração limpa e sem empuxo para subir.
+X: A descida gradual minimiza a perda de altitude, o que é essencial sobre terreno elevado. A trajetória líquida deve livrar os obstáculos com as margens previstas no regulamento de operação.
+K: Driftdown
+R: m-gtg-perf ; en route – engine failure and drift down
+M: m-rbac121
+
+#Q prf-sub 2 sub=Performance de subida
+E: O teto absoluto de uma aeronave é a altitude em que:
+A: a razão de subida máxima é zero
+B: a razão de subida máxima é de 100 ft/min :: Esse é o critério clássico de teto de serviço.
+C: a pressurização atinge o diferencial máximo :: É limite de sistema, não de performance.
+D: o número de Mach máximo operacional é atingido :: É limite de velocidade.
+X: No teto absoluto, o empuxo disponível apenas iguala o arrasto e VX e VY coincidem. O teto de serviço é definido por uma razão de subida residual.
+K: Teto absoluto e teto de serviço
+R: m-phak11 ; service and absolute ceiling
+
+#Q prf-pouso 2 o=R st=fonte key=a1 sub=Landing climb
+E: Pela redação atual do 14 CFR 25.119, adotado pelo RBAC 25, o gradiente de landing climb deve ser demonstrado na velocidade:
+A: VREF
+B: 1,4 VSR :: É o limite máximo de velocidade da approach climb.
+C: V2 :: É velocidade de decolagem.
+D: 1,13 VSR :: É o fator da V2 mínima dos bimotores.
+X: A landing climb é demonstrada com todos os motores, em configuração de pouso, com o empuxo disponível 8 segundos após o avanço das manetes, na VREF, que não pode ser menor que 1,23 VSR0. Bancos antigos trazem 1,3 Vs, valor da redação anterior à VSR e praticamente equivalente.
+K: Landing climb na VREF
+P: Se as alternativas trouxerem 1,3 Vs e não trouxerem VREF, a questão vem de banco antigo e 1,3 Vs é a resposta esperada.
+R: m-cfr25119 ; § 25.119
+M: m-ecfr25b,m-v1-climb
+
+#Q prf-pouso 2 st=fonte sub=Landing climb
+E: O gradiente mínimo exigido na landing climb é de:
+A: 3,2%, com todos os motores operando, em configuração de pouso
+B: 2,1%, com um motor inoperante, em configuração de aproximação :: Essa é a approach climb dos bimotores.
+C: 2,4%, com um motor inoperante, com flapes de decolagem :: Esse é o segundo segmento de decolagem dos bimotores.
+D: 1,2%, em configuração limpa :: Esse é o segmento final de decolagem dos bimotores.
+X: A landing climb representa a arremetida iniciada muito perto do solo, com trem baixado e flapes de pouso. Por isso considera todos os motores, mas apenas o empuxo disponível 8 segundos após o comando.
+K: Landing climb: 3,2% com todos os motores
+R: m-cfr25119 ; § 25.119
+
+#Q prf-pouso 3 o=C st=fonte key=c37 sub=Approach climb
+E: Na approach climb, demonstrada com o motor crítico inoperante, em configuração de aproximação e com o trem recolhido, a velocidade de subida não pode exceder:
+A: 1,4 VSR
+B: 1,23 VSR :: É o fator mínimo da VREF.
+C: 1,13 VSR :: É o fator da V2 mínima dos bimotores.
+D: 1,05 VMCA :: É o limite inferior da VR.
+X: O requisito do 14 CFR 25.121(d) exige gradiente mínimo de 2,1% para bimotores, 2,4% para trimotores e 2,7% para quadrimotores, na velocidade do procedimento normal de arremetida, limitada a 1,4 VSR. O enunciado lembrado pelo candidato estava truncado; esta é uma reconstrução.
+K: Approach climb: até 1,4 VSR
+R: m-ecfr25b ; § 25.121(d)
+M: m-v1-climb
+
+#Q prf-pouso 2 st=fonte sub=Approach climb
+E: A diferença essencial entre approach climb e landing climb é que:
+A: a approach climb considera um motor inoperante e configuração de aproximação; a landing climb, todos os motores e configuração de pouso
+B: a approach climb considera todos os motores; a landing climb, um motor inoperante :: As condições de motor estão invertidas.
+C: as duas usam configuração de pouso, mudando apenas o peso :: A configuração é diferente nas duas.
+D: a approach climb só se aplica a quadrimotores :: Aplica-se a todos os aviões categoria transporte.
+X: Approach climb: um motor inoperante, flapes de aproximação, trem recolhido, 2,1% nos bimotores. Landing climb: todos os motores, flapes de pouso, trem baixado, 3,2%.
+K: Approach climb versus landing climb
+P: A troca das duas é a pegadinha mais provável neste assunto.
+R: m-ecfr25b ; §§ 25.119 e 25.121(d)
+
+#Q prf-pouso 2 st=fonte sub=Performance de pouso
+E: No despacho de um avião a jato para pista seca, a distância de pouso demonstrada deve caber em, no máximo:
+A: 60% da distância de pouso disponível
+B: 100% da distância de pouso disponível :: A regra de despacho exige margem.
+C: 80% da distância de pouso disponível :: Esse valor não é o da regra para jatos.
+D: 115% da distância de pouso disponível :: A distância requerida nunca pode exceder a disponível.
+X: Equivale a multiplicar a distância demonstrada por 1,67. Para pista molhada, acrescentam-se 15% à distância requerida em pista seca.
+K: Fator de 60% no pouso de jatos
+R: m-rbac121pdf ; seção 121.195 (Aviões com motores a turbina: limitações de pouso no aeródromo de destino)
+M: m-gtg-perf
+
+#Q prf-pouso 3 st=calculo sub=Performance de pouso
+E: A distância de pouso demonstrada de um jato, para o peso previsto, é de 1.200 m. Aplicando a regra dos 60% e o acréscimo de 15% para pista molhada, a distância de pouso requerida em pista molhada é de:
+A: 2.300 m
+B: 2.000 m :: É a distância requerida em pista seca, sem o acréscimo de 15%.
+C: 1.380 m :: Aplica apenas os 15%, sem a regra dos 60%.
+D: 1.656 m :: Aplica 60% como multiplicador em vez de divisor.
+X: Em pista seca: 1.200 ÷ 0,6 = 2.000 m. Em pista molhada: 2.000 × 1,15 = 2.300 m.
+K: Distância de pouso requerida em pista molhada
+S: Pista seca: 1.200 ÷ 0,6 = 2.000 m || Pista molhada: 2.000 × 1,15 = 2.300 m
+V: abs(1200/0.6 - 2000) < 1e-6 and abs(2000*1.15 - 2300) < 1e-6
+R: m-rbac121pdf ; seção 121.195 (acréscimo de 15% para pista molhada ou escorregadia)
+
+#Q prf-pouso 3 st=calculo sub=Performance de pouso
+E: Usando a fórmula clássica V = 9 × √P, com a pressão dos pneus em psi, a velocidade mínima de hidroplanagem dinâmica para pneus com 144 psi é de:
+A: 108 kt
+B: 12 kt :: É apenas a raiz quadrada da pressão.
+C: 144 kt :: Confunde a pressão com a velocidade.
+D: 1.296 kt :: Multiplica 9 pela pressão, sem extrair a raiz.
+X: √144 = 12 e 9 × 12 = 108 kt. Acima dessa velocidade, em pista com lâmina de água, o pneu pode perder contato com o pavimento.
+K: Hidroplanagem dinâmica
+S: √144 = 12 || 9 × 12 = 108 kt
+V: 9*(144**0.5) == 108
+R: m-phak11 ; hydroplaning
+
+#Q prf-pouso 2 sub=Performance de pouso
+E: A distância de pouso aumenta quando:
+A: a velocidade sobre a cabeceira é maior que a prevista ou há vento de cauda
+B: o peso de pouso é menor :: Menor peso reduz a velocidade de aproximação e a distância.
+C: há vento de proa :: O vento de proa reduz a velocidade em relação ao solo.
+D: a altitude pressão do aeródromo é menor :: Menor altitude significa menor velocidade verdadeira no toque.
+X: A energia a dissipar cresce com o quadrado da velocidade em relação ao solo. Excesso de velocidade, vento de cauda, cruzamento alto da cabeceira e toque longo são os principais fatores das saídas de pista.
+K: Fatores da distância de pouso
+R: m-phak11 ; landing performance
+
+#Q prf-pouso 2 sub=Arremetida
+E: A altura de referência sobre a cabeceira considerada na determinação da distância de pouso de certificação é de:
+A: 50 ft
+B: 35 ft :: É a altura de referência da decolagem em pista seca.
+C: 15 ft :: É a altura da decolagem em pista molhada.
+D: 100 ft :: Não é altura de referência de certificação de pouso.
+X: A distância de pouso é medida do ponto em que a aeronave passa a 50 ft sobre a superfície, na VREF, até a parada completa.
+K: 50 ft sobre a cabeceira
+R: m-ecfr25b ; § 25.125 (landing)
+
+#Q peb-def 2 sub=PBO e PAZC
+E: O peso básico operacional (PBO) corresponde ao peso:
+A: da aeronave vazia acrescido da tripulação e dos itens operacionais, sem combustível utilizável e sem carga paga
+B: da aeronave pronta para decolar, com combustível e carga paga :: Esse é o peso de decolagem.
+C: da aeronave com carga paga e sem combustível :: Esse é o peso zero combustível.
+D: apenas da estrutura, dos motores e dos equipamentos fixos :: Esse é o peso vazio básico, sem tripulação e itens operacionais.
+X: A partir do PBO obtém-se o peso zero combustível somando a carga paga, e o peso de decolagem somando o combustível de decolagem.
+K: Peso básico operacional
+R: m-wbh ; weight definitions
+M: m-resumao
+
+#Q peb-def 2 sub=Zero Fuel Weight
+E: O peso atual zero combustível (PAZC) é obtido pela soma de:
+A: peso básico operacional e carga paga
+B: peso básico operacional e combustível :: Sem carga paga e com combustível, não é peso zero combustível.
+C: peso de decolagem e combustível de táxi :: Essa soma resulta no peso de táxi.
+D: peso de pouso e consumo da etapa :: Essa soma resulta no peso de decolagem.
+X: O peso zero combustível é o peso da aeronave carregada, sem combustível utilizável. Seu limite máximo existe para proteger a estrutura da raiz das asas.
+K: Peso zero combustível
+R: m-wbh ; weight definitions
+
+#Q peb-def 3 sub=Zero Fuel Weight
+E: O peso máximo zero combustível é uma limitação estrutural que existe principalmente porque:
+A: o combustível nas asas alivia o momento fletor na raiz, de modo que todo peso acima desse limite deve ser combustível
+B: o trem de pouso não suporta peso maior no pouso :: Essa razão está ligada ao peso máximo de pouso.
+C: os pneus têm velocidade limite :: Não tem relação com o peso zero combustível.
+D: o centro de gravidade sai dos limites com tanques cheios :: A limitação é de esforço estrutural, não de CG.
+X: O peso na fuselagem flete as asas para cima na raiz. O combustível nas asas atua no sentido contrário. Sem combustível, o esforço é máximo, por isso limita-se o peso carregado na fuselagem.
+K: Razão do peso máximo zero combustível
+R: m-wbh ; maximum zero fuel weight
+
+#Q peb-def 3 st=calculo sub=Carga paga
+E: Dados: PBO de 30.000 kg; peso máximo zero combustível de 40.000 kg; peso máximo de decolagem de 52.000 kg; peso máximo de pouso de 45.000 kg; combustível de decolagem de 9.000 kg; consumo da etapa de 6.000 kg. A carga paga máxima é de:
+A: 10.000 kg
+B: 13.000 kg :: Considera apenas o peso máximo de decolagem, ignorando o limite de zero combustível.
+C: 12.000 kg :: Considera apenas o limite de pouso mais o consumo.
+D: 15.000 kg :: Subtrai o PBO do peso máximo de pouso, sem considerar o combustível.
+X: O peso de decolagem permitido é o menor entre 52.000 kg (decolagem), 45.000 + 6.000 = 51.000 kg (pouso mais consumo) e 40.000 + 9.000 = 49.000 kg (zero combustível mais combustível de decolagem). Com 49.000 kg, a carga paga é 49.000 − 30.000 − 9.000 = 10.000 kg.
+K: Carga paga máxima pelos três limites
+P: Sempre compare os três limites. O menor manda.
+S: Limite de decolagem: 52.000 kg || Limite de pouso: 45.000 + 6.000 = 51.000 kg || Limite de zero combustível: 40.000 + 9.000 = 49.000 kg || Peso de decolagem permitido: 49.000 kg || Carga paga: 49.000 − 30.000 − 9.000 = 10.000 kg
+V: min(52000, 45000+6000, 40000+9000) - 30000 - 9000 == 10000
+R: m-wbh ; load planning
+
+#Q peb-def 3 st=calculo sub=Pesos de táxi, decolagem e pouso
+E: Dados: PBO de 30.000 kg; peso máximo zero combustível de 42.000 kg; peso máximo de decolagem de 52.000 kg; peso máximo de pouso de 46.000 kg; combustível de decolagem de 10.000 kg; consumo da etapa de 3.000 kg. O peso de decolagem permitido e o fator limitante são:
+A: 49.000 kg, limitado pelo peso máximo de pouso
+B: 52.000 kg, limitado pelo peso máximo de decolagem :: Com esse peso a aeronave pousaria com 49.000 kg, acima do máximo de pouso.
+C: 52.000 kg, limitado pelo peso máximo zero combustível :: Esse limite também dá 52.000 kg, mas o de pouso é menor.
+D: 46.000 kg, limitado pelo peso máximo de pouso :: Falta somar o consumo da etapa ao peso máximo de pouso.
+X: Limites: 52.000 kg (decolagem); 46.000 + 3.000 = 49.000 kg (pouso mais consumo); 42.000 + 10.000 = 52.000 kg (zero combustível). O menor é 49.000 kg. Etapas curtas costumam ser limitadas pelo peso de pouso.
+K: Identificação do fator limitante
+S: 46.000 + 3.000 = 49.000 kg || 42.000 + 10.000 = 52.000 kg || Menor dos três: 49.000 kg
+V: min(52000, 46000+3000, 42000+10000) == 49000
+R: m-wbh ; load planning
+
+#Q peb-def 2 sub=Combustível
+E: O peso de pouso previsto é obtido subtraindo-se do peso de decolagem:
+A: o combustível consumido na etapa (trip fuel)
+B: todo o combustível de decolagem :: A aeronave pousa com as reservas a bordo.
+C: o combustível de táxi :: O táxi de saída já foi consumido antes da decolagem.
+D: a carga paga :: A carga paga permanece a bordo até o destino.
+X: Peso de táxi menos combustível de táxi dá o peso de decolagem. Peso de decolagem menos o consumo da etapa dá o peso de pouso.
+K: Cadeia de pesos operacionais
+R: m-wbh ; weight definitions
+
+#Q peb-cg 2 o=R key=c32 sub=CG dianteiro e traseiro
+E: Durante a corrida de decolagem, a aeronave tende a levantar o nariz e sair do solo antes da VR. A causa mais provável é:
+A: centro de gravidade atrás do limite traseiro, ou compensador ajustado para um CG mais dianteiro que o real
+B: centro de gravidade à frente do limite dianteiro :: CG dianteiro dificulta a rotação e exige mais força no profundor.
+C: peso de decolagem abaixo do previsto, sem alteração do CG :: Menos peso reduz as velocidades, mas não provoca rotação espontânea.
+D: vento de proa acima do previsto :: O vento altera a distância, não a tendência de cabrar.
+X: Com o CG muito traseiro, o momento picador é pequeno e a força de cauda necessária para rodar é menor. A aeronave pode rodar sozinha, com risco de toque de cauda e de decolagem abaixo da velocidade segura.
+K: CG traseiro e rotação antecipada
+R: m-wbh ; effects of CG position
+M: m-phak10
+
+#Q peb-cg 2 sub=CG dianteiro e traseiro
+E: Em comparação com um CG central, o CG no limite dianteiro provoca:
+A: maior estabilidade longitudinal, maior velocidade de estol e maior arrasto
+B: menor estabilidade longitudinal e menor velocidade de estol :: Esses são os efeitos do CG traseiro.
+C: menor consumo de combustível em cruzeiro :: O CG dianteiro aumenta o arrasto de compensação e o consumo.
+D: comandos mais leves em arfagem :: Com CG dianteiro as forças no profundor são maiores.
+X: Com o CG à frente, a cauda precisa produzir mais força para baixo. As asas têm de gerar mais sustentação, o que aumenta o ângulo de ataque, o arrasto e a velocidade de estol.
+K: Efeitos do CG dianteiro
+R: m-wbh ; effects of CG position
+
+#Q peb-cg 2 sub=CG dianteiro e traseiro
+E: Uma aeronave carregada com o CG atrás do limite traseiro apresenta:
+A: estabilidade longitudinal reduzida e possível dificuldade de recuperação de estol
+B: estabilidade longitudinal aumentada :: A estabilidade cresce com o CG dianteiro.
+C: velocidade de estol maior :: Com CG traseiro a velocidade de estol é menor.
+D: necessidade de maior força para rodar na decolagem :: A rotação fica mais fácil, até demais.
+X: À medida que o CG se aproxima do ponto neutro, a aeronave perde a tendência de retornar ao ângulo de ataque de equilíbrio. Atrás do limite, pode tornar-se incontrolável em arfagem.
+K: Efeitos do CG traseiro
+R: m-wbh ; effects of CG position
+
+#Q peb-cg 2 st=calculo sub=Braço e momento
+E: Uma aeronave vazia pesa 2.000 kg, com braço de 3,0 m. São carregados 400 kg no braço de 2,0 m e 600 kg no braço de 4,0 m. O CG resultante está a:
+A: 3,07 m do datum
+B: 3,00 m do datum :: Ignora que a carga traseira é maior e está mais distante.
+C: 2,93 m do datum :: Resultaria de trocar os braços das duas cargas.
+D: 9,20 m do datum :: É o momento total dividido por 1.000, não pelo peso total.
+X: Momentos: 2.000 × 3,0 = 6.000; 400 × 2,0 = 800; 600 × 4,0 = 2.400. Total: 9.200 kg·m. Peso total: 3.000 kg. CG = 9.200 ÷ 3.000 = 3,07 m.
+K: CG = momento total ÷ peso total
+S: Momento total = 6.000 + 800 + 2.400 = 9.200 kg·m || Peso total = 2.000 + 400 + 600 = 3.000 kg || CG = 9.200 ÷ 3.000 ≈ 3,07 m
+V: abs((2000*3.0+400*2.0+600*4.0)/3000 - 3.0667) < 0.001
+R: m-phak10 ; computing CG
+
+#Q peb-cg 2 st=calculo sub=Limites de CG
+E: A corda média aerodinâmica (CMA) de uma aeronave tem 4,0 m e seu bordo de ataque está a 10,0 m do datum. Se o CG está a 11,0 m do datum, sua posição em percentual da CMA é:
+A: 25%
+B: 11% :: Usa a distância ao datum como se fosse percentual.
+C: 40% :: Resultaria de um CG a 11,6 m.
+D: 2,75% :: Divide o CG pela corda, sem descontar o bordo de ataque.
+X: %CMA = (CG − bordo de ataque da CMA) ÷ CMA × 100 = (11,0 − 10,0) ÷ 4,0 × 100 = 25%.
+K: CG em percentual da CMA
+S: 11,0 − 10,0 = 1,0 m || 1,0 ÷ 4,0 = 0,25 || 0,25 × 100 = 25%
+V: (11.0-10.0)/4.0*100 == 25
+R: m-wbh ; mean aerodynamic chord
+
+#Q peb-cg 3 st=calculo sub=Braço e momento
+E: Em uma aeronave com 50.000 kg, 500 kg de carga são transferidos de um porão para outro, 10 m mais atrás. O CG desloca-se:
+A: 0,10 m para trás
+B: 0,10 m para a frente :: Carga movida para trás leva o CG para trás.
+C: 1,00 m para trás :: Erro de uma ordem de grandeza na divisão.
+D: 10 m para trás :: Esse é o deslocamento da carga, não o do CG.
+X: Deslocamento do CG = (peso movido × distância) ÷ peso total = (500 × 10) ÷ 50.000 = 0,10 m, no mesmo sentido do movimento da carga.
+K: Deslocamento do CG por transferência de carga
+S: 500 × 10 = 5.000 kg·m || 5.000 ÷ 50.000 = 0,10 m para trás
+V: 500*10/50000 == 0.1
+R: m-phak10 ; weight shift
+
+#Q peb-cg 1 sub=Braço e momento
+E: Em peso e balanceamento, momento é:
+A: o produto do peso pelo braço, isto é, pela distância ao datum
+B: a soma do peso com o braço :: A operação é multiplicação.
+C: a razão entre o peso e o braço :: A operação é multiplicação.
+D: a distância entre o CG e o datum :: Essa distância é o braço do CG.
+X: O datum é o plano de referência a partir do qual os braços são medidos. O CG é obtido dividindo-se o momento total pelo peso total.
+K: Momento = peso × braço
+R: m-phak10 ; weight and balance terms
+
+#Q peb-cg 2 sub=Influência na performance e estabilidade
+E: Em cruzeiro, um CG mais traseiro, dentro dos limites, tende a:
+A: reduzir o arrasto de compensação e o consumo de combustível
+B: aumentar o consumo de combustível :: O consumo aumenta com CG dianteiro.
+C: aumentar a velocidade de estol :: A velocidade de estol diminui com CG traseiro.
+D: não alterar a performance :: A posição do CG altera a força de cauda e o arrasto.
+X: Com o CG mais atrás, a cauda precisa de menos força para baixo. As asas sustentam menos carga total, o ângulo de ataque é menor e o arrasto diminui. Por isso alguns aviões transferem combustível para a cauda em cruzeiro.
+K: CG traseiro e eficiência em cruzeiro
+R: m-wbh ; effects of CG position
+
+#Q peb-cg 2 sub=Limites de CG
+E: O limite dianteiro do CG é determinado principalmente por:
+A: autoridade do profundor para rodar na decolagem e arredondar no pouso
+B: estabilidade longitudinal mínima :: Esse é o critério do limite traseiro.
+C: resistência do trem de pouso principal :: Não é o critério do limite dianteiro de CG.
+D: capacidade dos tanques de combustível :: Não define limite de CG.
+X: Com o CG muito à frente, pode faltar profundor para levantar o nariz em baixa velocidade. O limite traseiro é definido pela estabilidade e controlabilidade mínimas.
+K: Critérios dos limites de CG
+R: m-wbh ; CG limits
+
+#Q peb-cg 3 st=calculo sub=Braço e momento
+E: Uma aeronave com 40.000 kg tem o CG a 12,00 m do datum. São adicionados 2.000 kg de carga em um porão situado a 18,30 m do datum. O novo CG está a:
+A: 12,30 m do datum
+B: 12,00 m do datum :: A carga adicionada atrás do CG desloca-o para trás.
+C: 15,15 m do datum :: É a média simples dos dois braços, sem ponderar pelos pesos.
+D: 11,70 m do datum :: O deslocamento ocorre para trás, não para a frente.
+X: Momento inicial: 40.000 × 12,00 = 480.000. Momento da carga: 2.000 × 18,30 = 36.600. Novo CG = 516.600 ÷ 42.000 = 12,30 m.
+K: Novo CG após adição de peso
+S: 40.000 × 12,00 = 480.000 kg·m || 2.000 × 18,30 = 36.600 kg·m || 516.600 ÷ 42.000 = 12,30 m
+V: abs((40000*12.0+2000*18.3)/42000 - 12.3) < 1e-9
+R: m-phak10 ; weight addition

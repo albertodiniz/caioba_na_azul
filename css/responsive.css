@@ -1,0 +1,39 @@
+/* Responsividade e impressão */
+@media (max-width:1100px){
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gab-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .app{grid-template-columns:1fr}
+  .sidebar{position:fixed;left:0;top:0;bottom:0;width:min(86vw,300px);transform:translateX(-102%);transition:transform .25s ease;box-shadow:0 0 40px rgba(0,0,0,.4)}
+  .app.nav-open .sidebar{transform:none}
+  .app.nav-open .backdrop{display:block;position:fixed;inset:0;background:rgba(8,16,29,.5);z-index:35}
+  #menu-btn{display:grid}
+  .topbar{padding:0 14px}
+  .content{padding:18px 14px 50px}
+  .grid-2,.grid-3,.form-grid,.gab-filters{grid-template-columns:1fr}
+  .q{padding:16px}
+  .kv{grid-template-columns:1fr;gap:2px 0}
+  .kv dd{margin-bottom:8px}
+  .sim-bar{top:var(--topbar)}
+}
+@media (max-width:560px){
+  h1{font-size:1.35rem}
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .stat .v{font-size:1.35rem}
+  .rate{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:18px}
+  .q-stem{font-size:1rem}
+  .card{padding:14px}
+  .btn{padding:9px 12px}
+  .tabset .tabs{flex-wrap:wrap;overflow:visible}
+  .tabset .tab{padding:8px 10px}
+}
+@media print{
+  .sidebar,.topbar,.q-actions,.btn,.toast-wrap,.tabset .tabs{display:none!important}
+  .tabpanel[hidden]{display:block!important}
+  .app{display:block}
+  body{background:#fff}
+  .card,.q{box-shadow:none}
+}

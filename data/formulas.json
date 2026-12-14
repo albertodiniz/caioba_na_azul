@@ -1,0 +1,474 @@
+[
+ {
+  "id": "fm-001",
+  "assunto": "met-atm",
+  "disciplina": "MET",
+  "nome": "Temperatura ISA",
+  "formula": "15 − 2 × (altitude em milhares de pés), em °C, até a tropopausa",
+  "modulo": "mod-met-atm"
+ },
+ {
+  "id": "fm-002",
+  "assunto": "met-atm",
+  "disciplina": "MET",
+  "nome": "Desvio ISA",
+  "formula": "OAT − temperatura ISA do nível",
+  "modulo": "mod-met-atm"
+ },
+ {
+  "id": "fm-003",
+  "assunto": "met-atm",
+  "disciplina": "MET",
+  "nome": "Altitude pressão",
+  "formula": "elevação + (1013 − QNH) × 30 ft",
+  "modulo": "mod-met-atm"
+ },
+ {
+  "id": "fm-004",
+  "assunto": "met-atm",
+  "disciplina": "MET",
+  "nome": "Relação",
+  "formula": "Altitude densidade ≈ altitude pressão + 120 ft × desvio ISA",
+  "modulo": "mod-met-atm"
+ },
+ {
+  "id": "fm-005",
+  "assunto": "met-umid",
+  "disciplina": "MET",
+  "nome": "Base (m)",
+  "formula": "125 × (T − PO)",
+  "modulo": "mod-met-umid"
+ },
+ {
+  "id": "fm-006",
+  "assunto": "met-umid",
+  "disciplina": "MET",
+  "nome": "Base (ft)",
+  "formula": "400 × (T − PO)",
+  "modulo": "mod-met-umid"
+ },
+ {
+  "id": "fm-007",
+  "assunto": "met-umid",
+  "disciplina": "MET",
+  "nome": "PO",
+  "formula": "T − base (m) ÷ 125",
+  "modulo": "mod-met-umid"
+ },
+ {
+  "id": "fm-008",
+  "assunto": "met-estab",
+  "disciplina": "MET",
+  "nome": "Gradiente < 1,5 °C/1.000 ft",
+  "formula": "estável",
+  "modulo": "mod-met-estab"
+ },
+ {
+  "id": "fm-009",
+  "assunto": "met-estab",
+  "disciplina": "MET",
+  "nome": "Gradiente entre 1,5 e 3 °C/1.000 ft",
+  "formula": "condicionalmente instável",
+  "modulo": "mod-met-estab"
+ },
+ {
+  "id": "fm-010",
+  "assunto": "met-estab",
+  "disciplina": "MET",
+  "nome": "Gradiente > 3 °C/1.000 ft",
+  "formula": "absolutamente instável",
+  "modulo": "mod-met-estab"
+ },
+ {
+  "id": "fm-011",
+  "assunto": "met-metar",
+  "disciplina": "MET",
+  "nome": "Rppp/vvvvT",
+  "formula": "RVR da pista ppp, valor em metros, tendência U, D ou N",
+  "modulo": "mod-met-metar"
+ },
+ {
+  "id": "fm-012",
+  "assunto": "met-metar",
+  "disciplina": "MET",
+  "nome": "Nuvens: quantidade + altura em centenas de pés (BKN008",
+  "formula": "800 ft)",
+  "modulo": "mod-met-metar"
+ },
+ {
+  "id": "fm-013",
+  "assunto": "met-metar",
+  "disciplina": "MET",
+  "nome": "M antes da temperatura",
+  "formula": "valor negativo",
+  "modulo": "mod-met-metar"
+ },
+ {
+  "id": "fm-014",
+  "assunto": "met-metar",
+  "disciplina": "MET",
+  "nome": "Q",
+  "formula": "QNH em hPa",
+  "modulo": "mod-met-metar"
+ },
+ {
+  "id": "fm-015",
+  "assunto": "reg-vfrifr",
+  "disciplina": "REG",
+  "nome": "Rumo 000° a 179°",
+  "formula": "IFR ímpar (FL070), VFR ímpar + 500 (FL075)",
+  "modulo": "mod-reg-vfrifr"
+ },
+ {
+  "id": "fm-016",
+  "assunto": "reg-vfrifr",
+  "disciplina": "REG",
+  "nome": "Rumo 180° a 359°",
+  "formula": "IFR par (FL080), VFR par + 500 (FL085)",
+  "modulo": "mod-reg-vfrifr"
+ },
+ {
+  "id": "fm-017",
+  "assunto": "reg-ats",
+  "disciplina": "REG",
+  "nome": "Relação",
+  "formula": "Esteira: leve até 7.000 kg; média acima de 7.000 e abaixo de 136.000 kg; pesada a partir de 136.000 kg",
+  "modulo": "mod-reg-ats"
+ },
+ {
+  "id": "fm-018",
+  "assunto": "reg-alt",
+  "disciplina": "REG",
+  "nome": "Tabela (altitude de transição de 6.000 ft): QNH de 995,1 a 1013,2",
+  "formula": "FL070; de 1013,3 a 1031,6 = FL065; de 1031,7 a 1050,3 = FL060",
+  "modulo": "mod-reg-alt"
+ },
+ {
+  "id": "fm-019",
+  "assunto": "reg-alt",
+  "disciplina": "REG",
+  "nome": "Relação",
+  "formula": "Cada faixa de QNH mais baixa acrescenta 500 ft ao nível de transição",
+  "modulo": "mod-reg-alt"
+ },
+ {
+  "id": "fm-020",
+  "assunto": "prf-vel",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "VMCG ≤ VEF < V1 ≤ VR",
+  "modulo": "mod-prf-vel"
+ },
+ {
+  "id": "fm-021",
+  "assunto": "prf-vel",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "V1 ≤ VMBE",
+  "modulo": "mod-prf-vel"
+ },
+ {
+  "id": "fm-022",
+  "assunto": "prf-vel",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "VR ≥ 1,05 VMCA",
+  "modulo": "mod-prf-vel"
+ },
+ {
+  "id": "fm-023",
+  "assunto": "prf-vel",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "V2 ≥ 1,13 VSR e ≥ 1,10 VMCA",
+  "modulo": "mod-prf-vel"
+ },
+ {
+  "id": "fm-024",
+  "assunto": "prf-vel",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "VREF ≥ 1,23 VSR0",
+  "modulo": "mod-prf-vel"
+ },
+ {
+  "id": "fm-025",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "nome": "TODA",
+  "formula": "TORA + clearway",
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "fm-026",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "nome": "ASDA",
+  "formula": "TORA + stopway",
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "fm-027",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "Clearway ≤ 0,5 × TORA",
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "fm-028",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "nome": "LDA",
+  "formula": "pista − cabeceira deslocada",
+  "modulo": "mod-prf-pista"
+ },
+ {
+  "id": "fm-029",
+  "assunto": "prf-dec",
+  "disciplina": "PRF",
+  "nome": "Líquida",
+  "formula": "bruta − 0,8% (bimotor)",
+  "modulo": "mod-prf-dec"
+ },
+ {
+  "id": "fm-030",
+  "assunto": "prf-dec",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "Segundo segmento: 2,4% (bimotor)",
+  "modulo": "mod-prf-dec"
+ },
+ {
+  "id": "fm-031",
+  "assunto": "prf-dec",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "Vento: 50% da proa, 150% da cauda",
+  "modulo": "mod-prf-dec"
+ },
+ {
+  "id": "fm-032",
+  "assunto": "prf-sub",
+  "disciplina": "PRF",
+  "nome": "Relação",
+  "formula": "Gradiente ≈ (empuxo − arrasto) ÷ peso",
+  "modulo": "mod-prf-sub"
+ },
+ {
+  "id": "fm-033",
+  "assunto": "prf-pouso",
+  "disciplina": "PRF",
+  "nome": "Requerida (seca)",
+  "formula": "demonstrada ÷ 0,6",
+  "modulo": "mod-prf-pouso"
+ },
+ {
+  "id": "fm-034",
+  "assunto": "prf-pouso",
+  "disciplina": "PRF",
+  "nome": "Requerida (molhada)",
+  "formula": "requerida seca × 1,15",
+  "modulo": "mod-prf-pouso"
+ },
+ {
+  "id": "fm-035",
+  "assunto": "prf-pouso",
+  "disciplina": "PRF",
+  "nome": "Hidroplanagem dinâmica: V (kt)",
+  "formula": "9 × √pressão do pneu (psi)",
+  "modulo": "mod-prf-pouso"
+ },
+ {
+  "id": "fm-036",
+  "assunto": "peb-def",
+  "disciplina": "PEB",
+  "nome": "Peso de decolagem permitido",
+  "formula": "menor entre (máximo de decolagem), (máximo de pouso + consumo), (máximo zero combustível + combustível de decolagem)",
+  "modulo": "mod-peb-def"
+ },
+ {
+  "id": "fm-037",
+  "assunto": "peb-def",
+  "disciplina": "PEB",
+  "nome": "Carga paga máxima",
+  "formula": "peso de decolagem permitido − PBO − combustível de decolagem",
+  "modulo": "mod-peb-def"
+ },
+ {
+  "id": "fm-038",
+  "assunto": "peb-cg",
+  "disciplina": "PEB",
+  "nome": "CG",
+  "formula": "Σ momentos ÷ Σ pesos",
+  "modulo": "mod-peb-cg"
+ },
+ {
+  "id": "fm-039",
+  "assunto": "peb-cg",
+  "disciplina": "PEB",
+  "nome": "%CMA",
+  "formula": "(CG − bordo de ataque da CMA) ÷ CMA × 100",
+  "modulo": "mod-peb-cg"
+ },
+ {
+  "id": "fm-040",
+  "assunto": "peb-cg",
+  "disciplina": "PEB",
+  "nome": "Deslocamento do CG",
+  "formula": "(peso movido × distância) ÷ peso total",
+  "modulo": "mod-peb-cg"
+ },
+ {
+  "id": "fm-041",
+  "assunto": "peb-cg",
+  "disciplina": "PEB",
+  "nome": "Novo CG",
+  "formula": "(peso × CG + peso adicionado × braço) ÷ (peso + peso adicionado)",
+  "modulo": "mod-peb-cg"
+ },
+ {
+  "id": "fm-042",
+  "assunto": "aer-forcas",
+  "disciplina": "AER",
+  "nome": "L",
+  "formula": "½ × ρ × V² × S × CL",
+  "modulo": "mod-aer-forcas"
+ },
+ {
+  "id": "fm-043",
+  "assunto": "aer-forcas",
+  "disciplina": "AER",
+  "nome": "Pressão total",
+  "formula": "pressão estática + pressão dinâmica (constante)",
+  "modulo": "mod-aer-forcas"
+ },
+ {
+  "id": "fm-044",
+  "assunto": "aer-arrasto",
+  "disciplina": "AER",
+  "nome": "n",
+  "formula": "1 ÷ cos φ",
+  "modulo": "mod-aer-arrasto"
+ },
+ {
+  "id": "fm-045",
+  "assunto": "aer-arrasto",
+  "disciplina": "AER",
+  "nome": "Vs em curva",
+  "formula": "Vs × √n",
+  "modulo": "mod-aer-arrasto"
+ },
+ {
+  "id": "fm-046",
+  "assunto": "aer-arrasto",
+  "disciplina": "AER",
+  "nome": "Relação",
+  "formula": "Arrasto total mínimo na velocidade de melhor razão entre sustentação e arrasto",
+  "modulo": "mod-aer-arrasto"
+ },
+ {
+  "id": "fm-047",
+  "assunto": "aer-mach",
+  "disciplina": "AER",
+  "nome": "M",
+  "formula": "TAS ÷ a",
+  "modulo": "mod-aer-mach"
+ },
+ {
+  "id": "fm-048",
+  "assunto": "aer-mach",
+  "disciplina": "AER",
+  "nome": "Relação",
+  "formula": "a (kt) ≈ 39 × √T (K)",
+  "modulo": "mod-aer-mach"
+ },
+ {
+  "id": "fm-049",
+  "assunto": "aer-mach",
+  "disciplina": "AER",
+  "nome": "TAS",
+  "formula": "M × a",
+  "modulo": "mod-aer-mach"
+ },
+ {
+  "id": "fm-050",
+  "assunto": "aer-choque",
+  "disciplina": "AER",
+  "nome": "sen μ",
+  "formula": "1 ÷ M",
+  "modulo": "mod-aer-choque"
+ },
+ {
+  "id": "fm-051",
+  "assunto": "nav-basica",
+  "disciplina": "NAV",
+  "nome": "Tempo",
+  "formula": "distância ÷ velocidade",
+  "modulo": "mod-nav-basica"
+ },
+ {
+  "id": "fm-052",
+  "assunto": "nav-basica",
+  "disciplina": "NAV",
+  "nome": "Erro (graus)",
+  "formula": "desvio ÷ distância × 60",
+  "modulo": "mod-nav-basica"
+ },
+ {
+  "id": "fm-053",
+  "assunto": "nav-basica",
+  "disciplina": "NAV",
+  "nome": "Través",
+  "formula": "vento × sen do ângulo",
+  "modulo": "mod-nav-basica"
+ },
+ {
+  "id": "fm-054",
+  "assunto": "nav-basica",
+  "disciplina": "NAV",
+  "nome": "Distância de descida (NM)",
+  "formula": "milhares de pés × 3",
+  "modulo": "mod-nav-basica"
+ },
+ {
+  "id": "fm-055",
+  "assunto": "nav-basica",
+  "disciplina": "NAV",
+  "nome": "Relação",
+  "formula": "Razão de descida (ft/min) ≈ velocidade no solo × 5",
+  "modulo": "mod-nav-basica"
+ },
+ {
+  "id": "fm-056",
+  "assunto": "nav-radio",
+  "disciplina": "NAV",
+  "nome": "QDM",
+  "formula": "proa magnética + marcação relativa",
+  "modulo": "mod-nav-radio"
+ },
+ {
+  "id": "fm-057",
+  "assunto": "nav-radio",
+  "disciplina": "NAV",
+  "nome": "QDR",
+  "formula": "QDM ± 180°",
+  "modulo": "mod-nav-radio"
+ },
+ {
+  "id": "fm-058",
+  "assunto": "nav-radio",
+  "disciplina": "NAV",
+  "nome": "Relação",
+  "formula": "Alcance VHF (NM) ≈ 1,23 × √altura (ft)",
+  "modulo": "mod-nav-radio"
+ },
+ {
+  "id": "fm-059",
+  "assunto": "nav-ils",
+  "disciplina": "NAV",
+  "nome": "Relação",
+  "formula": "Altura na rampa de 3° ≈ distância (NM) × 300 ft",
+  "modulo": "mod-nav-ils"
+ }
+]

@@ -1,0 +1,11 @@
+# Limites da checagem do gabarito (uma frase por linha; aparecem na página "Explicação do gabarito" e no relatório)
+A conferência foi feita por IA, com uma ferramenta de consulta à web que responde a perguntas fechadas sobre cada documento. Nenhum instrutor, examinador ou especialista humano revisou o banco.
+A ICA 100-12 (Regras do Ar), edição de 2024, não abriu em texto integral. As regras do ar foram conferidas na AIP Brasil, no Anexo 2 da ICAO (11ª edição, 2024) e, em um caso, na edição de 2016 da ICA.
+A ICA 100-37 (Serviços de Tráfego Aéreo) e o Anexo 11 da ICAO não abriram. Uma questão sobre as fases de emergência foi reescrita para cobrar só a definição, conferida em manual.
+A ICA 105-16 (códigos meteorológicos), edição de 2025, não abriu. Foram lidos a edição de 2017, a AIP Brasil GEN 3.5 e o Manual de Códigos da OMM, edição de 2025.
+O Anexo 3 da ICAO foi lido na 20ª edição; a 21ª, de 2025, não abriu.
+O texto da ICA 100-11 de 2026 (plano de voo) não foi lido. Duas questões sobre prazos de plano de voo continuam fora do banco, em validação pendente.
+Do PANS-OPS (Doc 8168) só abriram páginas de 2006 do Volume II. Duas questões sobre o tempo da perna de afastamento da espera levam o selo de edição anterior.
+O Instrument Flying Handbook e os capítulos 14, 16 e 17 do PHAK, da FAA, não abriram por causa do tamanho dos arquivos. Os pontos que dependiam deles foram conferidos em outras publicações, indicadas em cada questão.
+Manuais da FAA, da Airbus, da ICAO, da Transport Canada, da CASA e a SKYbrary são referências técnicas, não norma brasileira. Onde a regra brasileira difere, a questão cita a fonte brasileira.
+Uma fonte confirmar a alternativa correta não prova que a questão cai na prova. As questões inéditas continuam sendo material de treino elaborado por IA, e não questões oficiais.

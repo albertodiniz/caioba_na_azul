@@ -1,0 +1,78 @@
+# Registros da checagem do gabarito — Performance (13/12/2026)
+# ID | método (F fonte oficial vigente, M manual de referência, H edição anterior da norma, C cálculo refeito, R revisão técnica) | material ; local | o que foi conferido | o que foi corrigido
+PRF-0001 | F | m-lii-cfr25 ; § 25.107(a)(2) | A V1 não pode ser menor que a VEF somada ao ganho de velocidade até a primeira ação do piloto para parar. O manual da Airbus, item C 2.1.2, descreve a V1 como a maior velocidade em que a tripulação pode decidir interromper a decolagem.
+PRF-0002 | F | m-lii-cfr25 ; § 25.107(a) e (e) | A VEF não pode ser menor que a VMCG e a V1 parte da VEF; a VR não pode ser menor que a V1 nem que 1,05 VMC. O manual da Airbus, item C 2.3, resume: VMCG ≤ VEF ≤ V1 e V1 ≤ VMBE.
+PRF-0003 | F | m-lii-cfr25 ; § 25.149(e) | A VMCG é demonstrada sem comando da roda do nariz, com desvio lateral de no máximo 30 ft.
+PRF-0004 | F | m-lii-cfr25 ; § 25.149(b) | A VMC é determinada com inclinação lateral de no máximo 5 graus. O lado do motor operante vem da explicação aerodinâmica: a componente do peso ajuda o leme.
+PRF-0005 | F | m-lii-cfr25 ; § 25.107(b) e (c) e § 25.111(c)(2) | A V2 deve ser atingida antes de 35 ft, dar o gradiente do § 25.121(b) e respeitar a V2 mínima: 1,13 VSR e 1,10 VMC.
+PRF-0006 | F | m-lii-cfr25 ; § 25.125(b)(2) | A VREF não pode ser inferior a 1,23 VSR0 nem à VMCL. O manual da Airbus, item B 2, traz a relação VS = 0,94 × VS1g, origem da troca de 1,3 por 1,23.
+PRF-0007 | M | m-gtg-pdf ; item B 2 | A velocidade de estol a 1 g corresponde ao coeficiente de sustentação máximo. A velocidade de estol convencional ocorre com fator de carga menor que 1 e vale 0,94 da primeira. Conta: 1,3 × 0,94 = 1,22.
+PRF-0008 | M | m-gtg-pdf ; itens C 2.2.1 e C 2.3 | Os freios têm capacidade máxima de absorção de energia; a velocidade de parada é limitada à VMBE e V1 ≤ VMBE.
+PRF-0009 | M | m-gtg-pdf ; item C 3.1.5 | V1 maior reduz a distância e a corrida de decolagem com um motor inoperante e aumenta a distância de aceleração e parada.
+PRF-0010 | F | m-lii-cfr25 ; § 25.107(e) | A VR não pode ser menor que a V1 nem que 105% da VMC e deve permitir atingir a V2 antes de 35 ft.
+PRF-0011 | F | m-rbac154pdf ; seção 154.15 (definição de distâncias declaradas) | ASDA é a TORA somada à stopway, se existir. TODA é a TORA somada à clearway.
+PRF-0012 | F | m-rbac154pdf ; seção 154.211(b) | A clearway não deve exceder metade do comprimento da TORA. O manual da Airbus, item C 3.2.2, cita o mesmo limite. | A explicação passou a dizer "sob controle da autoridade competente", como na definição lida.
+PRF-0013 | C | m-rbac154pdf ; seção 154.15 (definição de distâncias declaradas) | Contas refeitas: TODA = 2.500 + 400 = 2.900 m; ASDA = 2.500 + 200 = 2.700 m.
+PRF-0014 | C | m-aim-23 ; item 2-3-3 (displaced threshold) | Conta refeita: LDA = 3.000 − 300 = 2.700 m. O manual da FAA confirma que o trecho antes da cabeceira deslocada serve para decolagens nos dois sentidos e encurta só o pouso naquela cabeceira.
+PRF-0015 | F | m-rbac154pdf ; seção 154.15 (definição de distâncias declaradas) | TODA é a TORA acrescida da clearway, se existir.
+PRF-0016 | R | m-resumao ; página 7 | A terminologia real, efetivo e retificado não aparece nas normas lidas. Foi conferida em resumo de estudo brasileiro, que define o efetivo pela existência de obstáculos e trata o retificado com exemplo de vento e declividade. Fonte complementar.
+PRF-0017 | R | m-resumao ; página 7 | O resumo de estudo define o comprimento efetivo como o que considera a existência de obstáculos. Fonte complementar; a terminologia não aparece nas normas lidas.
+PRF-0018 | M | m-gtg-pdf ; item C 3.1.5 | A V1 balanceada dá a menor distância necessária, chamada pista balanceada. O glossário do Airplane Flying Handbook define as duas distâncias que se igualam: a de acelerar e prosseguir e a de acelerar e parar.
+PRF-0019 | M | m-gtg-pdf ; itens C 3.1.5 e C 3.2 | Conclusão deduzida de dois pontos lidos: a stopway aumenta a ASDA, e uma V1 maior aumenta a distância de parada e reduz a de decolagem com motor inoperante. O manual não traz a frase pronta.
+PRF-0020 | M | m-gtg-pdf ; itens C 3.1.5 e C 3.2 | Conclusão deduzida de dois pontos lidos: a clearway aumenta a TODA, e uma V1 menor reduz a distância de parada e aumenta a de decolagem com motor inoperante. O manual não traz a frase pronta.
+PRF-0021 | F | m-rbac154pdf ; seções 154.15 e 154.213 | Stopway: área retangular no prolongamento do eixo, preparada para parar aeronaves, com a largura da pista e resistência para suportar a aeronave sem danos estruturais. O manual da FAA (AIM, item 2-3-3) descreve as faixas amarelas em V. | A explicação foi ajustada ao texto das fontes.
+PRF-0022 | M | m-phak11pdf ; Takeoff Performance | Altitude densidade maior aumenta a distância; vento de cauda de 10% da velocidade de decolagem aumenta a distância em cerca de 21%; declive reduz a corrida.
+PRF-0023 | F | m-lii-cfr25 ; § 25.105(d)(1) | No máximo 50% do vento de proa e no mínimo 150% do vento de cauda.
+PRF-0024 | F | m-lii-cfr25 ; § 25.121(b) | Com o trem recolhido, à V2, até 400 ft: 2,4% para bimotores, 2,7% para trimotores e 3,0% para quadrimotores.
+PRF-0025 | F | m-lii-cfr25 ; § 25.121(b) | 2,4% para bimotores. Os distratores foram conferidos: 1,2% no § 25.121(c), 2,1% no § 25.121(d) e 3,2% no § 25.119.
+PRF-0026 | F | m-lii-cfr25 ; § 25.115(b) | A trajetória líquida é a real reduzida de 0,8% (bimotores), 0,9% (trimotores) ou 1,0% (quadrimotores).
+PRF-0027 | F | m-lii-cfr25 ; § 25.113(a) | Pista seca: maior valor entre a distância até 35 ft pela trajetória do § 25.111 e 115% da distância com todos os motores até 35 ft.
+PRF-0028 | M | m-gtg-pdf ; item C 7.1 | Decolagem com empuxo flexível: redução limitada a 25%, proibida em pista contaminada, com empuxo total sempre disponível.
+PRF-0029 | M | m-phak11pdf ; Climb Performance | Baixar flapes reduz o excesso de empuxo e de potência e, com isso, o ângulo e a razão de subida. O Airplane Flying Handbook, capítulo 6, descreve o uso de flapes para sair do solo mais cedo.
+PRF-0030 | M | m-gtg-pdf ; itens C 2.2, C 2.3, C 4 e C 6 | O manual trata cada limite: energia de frenagem (V1 ≤ VMBE), pneus (VLOF ≤ VTIRE), gradientes dos segmentos, obstáculos e peso otimizado. A lista reunida em uma frase é síntese desta plataforma.
+PRF-0031 | F | m-lii-cfr25 ; § 25.113(b) | Pista molhada: distância até 15 ft, de modo compatível com atingir a V2 antes de 35 ft. O § 25.109(f) admite o reverso na parada só em pista molhada.
+PRF-0032 | F | m-lii-cfr25 ; § 25.121(a) | O requisito vale entre a saída do solo (VLOF) e o recolhimento completo do trem: gradiente positivo para bimotores, 0,3% e 0,5% para tri e quadrimotores. | A alternativa correta dizia "dos 35 ft, à V2". O regulamento e a tabela C4 do manual da Airbus dão o início na VLOF.
+PRF-0033 | M | m-phak11pdf ; Takeoff Performance | O aclive dificulta a aceleração e alonga a corrida; o declive a encurta. O manual da Airbus, item C 5, acrescenta que o aclive encurta a parada.
+PRF-0034 | M | m-phak11pdf ; Climb Performance | VX: maior ganho de altura por distância horizontal, ligado ao excesso de empuxo. VY: maior ganho por tempo, ligado ao excesso de potência.
+PRF-0035 | M | m-gtg-pdf ; capítulo Climb, equação 5 | O gradiente vem de (empuxo − arrasto) ÷ peso.
+PRF-0036 | M | m-gtg-pdf ; capítulo Climb, efeito do vento | O vento de proa aumenta o ângulo da trajetória em relação ao solo; gradiente no ar e razão de subida não mudam.
+PRF-0037 | M | m-gtg-pdf ; capítulo Cruise, itens 3.1.1 e 3.4 | A altitude ótima é a de alcance específico máximo para o peso e aumenta à medida que o peso diminui; daí as subidas em degraus.
+PRF-0038 | M | m-gtg-pdf ; capítulo Cruise, item 2.1.2 | O Mach de longo alcance dá 99% do alcance específico máximo e é maior que o Mach de máximo alcance.
+PRF-0039 | M | m-gtg-pdf ; capítulo En Route Limitations (drift down) | Empuxo máximo contínuo no motor remanescente, velocidade de melhor razão sustentação/arrasto e descida até o teto com motor inoperante. Trajetória líquida com penalidade de 1,1% nos bimotores e margens de 1.000 ft ou 2.000 ft.
+PRF-0040 | M | m-phak11pdf ; Climb Performance | Teto absoluto: razão de subida nula. Teto de serviço: 100 ft/min. O glossário do Airplane Flying Handbook repete as definições.
+PRF-0041 | F | m-lii-cfr25 ; § 25.119 | Em condições sem gelo, a velocidade de subida da landing climb é a VREF.
+PRF-0042 | F | m-lii-cfr25 ; § 25.119 | Gradiente de 3,2% em configuração de pouso, com o empuxo disponível 8 segundos após o comando.
+PRF-0043 | F | m-lii-cfr25 ; § 25.121(d) | Approach climb: motor crítico inoperante, trem recolhido, velocidade não superior a 1,4 VSR; 2,1%, 2,4% e 2,7%.
+PRF-0044 | F | m-lii-cfr25 ; §§ 25.119 e 25.121(d) | As duas condições foram conferidas lado a lado: motores, configuração, trem e gradiente.
+PRF-0045 | F | m-rbac121pdf ; seção 121.195 | Parada dentro de 60% do comprimento disponível para jatos; 115% do valor em pista molhada. O Airplane Flying Handbook, capítulo 16, usa os divisores equivalentes: 1,67 e 1,92.
+PRF-0046 | C | m-rbac121pdf ; seção 121.195 | Contas refeitas: 1.200 ÷ 0,6 = 2.000 m; 2.000 × 1,15 = 2.300 m.
+PRF-0047 | C | m-phak11pdf ; Water on the Runway and Dynamic Hydroplaning | Conta refeita: 9 × √144 = 108 kt. O Airplane Flying Handbook, capítulo 9, usa o fator 8,6 na mesma fórmula.
+PRF-0048 | M | m-phak11pdf ; Landing Performance | Excesso de 10% na velocidade aumenta a distância em pelo menos 21%; vento de cauda de 10 kt, em cerca de 21%.
+PRF-0049 | F | m-lii-cfr25 ; § 25.125(a) | A distância de pouso é medida a partir de 50 ft sobre a superfície.
+PRF-0050 | F | m-lii-cfr25 ; § 25.107(a) | VEF é a velocidade em que se assume a falha; a V1 soma o ganho de velocidade até a primeira ação do piloto. O manual da Airbus, item C 2.1.2, dá 1 segundo para o reconhecimento.
+PRF-0051 | F | m-lii-cfr25 ; § 25.107(d) e (e) | VMU: velocidade a partir da qual o avião sai do solo com segurança e continua a decolagem. A VLOF mantém 110% da VMU com todos os motores e 105% com um inoperante.
+PRF-0052 | M | m-phak11pdf ; Takeoff Performance | Aumento de 10% no peso eleva a velocidade de decolagem em cerca de 5%. O manual da Airbus, item A 4.1, traz a equação da sustentação que explica a relação.
+PRF-0053 | F | m-lii-cfr25 ; § 25.107(b) | V2 mínima: 1,13 VSR e 1,10 VMC. O manual da Airbus, item C 2.1.5, cita o fator antigo de 1,2 VS.
+PRF-0054 | M | m-gtg-pdf ; itens C 2.2.2 e C 2.3 | Os pneus impõem velocidade máxima em relação ao solo (VLOF ≤ VTIRE). O PHAK, capítulo 11, confirma que, com altitude densidade maior, a mesma velocidade indicada corresponde a velocidade verdadeira maior.
+PRF-0055 | C | m-rbac154pdf ; seção 154.211(b) | Conta refeita: 3.000 ÷ 2 = 1.500 m, menor que 1.800 m.
+PRF-0056 | C | m-rbac154pdf ; seção 154.15 (definição de distâncias declaradas) | Contas refeitas: LDA = 2.200 − 200 = 2.000 m; ASDA = 2.200 + 300 = 2.500 m.
+PRF-0057 | F | m-rbac154pdf ; seção 154.15 (definição de distâncias declaradas) | TORA: comprimento declarado disponível para a corrida de decolagem no solo.
+PRF-0058 | M | m-aim-23 ; item 2-3-3 (displaced threshold) | A cabeceira deslocada encurta a pista disponível para pouso; o trecho anterior segue útil para decolagens. O RBAC 154, seção 154.15, define a cabeceira recuada.
+PRF-0059 | F | m-rbac154pdf ; seções 154.15 e 154.211 | Clearway: área retangular sob controle da autoridade, sobre a qual a aeronave pode fazer parte da subida inicial; começa no fim da TORA. | A alternativa correta passou a dizer "autoridade competente".
+PRF-0060 | M | m-gtg-pdf ; item C 3.1.5 | A V1 balanceada é a que leva à menor distância necessária, com as distâncias de prosseguir e de parar equilibradas.
+PRF-0061 | F | m-lii-cfr25 ; § 25.113(a) | Maior valor entre a distância até 35 ft pela trajetória do § 25.111, que inclui a falha do motor na VEF, e 115% da distância com todos os motores.
+PRF-0062 | F | m-lii-cfr25 ; § 25.111(c) e § 25.115(c) | Até 400 ft não há mudança de configuração além do trem. Depois vem o segmento em que o avião acelera em voo nivelado. A tabela C4 do manual da Airbus situa aí o recolhimento de slats e flapes e limita o empuxo de decolagem a 10 minutos.
+PRF-0063 | F | m-lii-cfr25 ; § 25.121(c) | Segmento final: 1,2% para bimotores, 1,5% para trimotores e 1,7% para quadrimotores, em configuração de rota e empuxo máximo contínuo.
+PRF-0064 | F | m-rbac121pdf ; seção 121.189(d) | A trajetória líquida livra os obstáculos por 35 ft na vertical, ou por 200 ft na horizontal dentro dos limites do aeródromo e 300 ft além deles.
+PRF-0065 | M | m-gtg-pdf ; capítulo Landing, item 3.4.5.1 | O manual descreve a perda de empuxo com sangrias de ar e o efeito nos gradientes de arremetida. A aplicação à decolagem segue o mesmo princípio; o texto lido não traz a frase específica.
+PRF-0066 | M | m-afh16 ; Rejected Takeoff | O manual da FAA descreve a V1 reduzida, usada para ajustar a distância de parada em pista molhada ou contaminada. A altura de 15 ft vem do § 25.113(b).
+PRF-0067 | M | m-gtg-pdf ; item C 6.1 | O manual descreve a otimização das razões V1/VR e V2/VS para obter o maior peso. O nome "improved climb" não aparece nas fontes abertas; é o termo usado por outro fabricante para a mesma ideia.
+PRF-0068 | M | m-phak11pdf ; Climb Performance | Teto de serviço: altitude em que a aeronave não consegue subir a mais de 100 ft/min.
+PRF-0069 | M | m-gtg-pdf ; capítulo Cruise, item 2.1.3 | Índice de custo zero leva ao Mach de máximo alcance; índice máximo, ao menor tempo de voo.
+PRF-0070 | M | m-gtg-pdf ; capítulo Cruise, item 1.2 | Alcance específico: distância por unidade de combustível, igual à velocidade verdadeira dividida pelo consumo horário. O PHAK, capítulo 11, traz a mesma definição.
+PRF-0071 | M | m-phak11pdf ; Climb Performance | Mais peso aumenta o arrasto e reduz a razão máxima de subida.
+PRF-0072 | F | m-lii-cfr25 ; § 25.121(d) | 2,1% para bimotores, 2,4% para trimotores e 2,7% para quadrimotores.
+PRF-0073 | F | m-lii-cfr25 ; § 25.119 | Configuração de pouso, todos os motores e empuxo disponível 8 segundos após o comando.
+PRF-0074 | M | m-afh09 ; Hydroplaning | O manual descreve os três tipos. Viscosa: película de até um milésimo de polegada, em superfície lisa ou zona de toque emborrachada, em velocidade bem menor que a da dinâmica. Borracha revertida: roda travada e vapor sob o pneu.
+PRF-0075 | M | m-afh16 ; Touchdown and Rollout | Os spoilers eliminam a maior parte da sustentação, transferem o peso para as rodas, tornam a frenagem mais eficaz e aumentam o arrasto.
+PRF-0076 | M | m-afh09 ; Stabilized Approach Concept | Critérios de trajetória, velocidade, configuração, potência e listas conferidos. O manual manda arremeter se a aproximação não estiver estabilizada a 500 ft em condições visuais ou a 1.000 ft em condições por instrumentos.

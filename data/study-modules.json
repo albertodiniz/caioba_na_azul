@@ -1,0 +1,4274 @@
+[
+ {
+  "id": "mod-met-atm",
+  "assunto": "met-atm",
+  "disciplina": "MET",
+  "titulo": "Atmosfera, ISA, pressão, temperatura e densidade",
+  "subtopicos": [
+   "Atmosfera terrestre",
+   "Atmosfera padrão ISA",
+   "Temperatura e pressão",
+   "Densidade do ar",
+   "Altitude densidade"
+  ],
+  "introducao": [
+   "Toda a performance da aeronave e toda a altimetria dependem do estado do ar: pressão, temperatura e densidade. A atmosfera padrão (ISA) é a régua com que se compara o ar real."
+  ],
+  "explicacao": [
+   "Na ISA a temperatura cai 1,98 °C por 1.000 ft (6,5 °C por km) até a tropopausa, onde atinge −56,5 °C e fica constante. A pressão cai com a altitude de forma não linear: cerca de 1 hPa a cada 30 ft próximo ao nível do mar, e metade da pressão de superfície por volta de 18.000 ft.",
+   "A densidade é diretamente proporcional à pressão e inversamente proporcional à temperatura. O vapor d'água é mais leve que o ar seco, logo ar úmido é menos denso. Quente, alto e úmido é a combinação que mais degrada empuxo, sustentação e distâncias de pista.",
+   "O desvio ISA diz o quanto o dia está mais quente ou mais frio que o padrão para aquele nível. É a entrada das tabelas de performance e a base do cálculo de altitude densidade."
+  ],
+  "aplicacoes": [
+   "O desvio ISA entra no cálculo de peso máximo de decolagem, teto de cruzeiro, velocidade verdadeira e consumo. A altitude densidade explica por que uma mesma pista comporta menos peso em uma tarde quente."
+  ],
+  "definicoes": [
+   {
+    "termo": "Troposfera",
+    "texto": "camada inferior, onde a temperatura cai com a altitude e ocorre quase todo o tempo meteorológico"
+   },
+   {
+    "termo": "Tropopausa",
+    "texto": "limite superior da troposfera; cerca de 11 km na ISA, mais alta e mais fria no equador"
+   },
+   {
+    "termo": "ISA",
+    "texto": "modelo de referência com 15 °C, 1013,25 hPa e 1,225 kg/m³ ao nível do mar"
+   },
+   {
+    "termo": "Altitude pressão",
+    "texto": "altitude lida com 1013,2 hPa ajustado"
+   },
+   {
+    "termo": "Altitude densidade",
+    "texto": "altitude pressão corrigida para a temperatura não padrão"
+   },
+   {
+    "termo": "Desvio ISA",
+    "texto": "temperatura real menos a temperatura padrão do nível"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Temperatura ISA",
+    "texto": "15 − 2 × (altitude em milhares de pés), em °C, até a tropopausa"
+   },
+   {
+    "termo": "Desvio ISA",
+    "texto": "OAT − temperatura ISA do nível"
+   },
+   {
+    "termo": "Altitude pressão",
+    "texto": "elevação + (1013 − QNH) × 30 ft"
+   },
+   {
+    "termo": "",
+    "texto": "Altitude densidade ≈ altitude pressão + 120 ft × desvio ISA"
+   }
+  ],
+  "exemplos": [
+   "FL310 com OAT de −32 °C: ISA = 15 − 62 = −47 °C; desvio = −32 − (−47) = ISA +15.",
+   "Aeródromo a 2.500 ft com QNH 1003: altitude pressão = 2.500 + 10 × 30 = 2.800 ft."
+  ],
+  "erros_frequentes": [
+   "Trocar o sinal do desvio ISA: temperatura menos negativa que a padrão é ISA positivo.",
+   "Achar que ar úmido é mais denso.",
+   "Subtrair a correção de pressão quando o QNH está abaixo de 1013 hPa."
+  ],
+  "pegadinhas": [
+   "Alternativas com o mesmo valor e sinais opostos (ISA +15 e ISA −15).",
+   "Uso de 2 °C por 1.000 ft (gradiente ISA) misturado com 3 °C por 1.000 ft (adiabática seca)."
+  ],
+  "resumo": [
+   "ISA ao nível do mar: 15 °C, 1013,25 hPa, 2 °C por 1.000 ft.",
+   "Tropopausa ISA: 11 km, −56,5 °C.",
+   "Desvio ISA = OAT − ISA.",
+   "QNH baixo ou temperatura alta aumentam a altitude pressão e a altitude densidade.",
+   "Menor densidade significa pior performance."
+  ],
+  "relacionados": [
+   "mod-met-umid",
+   "mod-reg-alt",
+   "mod-prf-dec",
+   "mod-aer-mach"
+  ],
+  "diagramas": [
+   "isa"
+  ],
+  "materiais": [
+   "m-phak",
+   "m-phak11",
+   "m-phak12",
+   "m-awh",
+   "m-gtg-perf",
+   "m-sky-isa",
+   "m-sky-tropopause",
+   "m-sky-da"
+  ],
+  "total_questoes": 15
+ },
+ {
+  "id": "mod-met-umid",
+  "assunto": "met-umid",
+  "disciplina": "MET",
+  "titulo": "Umidade, ponto de orvalho e base das nuvens",
+  "subtopicos": [
+   "Umidade relativa",
+   "Ponto de orvalho",
+   "Cálculo da base de nuvens"
+  ],
+  "introducao": [
+   "A quantidade de vapor d'água e a proximidade da saturação definem se haverá nuvem, nevoeiro ou céu claro. Com dois números do METAR, temperatura e ponto de orvalho, estima-se a base das nuvens convectivas."
+  ],
+  "explicacao": [
+   "O ar quente comporta mais vapor que o ar frio. Se a quantidade de vapor não muda, resfriar o ar aumenta a umidade relativa. Quando a temperatura alcança o ponto de orvalho ocorre a condensação.",
+   "Em uma parcela que sobe sem saturar, a temperatura cai cerca de 3 °C por 1.000 ft e o ponto de orvalho cerca de 0,5 °C por 1.000 ft. As duas curvas se aproximam 2,5 °C a cada 1.000 ft, o que dá a regra prática: a base fica a cerca de 400 ft, ou 125 m, por grau de diferença entre temperatura e ponto de orvalho no solo."
+  ],
+  "aplicacoes": [
+   "A diferença entre temperatura e ponto de orvalho do METAR antecipa nevoeiro na madrugada e dá uma primeira ideia do teto em dias convectivos."
+  ],
+  "definicoes": [
+   {
+    "termo": "Umidade relativa",
+    "texto": "razão entre o vapor presente e o máximo que o ar comporta naquela temperatura"
+   },
+   {
+    "termo": "Ponto de orvalho",
+    "texto": "temperatura até a qual o ar deve ser resfriado, à pressão constante, para saturar"
+   },
+   {
+    "termo": "Saturação",
+    "texto": "umidade relativa de 100%"
+   },
+   {
+    "termo": "Nível de condensação",
+    "texto": "altura em que o ar ascendente atinge a saturação e forma a base da nuvem"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Base (m)",
+    "texto": "125 × (T − PO)"
+   },
+   {
+    "termo": "Base (ft)",
+    "texto": "400 × (T − PO)"
+   },
+   {
+    "termo": "PO",
+    "texto": "T − base (m) ÷ 125"
+   }
+  ],
+  "exemplos": [
+   "Base a 875 m e temperatura de 35 °C: 875 ÷ 125 = 7; PO = 35 − 7 = 28 °C.",
+   "T = 30 °C e PO = 22 °C: base = 8 × 125 = 1.000 m."
+  ],
+  "erros_frequentes": [
+   "Responder a diferença quando a pergunta pede o ponto de orvalho.",
+   "Somar a diferença à temperatura: o ponto de orvalho nunca é maior que a temperatura.",
+   "Misturar 125 (metros) com 400 (pés)."
+  ],
+  "pegadinhas": [
+   "O enunciado dá a base e pede o ponto de orvalho, invertendo a fórmula.",
+   "Alternativa com o valor da diferença, por exemplo 7 °C."
+  ],
+  "resumo": [
+   "Umidade relativa sobe quando a temperatura cai.",
+   "Diferença pequena entre T e PO indica saturação próxima.",
+   "Base ≈ 125 m ou 400 ft por grau de diferença.",
+   "O ponto de orvalho é sempre igual ou menor que a temperatura."
+  ],
+  "relacionados": [
+   "mod-met-estab",
+   "mod-met-nuvens",
+   "mod-met-metar"
+  ],
+  "diagramas": [
+   "nuvens"
+  ],
+  "materiais": [
+   "m-phak12"
+  ],
+  "total_questoes": 9
+ },
+ {
+  "id": "mod-met-estab",
+  "assunto": "met-estab",
+  "disciplina": "MET",
+  "titulo": "Processos adiabáticos, estabilidade e convecção",
+  "subtopicos": [
+   "Razão adiabática seca e saturada",
+   "Estabilidade atmosférica",
+   "Convecção"
+  ],
+  "introducao": [
+   "Estabilidade é a resposta da atmosfera a um empurrão vertical. Ela decide se as nuvens serão em camadas ou em torres, e se o voo será liso ou turbulento."
+  ],
+  "explicacao": [
+   "Uma parcela que sobe expande e esfria. Enquanto não satura, esfria à razão seca. Depois de saturada, a condensação libera calor latente e o resfriamento cai para a razão úmida.",
+   "Compara-se a parcela com o ar em volta. Se o ambiente esfria mais devagar que a razão úmida, a camada é absolutamente estável. Se esfria mais depressa que a razão seca, é absolutamente instável. Entre os dois valores, a instabilidade é condicional: depende de a parcela saturar.",
+   "Ar estável produz nuvens estratiformes, precipitação contínua, ar calmo e visibilidade pobre. Ar instável produz nuvens cumuliformes, pancadas, turbulência e boa visibilidade fora da precipitação."
+  ],
+  "aplicacoes": [
+   "A estabilidade explica por que tardes de verão geram cumulonimbus e por que inversões noturnas prendem névoa e criam cortante de vento no seu topo."
+  ],
+  "definicoes": [
+   {
+    "termo": "Processo adiabático",
+    "texto": "variação de temperatura por expansão ou compressão, sem troca de calor com o ambiente"
+   },
+   {
+    "termo": "Razão adiabática seca",
+    "texto": "3 °C por 1.000 ft (1 °C por 100 m)"
+   },
+   {
+    "termo": "Razão adiabática úmida",
+    "texto": "cerca de 1,5 °C por 1.000 ft (0,6 °C por 100 m)"
+   },
+   {
+    "termo": "Gradiente térmico",
+    "texto": "variação real da temperatura do ambiente com a altitude"
+   },
+   {
+    "termo": "Inversão",
+    "texto": "camada em que a temperatura aumenta com a altitude"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Gradiente < 1,5 °C/1.000 ft",
+    "texto": "estável"
+   },
+   {
+    "termo": "Gradiente entre 1,5 e 3 °C/1.000 ft",
+    "texto": "condicionalmente instável"
+   },
+   {
+    "termo": "Gradiente > 3 °C/1.000 ft",
+    "texto": "absolutamente instável"
+   }
+  ],
+  "exemplos": [
+   "Ambiente com queda de 4 °C por 1.000 ft: maior que a adiabática seca, portanto absolutamente instável."
+  ],
+  "erros_frequentes": [
+   "Usar 2 °C por 1.000 ft como razão adiabática.",
+   "Associar ar estável a boa visibilidade."
+  ],
+  "pegadinhas": [
+   "Alternativas que misturam características de ar estável e instável.",
+   "Inversão descrita como local sem cortante de vento."
+  ],
+  "resumo": [
+   "Seca: 3 °C por 1.000 ft. Úmida: 1,5 °C por 1.000 ft.",
+   "Estável: estratos, chuva contínua, névoa.",
+   "Instável: cumulus, pancadas, turbulência.",
+   "Inversão: muito estável, visibilidade ruim abaixo, cortante no topo."
+  ],
+  "relacionados": [
+   "mod-met-umid",
+   "mod-met-nuvens",
+   "mod-met-cb"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak12",
+   "m-awh"
+  ],
+  "total_questoes": 8
+ },
+ {
+  "id": "mod-met-pres",
+  "assunto": "met-pres",
+  "disciplina": "MET",
+  "titulo": "Sistemas de pressão: altas, baixas, cavados e cristas",
+  "subtopicos": [
+   "Sistemas de alta e baixa pressão",
+   "Cavados, cunhas e cristas"
+  ],
+  "introducao": [
+   "O campo de pressão organiza o vento e o tempo. Saber ler altas, baixas, cavados e cristas resolve questões diretas de definição e ajuda a interpretar cartas."
+  ],
+  "explicacao": [
+   "Nas altas o ar desce e diverge à superfície. A subsidência aquece e seca o ar: tempo estável, às vezes com névoa sob inversão. Nas baixas o ar converge e sobe: nebulosidade, precipitação e vento mais forte.",
+   "Cavado e crista são os prolongamentos abertos desses sistemas. O cavado herda o tempo das baixas, e a crista, o das altas.",
+   "No hemisfério sul, o vento gira no sentido horário em torno das baixas e anti-horário em torno das altas. Pela lei de Buys Ballot, de costas para o vento no hemisfério sul, a baixa pressão fica à direita."
+  ],
+  "aplicacoes": [
+   "Voar em direção a uma baixa com o mesmo ajuste faz a aeronave descer em altitude real. Cavados em cartas de altitude indicam áreas de tempo significativo e turbulência."
+  ],
+  "definicoes": [
+   {
+    "termo": "Alta (anticiclone)",
+    "texto": "sistema fechado em que a pressão aumenta para o centro"
+   },
+   {
+    "termo": "Baixa (ciclone)",
+    "texto": "sistema fechado em que a pressão diminui para o centro"
+   },
+   {
+    "termo": "Cavado",
+    "texto": "área alongada de baixa pressão, com isóbaras abertas; a pressão aumenta do eixo para a periferia"
+   },
+   {
+    "termo": "Crista ou cunha",
+    "texto": "área alongada de alta pressão, com isóbaras abertas; a pressão diminui do eixo para a periferia"
+   },
+   {
+    "termo": "Colo",
+    "texto": "região entre duas altas e duas baixas"
+   },
+   {
+    "termo": "Isóbara",
+    "texto": "linha que une pontos de mesma pressão"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [
+   "Deriva para a esquerda no hemisfério sul: o vento vem da direita, a baixa está à frente, e a altitude verdadeira diminui se o altímetro não for atualizado."
+  ],
+  "erros_frequentes": [
+   "Inverter cavado e crista. Foi o erro registrado nos relatos dos candidatos.",
+   "Aplicar ao hemisfério sul os sentidos de rotação do hemisfério norte."
+  ],
+  "pegadinhas": [
+   "O enunciado define o sistema pela variação de pressão para a periferia, sem dizer baixa ou alta.",
+   "Alternativas que trocam sistema aberto por fechado."
+  ],
+  "resumo": [
+   "Cavado: baixa alongada, aberta, mau tempo.",
+   "Crista ou cunha: alta alongada, aberta, tempo estável.",
+   "Hemisfério sul: baixa gira no sentido horário, alta no anti-horário.",
+   "Do alto para o baixo, cuidado embaixo."
+  ],
+  "relacionados": [
+   "mod-met-vento",
+   "mod-met-massas",
+   "mod-reg-alt"
+  ],
+  "diagramas": [
+   "pressao"
+  ],
+  "materiais": [
+   "m-inmet-gloss",
+   "m-anac-glossmet",
+   "m-cptec-gloss",
+   "m-phak12",
+   "m-sky-buys",
+   "m-ead-pressao"
+  ],
+  "total_questoes": 9
+ },
+ {
+  "id": "mod-met-vento",
+  "assunto": "met-vento",
+  "disciplina": "MET",
+  "titulo": "Ventos e circulação",
+  "subtopicos": [
+   "Vento barostrófico, geostrófico e de gradiente",
+   "Efeito Coriolis",
+   "Brisas e ventos locais",
+   "Corrente de jato"
+  ],
+  "introducao": [
+   "O vento resulta do equilíbrio entre poucas forças. Identificar quais atuam em cada situação resolve as questões sobre vento geostrófico, de gradiente e barostrófico."
+  ],
+  "explicacao": [
+   "Acima da camada de atrito, a cerca de 2.000 ft, o vento sopra paralelo às isóbaras. Junto ao solo, o atrito reduz a velocidade e, com ela, a força de Coriolis. O vento passa a cruzar as isóbaras em direção à baixa, cerca de 10° sobre o mar e 30° sobre a terra.",
+   "Ventos locais nascem do aquecimento desigual: brisa marítima de dia, brisa terrestre à noite, ventos de vale e de montanha.",
+   "A corrente de jato tem pelo menos 60 kt e forte cortante. A turbulência de céu claro concentra-se no lado frio, próximo e abaixo do núcleo."
+  ],
+  "aplicacoes": [
+   "O vento em altitude define tempo de voo e consumo. A diferença entre o vento de 2.000 ft e o de superfície explica mudanças de vento na aproximação final."
+  ],
+  "definicoes": [
+   {
+    "termo": "Força do gradiente de pressão",
+    "texto": "empurra o ar da alta para a baixa, perpendicular às isóbaras"
+   },
+   {
+    "termo": "Força de Coriolis",
+    "texto": "força aparente da rotação da Terra; desvia para a esquerda no hemisfério sul; nula no equador"
+   },
+   {
+    "termo": "Vento geostrófico",
+    "texto": "paralelo a isóbaras retas, equilíbrio entre gradiente e Coriolis"
+   },
+   {
+    "termo": "Vento de gradiente",
+    "texto": "paralelo a isóbaras curvas, com a força centrífuga"
+   },
+   {
+    "termo": "Vento barostrófico",
+    "texto": "movido só pelo gradiente de pressão, em baixas latitudes"
+   },
+   {
+    "termo": "Corrente de jato",
+    "texto": "fluxo estreito de ventos fortes próximo à tropopausa"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Dizer que Coriolis é máxima no equador.",
+   "Confundir vento geostrófico, de isóbaras retas, com vento de gradiente, de isóbaras curvas."
+  ],
+  "pegadinhas": [
+   "Descrição do vento barostrófico com as palavras do geostrófico.",
+   "Brisa marítima colocada à noite."
+  ],
+  "resumo": [
+   "Coriolis: esquerda no hemisfério sul, zero no equador.",
+   "Geostrófico: isóbaras retas. Gradiente: curvas. Barostrófico: só gradiente de pressão.",
+   "Atrito: vento mais fraco e inclinado para a baixa.",
+   "Jato: perto da tropopausa, turbulência no lado frio."
+  ],
+  "relacionados": [
+   "mod-met-pres",
+   "mod-met-cb",
+   "mod-nav-basica"
+  ],
+  "diagramas": [
+   "coriolis"
+  ],
+  "materiais": [
+   "m-inmet-gloss",
+   "m-phak12",
+   "m-awh",
+   "m-nws-barb",
+   "m-ul-meteo",
+   "m-sky-cat",
+   "m-sky-jet"
+  ],
+  "total_questoes": 9
+ },
+ {
+  "id": "mod-met-nuvens",
+  "assunto": "met-nuvens",
+  "disciplina": "MET",
+  "titulo": "Nuvens, nevoeiro e visibilidade",
+  "subtopicos": [
+   "Classificação das nuvens",
+   "Nevoeiro e névoa úmida",
+   "Visibilidade predominante",
+   "RVR"
+  ],
+  "introducao": [
+   "Nuvens, nevoeiro e visibilidade são os elementos do tempo que mais aparecem nas mensagens e nos mínimos operacionais."
+  ],
+  "explicacao": [
+   "As nuvens classificam-se por altura e forma. Altas: cirrus, cirrocumulus e cirrostratus. Médias: altocumulus e altostratus. Baixas: stratus e stratocumulus. O nimbostratus dá chuva contínua. Cumulus e cumulonimbus têm desenvolvimento vertical e dão pancadas.",
+   "A quantidade é dada em oitavos: FEW (1 a 2), SCT (3 a 4), BKN (5 a 7) e OVC (8). Só BKN e OVC formam teto.",
+   "O nevoeiro de radiação forma-se em noites claras, com vento fraco e ar úmido. O de advecção surge quando ar quente e úmido passa sobre superfície fria. Há ainda o orográfico, o frontal e o de vapor."
+  ],
+  "aplicacoes": [
+   "A visibilidade predominante e o teto definem a operação visual. O RVR governa as operações de baixa visibilidade e os mínimos de decolagem."
+  ],
+  "definicoes": [
+   {
+    "termo": "Visibilidade predominante",
+    "texto": "maior valor de visibilidade alcançado em pelo menos metade do círculo do horizonte"
+   },
+   {
+    "termo": "RVR",
+    "texto": "alcance visual na pista, medido por instrumentos ao longo dela"
+   },
+   {
+    "termo": "Teto",
+    "texto": "altura da base da camada mais baixa BKN ou OVC abaixo de 20.000 ft"
+   },
+   {
+    "termo": "Nevoeiro (FG)",
+    "texto": "gotículas em suspensão com visibilidade inferior a 1.000 m"
+   },
+   {
+    "termo": "Névoa úmida (BR)",
+    "texto": "visibilidade entre 1.000 m e 5.000 m"
+   },
+   {
+    "termo": "Névoa seca (HZ)",
+    "texto": "partículas sólidas em suspensão, ar seco"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Considerar SCT como teto.",
+   "Tratar o prefixo alto como nuvem alta: altocumulus e altostratus são médias.",
+   "Marcar visibilidade mínima como a informada no METAR."
+  ],
+  "pegadinhas": [
+   "Alternativas predominante, mínima, máxima e oblíqua.",
+   "Limites de 1.000 m e 5.000 m trocados entre nevoeiro e névoa úmida."
+  ],
+  "resumo": [
+   "O METAR informa a visibilidade predominante.",
+   "Teto: BKN ou OVC.",
+   "FG abaixo de 1.000 m; BR de 1.000 a 5.000 m.",
+   "Estratiformes: chuva contínua. Cumuliformes: pancadas.",
+   "RVR é medido, não estimado."
+  ],
+  "relacionados": [
+   "mod-met-umid",
+   "mod-met-estab",
+   "mod-met-metar",
+   "mod-reg-ad"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-inmet-gloss",
+   "m-anac-glossmet",
+   "m-phak12",
+   "m-awh",
+   "m-wmo782",
+   "m-sky-fog"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-met-massas",
+  "assunto": "met-massas",
+  "disciplina": "MET",
+  "titulo": "Massas de ar e frentes",
+  "subtopicos": [
+   "Massas de ar",
+   "Frente fria",
+   "Frente quente",
+   "Frente oclusa e estacionária"
+  ],
+  "introducao": [
+   "Frentes são as fronteiras entre massas de ar de temperaturas diferentes. Cada tipo traz uma sequência típica de nuvens, precipitação, vento e pressão."
+  ],
+  "explicacao": [
+   "Na frente fria a rampa é íngreme. O ar quente é forçado a subir depressa: nuvens cumuliformes, pancadas e trovoadas em faixa estreita. No hemisfério sul, antes da frente o vento é de noroeste e a pressão cai; depois, a pressão sobe, a temperatura cai e o vento gira para sudoeste ou sul.",
+   "Na frente quente a rampa é suave. A nebulosidade é estratiforme e extensa, na sequência cirrus, cirrostratus, altostratus e nimbostratus, com chuva contínua à frente da frente.",
+   "Uma massa de ar aquecida por baixo torna-se instável. Resfriada por baixo, estabiliza-se."
+  ],
+  "aplicacoes": [
+   "Conhecer o tipo de frente antecipa o que esperar no destino: trovoadas e cortante de vento na frente fria, teto baixo e gelo na frente quente."
+  ],
+  "definicoes": [
+   {
+    "termo": "Massa de ar",
+    "texto": "grande volume de ar com temperatura e umidade homogêneas"
+   },
+   {
+    "termo": "Frente fria",
+    "texto": "o ar frio avança e substitui o ar quente"
+   },
+   {
+    "termo": "Frente quente",
+    "texto": "o ar quente avança sobre o ar frio"
+   },
+   {
+    "termo": "Frente oclusa",
+    "texto": "a frente fria alcança a frente quente"
+   },
+   {
+    "termo": "Frente estacionária",
+    "texto": "frente sem deslocamento significativo"
+   },
+   {
+    "termo": "Linha de instabilidade",
+    "texto": "faixa de trovoadas em linha, à frente de uma frente fria"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Atribuir chuva contínua e estratos à frente fria.",
+   "Usar a rotação de ventos do hemisfério norte."
+  ],
+  "pegadinhas": [
+   "Sequência de nuvens da frente quente em ordem invertida.",
+   "Linha de instabilidade descrita como a própria frente."
+  ],
+  "resumo": [
+   "Frente fria: cumulus e CB, pancadas, queda de temperatura, pressão sobe depois.",
+   "Frente quente: estratos, chuva contínua, antes da frente.",
+   "Oclusa: a fria alcança a quente.",
+   "Aquecimento por baixo gera instabilidade."
+  ],
+  "relacionados": [
+   "mod-met-pres",
+   "mod-met-cb",
+   "mod-met-nuvens"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-inmet-gloss",
+   "m-cptec-gloss",
+   "m-phak12",
+   "m-awh",
+   "m-sky-warmfront"
+  ],
+  "total_questoes": 7
+ },
+ {
+  "id": "mod-met-cb",
+  "assunto": "met-cb",
+  "disciplina": "MET",
+  "titulo": "Cumulonimbus, trovoadas e turbulência",
+  "subtopicos": [
+   "Cumulonimbus e trovoadas",
+   "Turbulência",
+   "Correntes ascendentes e descendentes"
+  ],
+  "introducao": [
+   "O cumulonimbus reúne quase todos os perigos meteorológicos em uma única nuvem. A regra operacional é evitar, e para isso é preciso reconhecer estágios e sinais."
+  ],
+  "explicacao": [
+   "A trovoada precisa de três ingredientes: umidade, instabilidade e um mecanismo de levantamento, que pode ser térmico, orográfico, frontal ou de convergência.",
+   "Os perigos são turbulência severa, granizo, gelo, raios, chuva forte e cortante de vento. O granizo pode ser lançado para fora da nuvem, sob a bigorna. A recomendação clássica é contornar as células severas por pelo menos 20 NM.",
+   "Ondas de montanha formam-se com vento forte perpendicular à cordilheira, em ar estável. Nuvens lenticulares e de rotor são o sinal visual."
+  ],
+  "aplicacoes": [
+   "No radar de bordo e nas cartas SIGWX, os CB aparecem com topo e distribuição (ISOL, OCNL, FRQ, EMBD). O planejamento de desvio começa em solo."
+  ],
+  "definicoes": [
+   {
+    "termo": "Estágio de cumulus",
+    "texto": "apenas correntes ascendentes"
+   },
+   {
+    "termo": "Estágio de maturidade",
+    "texto": "ascendentes e descendentes, início da precipitação, intensidade máxima"
+   },
+   {
+    "termo": "Estágio de dissipação",
+    "texto": "predomínio de descendentes, formação da bigorna"
+   },
+   {
+    "termo": "Turbulência convectiva",
+    "texto": "causada pelo aquecimento desigual do solo"
+   },
+   {
+    "termo": "Turbulência mecânica",
+    "texto": "causada pelo atrito do vento com relevo e construções"
+   },
+   {
+    "termo": "Turbulência de céu claro",
+    "texto": "em altitude, associada à corrente de jato"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Achar que a precipitação começa no estágio de cumulus.",
+   "Considerar seguro voar sob a bigorna."
+  ],
+  "pegadinhas": [
+   "Estágios descritos com as correntes trocadas.",
+   "Lenticulares apresentadas como sinal de ar calmo."
+  ],
+  "resumo": [
+   "Ingredientes: umidade, instabilidade, levantamento.",
+   "Maturidade: ascendentes e descendentes, chuva no solo.",
+   "Desvio de 20 NM de células severas.",
+   "Lenticulares indicam ondas de montanha."
+  ],
+  "relacionados": [
+   "mod-met-estab",
+   "mod-met-ws",
+   "mod-met-gelo",
+   "mod-met-sig"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak12",
+   "m-awh",
+   "m-sky-microburst",
+   "m-sky-cb",
+   "m-sky-cat",
+   "m-yt-trov163",
+   "m-yt-turb161",
+   "m-yt-turb10"
+  ],
+  "total_questoes": 10
+ },
+ {
+  "id": "mod-met-ws",
+  "assunto": "met-ws",
+  "disciplina": "MET",
+  "titulo": "Windshear e microburst",
+  "subtopicos": [
+   "Windshear",
+   "Microburst",
+   "Efeitos na performance"
+  ],
+  "introducao": [
+   "A cortante de vento em baixa altura é um dos poucos fenômenos capazes de superar a performance de um jato. A prova cobra a definição, a sequência do microburst e o efeito em cada fase."
+  ],
+  "explicacao": [
+   "A aeronave tende a manter a velocidade em relação ao solo por inércia. Se o vento de proa aumenta de repente, a velocidade indicada sobe e a aeronave tende a subir. Se o vento de proa cai ou o de cauda cresce, a velocidade indicada e a sustentação caem.",
+   "No microburst as três fases aparecem em sequência: primeiro vento de proa crescente, com ganho ilusório de performance; depois a corrente descendente; por fim vento de cauda forte, com perda de velocidade e afundamento, perto do solo.",
+   "As fontes divergem sobre o efeito imediato da corrente descendente no ângulo de ataque. Todas concordam no resultado líquido: perda de energia e de trajetória."
+  ],
+  "aplicacoes": [
+   "Na aproximação, ganho repentino de velocidade perto de células convectivas é sinal de alerta. A recuperação usa empuxo máximo e atitude de arfagem conforme o manual da aeronave."
+  ],
+  "definicoes": [
+   {
+    "termo": "Windshear",
+    "texto": "variação da direção ou da velocidade do vento em curta distância"
+   },
+   {
+    "termo": "Downburst",
+    "texto": "corrente descendente intensa que se espalha ao atingir o solo"
+   },
+   {
+    "termo": "Microburst",
+    "texto": "downburst concentrado, com até cerca de 4 km de diâmetro e poucos minutos de duração"
+   },
+   {
+    "termo": "Cortante que aumenta a performance",
+    "texto": "vento de proa crescente ou de cauda decrescente"
+   },
+   {
+    "termo": "Cortante que reduz a performance",
+    "texto": "vento de proa decrescente, de cauda crescente ou corrente descendente"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Entender o ganho inicial de velocidade como melhora das condições.",
+   "Dizer que a corrente descendente aumenta a sustentação."
+  ],
+  "pegadinhas": [
+   "Alternativa de aumento de sustentação para a corrente descendente.",
+   "Sequência do microburst em ordem trocada."
+  ],
+  "resumo": [
+   "Windshear: variação de vento em curta distância.",
+   "Microburst: proa crescente, descendente, cauda crescente.",
+   "Corrente descendente e vento de cauda reduzem a performance.",
+   "O efeito líquido é perda de energia."
+  ],
+  "relacionados": [
+   "mod-met-cb",
+   "mod-prf-pouso",
+   "mod-met-metar"
+  ],
+  "diagramas": [
+   "windshear"
+  ],
+  "materiais": [
+   "m-ac0054",
+   "m-awh",
+   "m-fobn-ws",
+   "m-sky-llws",
+   "m-sky-microburst",
+   "m-sky-perfshear",
+   "m-yt-metar174",
+   "m-v1-ws"
+  ],
+  "total_questoes": 8
+ },
+ {
+  "id": "mod-met-gelo",
+  "assunto": "met-gelo",
+  "disciplina": "MET",
+  "titulo": "Formação de gelo",
+  "subtopicos": [
+   "Gelo claro",
+   "Escarcha",
+   "Gelo misto",
+   "Condições de formação"
+  ],
+  "introducao": [
+   "O gelo altera o perfil aerodinâmico e pode fazer a aeronave estolar em velocidade acima da prevista. Reconhecer onde e como cada tipo se forma permite evitar ou sair da condição."
+  ],
+  "explicacao": [
+   "São necessárias duas condições: água líquida visível e superfície da aeronave a 0 °C ou menos. A faixa de maior risco vai de 0 °C a −15 °C. Abaixo de −40 °C as nuvens são formadas quase só por cristais, que não aderem.",
+   "As gotas grandes escorrem antes de congelar e formam gelo claro, pesado e difícil de remover. As gotículas pequenas congelam no impacto, aprisionam ar e formam escarcha, mais quebradiça.",
+   "A chuva congelante, comum sob frentes quentes, produz o acúmulo mais rápido. O gelo reduz a sustentação máxima e aumenta arrasto, peso e velocidade de estol."
+  ],
+  "aplicacoes": [
+   "Mudar de nível para temperatura acima de 0 °C ou abaixo da faixa crítica costuma resolver. Em chuva congelante existe uma camada mais quente acima, e descer nem sempre resolve; a saída depende da situação e do manual da aeronave."
+  ],
+  "definicoes": [
+   {
+    "termo": "Gelo claro",
+    "texto": "transparente e denso; gotas grandes, de 0 °C a −10 °C, em nuvens cumuliformes ou chuva congelante"
+   },
+   {
+    "termo": "Escarcha",
+    "texto": "branca e opaca; gotículas pequenas, temperaturas mais baixas, nuvens estratiformes"
+   },
+   {
+    "termo": "Gelo misto",
+    "texto": "combinação dos dois, com forma irregular"
+   },
+   {
+    "termo": "Geada",
+    "texto": "cristais formados por sublimação em superfície fria, em ar claro"
+   },
+   {
+    "termo": "Água super-resfriada",
+    "texto": "água líquida abaixo de 0 °C"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Achar que quanto mais frio, mais gelo.",
+   "Considerar cirrus como área de gelo."
+  ],
+  "pegadinhas": [
+   "Condições do gelo claro e da escarcha trocadas.",
+   "Geada descrita como gelo de impacto."
+  ],
+  "resumo": [
+   "Gelo exige água líquida e superfície a 0 °C ou menos.",
+   "Claro: gotas grandes, perto de 0 °C, cumuliformes.",
+   "Escarcha: gotículas, mais frio, estratiformes.",
+   "Chuva congelante é o pior caso.",
+   "Efeitos: menos sustentação, mais arrasto, estol mais cedo."
+  ],
+  "relacionados": [
+   "mod-met-cb",
+   "mod-met-massas",
+   "mod-sis-gelo"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-awh",
+   "m-sky-icing",
+   "m-yt-gelo162",
+   "m-yt-gelo17"
+  ],
+  "total_questoes": 9
+ },
+ {
+  "id": "mod-met-metar",
+  "assunto": "met-metar",
+  "disciplina": "MET",
+  "titulo": "METAR e SPECI",
+  "subtopicos": [
+   "Estrutura do METAR",
+   "SPECI",
+   "Interpretação de mensagens"
+  ],
+  "introducao": [
+   "O METAR é o informe regular das condições observadas no aeródromo. A leitura segue sempre a mesma ordem de grupos, e cada um tem armadilhas próprias."
+  ],
+  "explicacao": [
+   "Ordem dos grupos: identificação, local, dia e hora UTC, vento, visibilidade, RVR, tempo presente, nuvens, temperatura e ponto de orvalho, pressão e informações suplementares.",
+   "O vento traz direção verdadeira e velocidade média de 10 minutos. G indica rajada. dddVddd indica variação de direção de 60° ou mais. VRB indica vento variável.",
+   "A visibilidade é a predominante, em metros. 9999 significa 10 km ou mais. A visibilidade mínima é acrescentada, com a direção, quando é inferior a 1.500 m ou inferior a metade da predominante e menor que 5.000 m.",
+   "O tempo presente combina intensidade (− ou +), descritor (TS, SH, FZ) e fenômeno (RA, DZ, FG, BR). As nuvens trazem quantidade e altura da base em centenas de pés; só CB e TCU são identificados."
+  ],
+  "aplicacoes": [
+   "É a base para decidir mínimos, pista e combustível de espera. O SPECI indica que as condições mudaram desde o último informe."
+  ],
+  "definicoes": [
+   {
+    "termo": "METAR",
+    "texto": "informe meteorológico regular de aeródromo"
+   },
+   {
+    "termo": "SPECI",
+    "texto": "informe especial, emitido fora do horário regular quando há variação significativa"
+   },
+   {
+    "termo": "CAVOK",
+    "texto": "visibilidade de 10 km ou mais, sem nuvens abaixo de 5.000 ft ou da maior altitude mínima de setor, sem CB ou TCU e sem tempo significativo"
+   },
+   {
+    "termo": "NSC",
+    "texto": "sem nuvens significativas, quando CAVOK não se aplica"
+   },
+   {
+    "termo": "VV",
+    "texto": "visibilidade vertical, com céu obscurecido"
+   },
+   {
+    "termo": "RE",
+    "texto": "fenômeno recente"
+   },
+   {
+    "termo": "VC",
+    "texto": "na vizinhança do aeródromo"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Rppp/vvvvT",
+    "texto": "RVR da pista ppp, valor em metros, tendência U, D ou N"
+   },
+   {
+    "termo": "Nuvens: quantidade + altura em centenas de pés (BKN008",
+    "texto": "800 ft)"
+   },
+   {
+    "termo": "M antes da temperatura",
+    "texto": "valor negativo"
+   },
+   {
+    "termo": "Q",
+    "texto": "QNH em hPa"
+   }
+  ],
+  "exemplos": [
+   "METAR SBCT 132000Z 15012G25KT 4000 -RA BKN008 OVC030 14/13 Q1021: vento de 150° com 12 kt e rajadas de 25 kt, visibilidade de 4.000 m, chuva leve, teto de 800 ft, 14 °C, ponto de orvalho de 13 °C, QNH 1021."
+  ],
+  "erros_frequentes": [
+   "Ler a direção do vento como magnética.",
+   "Tomar a camada mais baixa como teto sem olhar a quantidade.",
+   "Achar que CAVOK significa céu sem nuvens."
+  ],
+  "pegadinhas": [
+   "080 lido como 800 ft em vez de 8.000 ft.",
+   "Sinais de intensidade invertidos.",
+   "N do RVR interpretado como norte."
+  ],
+  "resumo": [
+   "Direção do vento é verdadeira.",
+   "Visibilidade é a predominante.",
+   "Teto é BKN ou OVC.",
+   "CAVOK tem quatro condições.",
+   "Alturas em centenas de pés."
+  ],
+  "relacionados": [
+   "mod-met-taf",
+   "mod-met-nuvens",
+   "mod-met-serv"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10516",
+   "m-wmo782",
+   "m-icao-an3",
+   "m-phak13",
+   "m-sky-metar",
+   "m-yt-metar171",
+   "m-yt-metar174",
+   "m-yt-metarspeci",
+   "m-ica10516-17",
+   "m-fca1053"
+  ],
+  "total_questoes": 21
+ },
+ {
+  "id": "mod-met-taf",
+  "assunto": "met-taf",
+  "disciplina": "MET",
+  "titulo": "TAF",
+  "subtopicos": [
+   "Estrutura do TAF",
+   "Grupos de mudança",
+   "Interpretação de mensagens"
+  ],
+  "introducao": [
+   "O TAF é a previsão para o aeródromo. Lê-se em ordem cronológica, e os grupos de mudança definem o que vale em cada horário."
+  ],
+  "explicacao": [
+   "O cabeçalho traz o local, a data e a hora de emissão e a validade no formato ddhh/ddhh. Emissão e início da validade são grupos diferentes.",
+   "BECMG altera só os elementos citados; os demais continuam. Ao final do intervalo, as novas condições passam a predominar. TEMPO não altera as condições predominantes.",
+   "FM tem o formato FMddhhmm e substitui todas as condições anteriores por um conjunto completo. É o único grupo de mudança com minutos e sem hora final.",
+   "TAF AMD é a previsão emendada; COR, a corrigida; CNL, a cancelada."
+  ],
+  "aplicacoes": [
+   "Para a hora estimada de chegada, percorre-se o TAF aplicando cada grupo. A exigência de alternativa e o combustível dependem dessa leitura."
+  ],
+  "definicoes": [
+   {
+    "termo": "TAF",
+    "texto": "previsão de aeródromo para um período definido"
+   },
+   {
+    "termo": "BECMG",
+    "texto": "mudança gradual em um intervalo, normalmente de até 2 horas e nunca mais de 4"
+   },
+   {
+    "termo": "TEMPO",
+    "texto": "flutuações temporárias, cada uma com menos de uma hora e, somadas, menos da metade do período"
+   },
+   {
+    "termo": "PROB30 ou PROB40",
+    "texto": "probabilidade de ocorrência das condições"
+   },
+   {
+    "termo": "FM",
+    "texto": "mudança rápida e completa a partir de dia, hora e minuto indicados"
+   },
+   {
+    "termo": "TX e TN",
+    "texto": "temperaturas máxima e mínima previstas, com dia e hora"
+   },
+   {
+    "termo": "NSW",
+    "texto": "fim do tempo significativo"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [
+   "FM171214 3000 RA: a partir de 12h14 UTC do dia 17, novo conjunto de condições com visibilidade de 3.000 m e chuva.",
+   "BECMG 1320/1322 4000 RA: entre 20h e 22h UTC do dia 13 a visibilidade cai gradualmente para 4.000 m com chuva."
+  ],
+  "erros_frequentes": [
+   "Tomar a hora de emissão como início da validade.",
+   "Manter elementos anteriores depois de um FM.",
+   "Tratar TEMPO como mudança definitiva."
+  ],
+  "pegadinhas": [
+   "FM171214 lido como intervalo das 12h às 14h.",
+   "TX e TN com dia e hora trocados.",
+   "PROB40 lido como 40% do tempo."
+  ],
+  "resumo": [
+   "Validade no formato ddhh/ddhh.",
+   "BECMG: gradual. TEMPO: temporário. FM: completo e imediato.",
+   "FM tem dia, hora e minuto.",
+   "TX é máxima e TN é mínima, com dia e hora."
+  ],
+  "relacionados": [
+   "mod-met-metar",
+   "mod-met-sig",
+   "mod-sis-121"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10516",
+   "m-wmo782",
+   "m-icao-an3",
+   "m-phak13",
+   "m-gdv-taf",
+   "m-lift-taf",
+   "m-yt-taf182",
+   "m-yt-taf-en",
+   "m-ica10516-17"
+  ],
+  "total_questoes": 18
+ },
+ {
+  "id": "mod-met-sig",
+  "assunto": "met-sig",
+  "disciplina": "MET",
+  "titulo": "SIGMET, AIRMET, SIGWX e cartas meteorológicas",
+  "subtopicos": [
+   "SIGMET",
+   "AIRMET",
+   "SIGWX",
+   "Interpretação de cartas"
+  ],
+  "introducao": [
+   "SIGMET e AIRMET avisam sobre fenômenos em rota. A carta SIGWX mostra o tempo significativo previsto. São leituras obrigatórias do planejamento de linha aérea."
+  ],
+  "explicacao": [
+   "O SIGMET traz o indicador do órgão, o número sequencial, a validade, a FIR, o fenômeno, se é observado ou previsto, a área por coordenadas, os níveis, o deslocamento e a tendência. A validade normal é de até 4 horas.",
+   "Os fenômenos de SIGMET incluem trovoadas, turbulência severa, gelo severo, ondas de montanha severas, cinzas vulcânicas e ciclones tropicais. O AIRMET cobre turbulência e gelo moderados, trovoadas isoladas, vento de superfície forte, visibilidade e teto baixos.",
+   "Na SIGWX, as áreas de CB trazem distribuição, topo e base em níveis de voo. XXX indica limite fora da camada da carta. A corrente de jato é uma linha com nível e velocidade."
+  ],
+  "aplicacoes": [
+   "No despacho, cruza-se a rota com os SIGMET válidos e com a SIGWX para definir desvios, níveis e combustível extra."
+  ],
+  "definicoes": [
+   {
+    "termo": "SIGMET",
+    "texto": "aviso de fenômenos em rota que podem afetar a segurança das aeronaves, emitido para uma FIR"
+   },
+   {
+    "termo": "AIRMET",
+    "texto": "aviso de fenômenos de menor intensidade para níveis baixos"
+   },
+   {
+    "termo": "SIGWX",
+    "texto": "carta de previsão de tempo significativo"
+   },
+   {
+    "termo": "OBS e FCST",
+    "texto": "observado e previsto"
+   },
+   {
+    "termo": "EMBD, OBSC, FRQ e SQL",
+    "texto": "trovoadas embutidas, obscurecidas, frequentes e em linha"
+   },
+   {
+    "termo": "ISOL e OCNL",
+    "texto": "isolados e ocasionais"
+   },
+   {
+    "termo": "INTSF, WKN e NC",
+    "texto": "intensificando, enfraquecendo e sem mudança"
+   },
+   {
+    "termo": "STNR e MOV",
+    "texto": "estacionário e em movimento"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [
+   "SBAZ SIGMET 7 VALID 131800/132200 SBAZ - SBAZ AMAZONICA FIR EMBD TS OBS AT 1750Z ... TOP FL440 STNR NC: sétimo SIGMET do dia para a FIR Amazônica, válido das 18h às 22h UTC; trovoadas embutidas observadas às 17h50, topo no FL440, estacionárias, sem mudança."
+  ],
+  "erros_frequentes": [
+   "Tratar o SIGMET como mensagem de aeródromo.",
+   "Ler MOV E como vindo de leste.",
+   "Confundir NC, de intensidade, com ausência de nuvens."
+  ],
+  "pegadinhas": [
+   "Um SIGMET sobre a região de um aeroporto apresentado como se fosse do aeroporto.",
+   "Topo e base trocados na SIGWX."
+  ],
+  "resumo": [
+   "SIGMET é por FIR, com validade de até 4 horas.",
+   "OBS é observado, FCST é previsto.",
+   "EMBD: embutidas em camadas.",
+   "MOV indica para onde vai.",
+   "AIRMET: intensidade menor, níveis baixos."
+  ],
+  "relacionados": [
+   "mod-met-cb",
+   "mod-met-gelo",
+   "mod-met-taf",
+   "mod-met-serv"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-icao-an3",
+   "m-nws-barb",
+   "m-phak13",
+   "m-sky-sigmet",
+   "m-sky-airmet",
+   "m-yt-sigmet",
+   "m-yt-sigwx1",
+   "m-yt-sigwx2",
+   "m-yt-sigmet-en"
+  ],
+  "total_questoes": 12
+ },
+ {
+  "id": "mod-met-serv",
+  "assunto": "met-serv",
+  "disciplina": "MET",
+  "titulo": "Serviço meteorológico aeronáutico brasileiro",
+  "subtopicos": [
+   "Estrutura do serviço",
+   "Quem elabora cada produto"
+  ],
+  "introducao": [
+   "Saber quem elabora cada produto é pergunta clássica de banco. A estrutura brasileira mudou com a criação do CIMAER, e isso tornou desatualizadas as respostas de bancos antigos."
+  ],
+  "explicacao": [
+   "Segundo a AIP Brasil GEN 3.5, o DECEA é a autoridade meteorológica. Os serviços são prestados pelo próprio DECEA, com destaque para o CIMAER, pela NAV Brasil e por empresas autorizadas.",
+   "A EMS observa e confecciona METAR e SPECI. As estações automáticas divulgam METAR AUTO. O CMI elabora SIGWX, GAMET, TAF, avisos de aeródromo e de cortante do vento, SIGMET e AIRMET, e opera o VOLMET. A NAV Brasil mantém o CMA-1 de Guarulhos, que também elabora TAF.",
+   "Antes do CIMAER, ativado em 2019, a divisão era outra: EMS para o METAR, CMA-1 para o TAF e CMV para o SIGMET. É essa a sequência que os bancos antigos esperam."
+  ],
+  "aplicacoes": [
+   "Na prática, o piloto consulta os produtos na REDEMET e nos sistemas da empresa. A pergunta de prova testa a estrutura, não o uso."
+  ],
+  "definicoes": [
+   {
+    "termo": "DECEA",
+    "texto": "autoridade meteorológica aeronáutica no Brasil"
+   },
+   {
+    "termo": "CIMAER",
+    "texto": "Centro Integrado de Meteorologia Aeronáutica"
+   },
+   {
+    "termo": "CMI",
+    "texto": "Centro Meteorológico Integrado, órgão operacional do CIMAER"
+   },
+   {
+    "termo": "EMS",
+    "texto": "Estação Meteorológica de Superfície; confecciona METAR e SPECI"
+   },
+   {
+    "termo": "EMA",
+    "texto": "Estação Meteorológica de Altitude; faz radiossondagem"
+   },
+   {
+    "termo": "CMA",
+    "texto": "Centro Meteorológico de Aeródromo"
+   },
+   {
+    "termo": "VOLMET",
+    "texto": "radiodifusão de informes e previsões para aeronaves em voo"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Atribuir o SIGMET ao CNMA.",
+   "Atribuir o METAR a um centro de previsão."
+  ],
+  "pegadinhas": [
+   "Sequência antiga (EMS, CMA, CMV) oferecida ao lado da atual. Verifique se o enunciado pede a estrutura atual.",
+   "CNMA como alternativa para SIGMET."
+  ],
+  "resumo": [
+   "Autoridade: DECEA.",
+   "METAR e SPECI: EMS.",
+   "TAF, SIGMET, AIRMET e SIGWX: CMI do CIMAER.",
+   "Banco antigo: EMS, CMA-1 e CMV.",
+   "VOLMET: informes por radiodifusão."
+  ],
+  "relacionados": [
+   "mod-met-metar",
+   "mod-met-taf",
+   "mod-met-sig"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-aip-gen35",
+   "m-navbrasil-met",
+   "m-cimaer-hist",
+   "m-icao-an3",
+   "m-lift-taf"
+  ],
+  "total_questoes": 6
+ },
+ {
+  "id": "mod-reg-regras",
+  "assunto": "reg-regras",
+  "disciplina": "REG",
+  "titulo": "Regras do ar e direito de passagem",
+  "subtopicos": [
+   "Direito de passagem",
+   "Aproximação de frente",
+   "Rotas convergentes",
+   "Ultrapassagem"
+  ],
+  "introducao": [
+   "As regras do ar tornam previsível o comportamento de cada aeronave. O direito de passagem define quem manobra e quem mantém rumo e velocidade."
+  ],
+  "explicacao": [
+   "De frente, as duas aeronaves desviam para a direita. Em convergência, cede quem tem a outra à sua direita. Na ultrapassagem, a aeronave ultrapassada tem a preferência e a que ultrapassa desvia pela direita.",
+   "No pouso, quem está em voo ou no solo cede a quem pousa ou está na final. Entre duas em aproximação, a mais alta cede à mais baixa, que não pode usar a regra para cortar a frente de outra.",
+   "Entre categorias, aeronaves motorizadas cedem a dirigíveis, planadores e balões e às que rebocam. Quem tem a preferência mantém rumo e velocidade. Nenhuma regra dispensa o piloto em comando de evitar a colisão."
+  ],
+  "aplicacoes": [
+   "As regras valem sobretudo no ambiente visual e em aeródromos não controlados. Em espaço controlado, o TCAS e o ATC acrescentam camadas, sem revogar as regras."
+  ],
+  "definicoes": [
+   {
+    "termo": "Direito de passagem",
+    "texto": "prioridade de uma aeronave sobre outra em situação de conflito"
+   },
+   {
+    "termo": "Aproximação de frente",
+    "texto": "aeronaves em rumos opostos ou quase opostos"
+   },
+   {
+    "termo": "Convergência",
+    "texto": "trajetórias que se cruzam em níveis próximos"
+   },
+   {
+    "termo": "Ultrapassagem",
+    "texto": "aproximação por trás, dentro de 70° de cada lado do eixo da aeronave da frente"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Desviar para a esquerda na aproximação de frente.",
+   "Dar a preferência a quem vê a outra pela direita."
+  ],
+  "pegadinhas": [
+   "Convergência com os lados trocados.",
+   "Prioridade atribuída à aeronave mais veloz ou mais pesada."
+  ],
+  "resumo": [
+   "De frente: ambas à direita.",
+   "Convergência: cede quem tem a outra à direita.",
+   "Ultrapassagem: pela direita.",
+   "Pouso: a mais baixa tem prioridade.",
+   "O piloto em comando é o responsável final."
+  ],
+  "relacionados": [
+   "mod-reg-vfrifr",
+   "mod-reg-sinais",
+   "mod-sis-motor"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10012",
+   "m-rbac91",
+   "m-icao-an2",
+   "m-ica10012-2016"
+  ],
+  "total_questoes": 10
+ },
+ {
+  "id": "mod-reg-esp",
+  "assunto": "reg-esp",
+  "disciplina": "REG",
+  "titulo": "Classificação e estrutura do espaço aéreo",
+  "subtopicos": [
+   "Classificação do espaço aéreo",
+   "Limites de velocidade",
+   "Estrutura do espaço aéreo"
+  ],
+  "introducao": [
+   "A classe do espaço aéreo diz que voos são permitidos, quem é separado de quem e que serviço é prestado. A tabela da AIP Brasil ENR 1.4 é a fonte direta."
+  ],
+  "explicacao": [
+   "Classe A: só IFR, todos separados. Classe B: IFR e VFR, todos separados. Classe C: IFR separado de IFR e de VFR; VFR separado de IFR e informado sobre outros VFR. Classe D: separação só entre IFR; VFR recebe informação de tráfego. Classe E: IFR controlado; VFR sem autorização nem rádio. Classe F: assessoramento. Classe G: apenas informação de voo.",
+   "O limite de 250 kt de velocidade indicada abaixo de 10.000 ft aparece na tabela da AIP para as classes C a G.",
+   "No Brasil, segundo a AIP: classe A nas CTA e TMA entre o FL145 e o FL245, nas UTA e nas aerovias superiores e inferiores acima do FL145; classe D nas aerovias inferiores até o FL145; classe F nas rotas de assessoramento; classe G nas FIR."
+  ],
+  "aplicacoes": [
+   "A classe define se um voo VFR pode entrar sem autorização e de quem o piloto IFR deve esperar separação. Em classes D e E, ver e evitar continua essencial."
+  ],
+  "definicoes": [
+   {
+    "termo": "Espaço aéreo controlado",
+    "texto": "onde se presta serviço de controle de tráfego aéreo"
+   },
+   {
+    "termo": "CTR",
+    "texto": "zona de controle, do solo a um limite superior, em torno de aeródromos"
+   },
+   {
+    "termo": "TMA",
+    "texto": "área de controle terminal"
+   },
+   {
+    "termo": "CTA e UTA",
+    "texto": "áreas de controle inferior e superior"
+   },
+   {
+    "termo": "FIR",
+    "texto": "região de informação de voo"
+   },
+   {
+    "termo": "ATZ",
+    "texto": "zona de tráfego de aeródromo"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Achar que na classe C todos são separados entre si.",
+   "Dizer que voo VFR é permitido na classe A."
+  ],
+  "pegadinhas": [
+   "Descrições das classes B, C e D trocadas.",
+   "Limite de velocidade expresso em velocidade verdadeira."
+  ],
+  "resumo": [
+   "A: só IFR. B: todos separados.",
+   "C: VFR separado de IFR. D: separação só entre IFR.",
+   "E: VFR sem autorização. G: só informação de voo.",
+   "250 kt indicados abaixo de 10.000 ft.",
+   "Brasil: aerovias inferiores até o FL145 são classe D."
+  ],
+  "relacionados": [
+   "mod-reg-vfrifr",
+   "mod-reg-ats",
+   "mod-nav-rota"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10012",
+   "m-aip-enr14",
+   "m-icao-an2",
+   "m-phak15",
+   "m-yt-esp1",
+   "m-yt-esp2",
+   "m-yt-esp3",
+   "m-yt-eac"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-reg-vfrifr",
+  "assunto": "reg-vfrifr",
+  "disciplina": "REG",
+  "titulo": "Regras de voo visual e por instrumentos",
+  "subtopicos": [
+   "Regras VFR",
+   "Regras IFR",
+   "Altitudes mínimas",
+   "Níveis de cruzeiro"
+  ],
+  "introducao": [
+   "As regras VFR e IFR fixam mínimos meteorológicos, alturas e níveis. Os números se repetem em provas e precisam estar na memória."
+  ],
+  "explicacao": [
+   "Mínimos de visibilidade em voo: 8 km no FL100 ou acima e 5 km abaixo, com 1.500 m de distância horizontal e 300 m de distância vertical das nuvens. Para operar VFR em aeródromo: teto de 1.500 ft e visibilidade de 5 km.",
+   "No Brasil o voo VFR é limitado a níveis abaixo do FL150. Alturas mínimas: 1.000 ft acima do obstáculo mais alto em raio de 600 m sobre áreas povoadas e 500 ft nos demais lugares.",
+   "Níveis de cruzeiro: rumos magnéticos de 000° a 179°, níveis ímpares; de 180° a 359°, pares. VFR soma 500 ft. Fora de aerovia, o nível mínimo IFR considera a maior elevação em 8 km para cada lado, mais 1.000 ft, ou 2.000 ft em região montanhosa.",
+   "O VFR noturno em rota exige piloto e aeronave habilitados para IFR, salvo voos locais."
+  ],
+  "aplicacoes": [
+   "A escolha do nível no plano de voo e a decisão de prosseguir visual dependem diretamente desses valores."
+  ],
+  "definicoes": [
+   {
+    "termo": "VMC",
+    "texto": "condições meteorológicas iguais ou superiores aos mínimos visuais"
+   },
+   {
+    "termo": "VFR especial",
+    "texto": "voo VFR autorizado pelo controle abaixo dos mínimos, em zona de controle"
+   },
+   {
+    "termo": "Nível de cruzeiro",
+    "texto": "nível mantido em rota, escolhido pela tabela de rumos magnéticos"
+   },
+   {
+    "termo": "Nível mínimo IFR",
+    "texto": "menor nível que garante separação de obstáculos"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Rumo 000° a 179°",
+    "texto": "IFR ímpar (FL070), VFR ímpar + 500 (FL075)"
+   },
+   {
+    "termo": "Rumo 180° a 359°",
+    "texto": "IFR par (FL080), VFR par + 500 (FL085)"
+   }
+  ],
+  "exemplos": [
+   "IFR com rumo magnético de 270°: nível par, por exemplo FL080.",
+   "VFR com rumo de 090°: FL055."
+  ],
+  "erros_frequentes": [
+   "Usar a proa em vez do rumo magnético.",
+   "Trocar 8 km e 5 km."
+  ],
+  "pegadinhas": [
+   "Alternativas com 1.000 ft e 3 km, valores de outros países.",
+   "Nível correto em paridade, mas com 500 ft a mais ou a menos."
+  ],
+  "resumo": [
+   "VMC: 8 km no FL100 ou acima, 5 km abaixo.",
+   "Aeródromo VFR: 1.500 ft e 5 km.",
+   "VFR abaixo do FL150.",
+   "1.000 ft sobre cidades, 500 ft no restante.",
+   "Leste ímpar, oeste par; VFR soma 500 ft."
+  ],
+  "relacionados": [
+   "mod-reg-esp",
+   "mod-reg-alt",
+   "mod-nav-rota"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10012",
+   "m-aip-enr12",
+   "m-aip-enr13",
+   "m-rbac91",
+   "m-icao-an2",
+   "m-sky-rvsm",
+   "m-ica10012-2016"
+  ],
+  "total_questoes": 12
+ },
+ {
+  "id": "mod-reg-ats",
+  "assunto": "reg-ats",
+  "disciplina": "REG",
+  "titulo": "Serviços de tráfego aéreo, vetoração e separação",
+  "subtopicos": [
+   "Serviços de tráfego aéreo",
+   "Vetoração",
+   "Separação de aeronaves",
+   "Separação de obstáculos"
+  ],
+  "introducao": [
+   "Os serviços de tráfego aéreo previnem colisões e ordenam o fluxo. A prova cobra quem presta cada serviço, os mínimos de separação e as responsabilidades na vetoração."
+  ],
+  "explicacao": [
+   "O controle divide-se entre torre (TWR), controle de aproximação (APP) e centro de controle de área (ACC).",
+   "Separação vertical: 1.000 ft até o FL410 em espaço RVSM, e 2.000 ft acima. Separação por vigilância, segundo a AIP Brasil: 5 NM, que pode ser reduzida a 3 NM, e 10 NM quando só há radar de rota em área terminal. Aplicam-se os mínimos de esteira quando maiores.",
+   "Ao vetorar um voo IFR, o controlador responde pela separação de obstáculos até a aeronave retomar a navegação própria. A aeronave identificada fica dispensada de reportar pontos compulsórios.",
+   "As fases do serviço de alerta são INCERFA, ALERFA e DETRESFA, em ordem de gravidade."
+  ],
+  "aplicacoes": [
+   "Em linha aérea, quase todo o voo ocorre sob vigilância. Saber o que muda quando se está sob vetoração evita descidas abaixo de altitudes seguras por falha de entendimento."
+  ],
+  "definicoes": [
+   {
+    "termo": "Serviço de controle de tráfego aéreo",
+    "texto": "previne colisões e mantém o fluxo ordenado"
+   },
+   {
+    "termo": "Serviço de informação de voo",
+    "texto": "fornece avisos e informações úteis"
+   },
+   {
+    "termo": "Serviço de alerta",
+    "texto": "aciona busca e salvamento"
+   },
+   {
+    "termo": "Vetoração",
+    "texto": "orientação de navegação por proas, com base em vigilância ATS"
+   },
+   {
+    "termo": "Identificação",
+    "texto": "reconhecimento da aeronave na apresentação de vigilância"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "",
+    "texto": "Esteira: leve até 7.000 kg; média acima de 7.000 e abaixo de 136.000 kg; pesada a partir de 136.000 kg"
+   }
+  ],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Achar que sob vetoração o piloto fica dispensado de monitorar o terreno. A responsabilidade formal é do controle, mas a vigilância da tripulação continua.",
+   "Dizer que a separação RVSM é de 2.000 ft."
+  ],
+  "pegadinhas": [
+   "Enunciado truncado nos relatos: sob vetoração, a aeronave estará em espaço... A leitura mais provável é espaço aéreo controlado.",
+   "ALERFA e INCERFA trocadas."
+  ],
+  "resumo": [
+   "Três serviços: controle, informação de voo e alerta.",
+   "Vigilância: 5 NM, redução a 3 NM.",
+   "RVSM: 1.000 ft do FL290 ao FL410.",
+   "Vetoração IFR: obstáculos por conta do controlador.",
+   "INCERFA, ALERFA, DETRESFA."
+  ],
+  "relacionados": [
+   "mod-reg-esp",
+   "mod-reg-ssr",
+   "mod-aer-arrasto"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10037",
+   "m-mca10016",
+   "m-aip-enr16",
+   "m-icao-an2",
+   "m-sky-wake",
+   "m-sky-rvsm",
+   "m-sky-phases",
+   "m-sky-wtc",
+   "m-sky-mva",
+   "m-yt-sep"
+  ],
+  "total_questoes": 13
+ },
+ {
+  "id": "mod-reg-fpl",
+  "assunto": "reg-fpl",
+  "disciplina": "REG",
+  "titulo": "Plano de voo e mensagens",
+  "subtopicos": [
+   "ICA 100-11",
+   "Mensagens CNL, CHG e DLA",
+   "EOBT",
+   "Planos Y e Z"
+  ],
+  "introducao": [
+   "O plano de voo passou por mudança normativa em novembro de 2026, com a nova ICA 100-11. Alguns prazos mudaram e a AIP ainda não havia sido atualizada na data desta pesquisa."
+  ],
+  "explicacao": [
+   "O que não mudou: o plano vale por 45 minutos a partir da EOBT; pode ser apresentado com até 120 horas de antecedência; as mensagens CNL, CHG e DLA só se aplicam a plano que ainda não recebeu autorização do controle; depois disso, a alteração é pedida por rádio. O plano simplificado exige 10 minutos de antecedência e o AFIL, 10 minutos antes do ponto de entrada.",
+   "O que mudou, segundo fontes secundárias: a antecedência mínima do plano completo passou a 30 minutos por qualquer meio (antes, 45 minutos, ou 30 pela internet), e as mensagens CHG e DLA passaram a ser aceitas durante toda a vigência do plano (antes, até 35 minutos após a EOBT).",
+   "O texto da nova ICA não pôde ser lido nesta pesquisa: o portal do DECEA só exibiu o primeiro artigo. As questões sobre esses dois prazos estão na área de validação pendente."
+  ],
+  "aplicacoes": [
+   "O prazo de validade define quando é preciso enviar mensagem de atraso para não perder o plano e a autorização."
+  ],
+  "definicoes": [
+   {
+    "termo": "PVC",
+    "texto": "plano de voo completo"
+   },
+   {
+    "termo": "PVS",
+    "texto": "plano de voo simplificado"
+   },
+   {
+    "termo": "RPL",
+    "texto": "plano de voo repetitivo"
+   },
+   {
+    "termo": "EOBT",
+    "texto": "hora estimada de calços fora"
+   },
+   {
+    "termo": "CNL, CHG e DLA",
+    "texto": "mensagens de cancelamento, modificação e atraso"
+   },
+   {
+    "termo": "AFIL",
+    "texto": "plano apresentado em voo"
+   },
+   {
+    "termo": "Y e Z",
+    "texto": "voo que começa IFR e passa a VFR, e o inverso"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Confundir validade do plano (45 minutos) com prazo antigo das mensagens (35 minutos).",
+   "Tratar a EOBT como hora de decolagem."
+  ],
+  "pegadinhas": [
+   "Alternativas com 30, 35 e 45 minutos lado a lado.",
+   "Letras Y e Z invertidas."
+  ],
+  "resumo": [
+   "Validade: 45 minutos após a EOBT.",
+   "Antecedência máxima: 120 horas.",
+   "CNL, CHG e DLA só antes da autorização do controle.",
+   "Y começa IFR; Z começa VFR.",
+   "Prazo de CHG e DLA: 35 minutos no banco antigo; vigência do plano na regra nova, a confirmar."
+  ],
+  "relacionados": [
+   "mod-reg-com",
+   "mod-sis-121"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10011",
+   "m-aip-enr110",
+   "m-icao-an2",
+   "m-sky-fpl",
+   "m-gdv-ica10011",
+   "m-esob-ica10011"
+  ],
+  "total_questoes": 9
+ },
+ {
+  "id": "mod-reg-alt",
+  "assunto": "reg-alt",
+  "disciplina": "REG",
+  "titulo": "Altimetria: QNH, QNE, QFE e transição",
+  "subtopicos": [
+   "Ajustes altimétricos",
+   "Altitude e nível de transição"
+  ],
+  "introducao": [
+   "O altímetro mede pressão. O valor que ele mostra depende da referência ajustada, e a transição entre referências tem regras próprias."
+  ],
+  "explicacao": [
+   "A altitude de transição é fixa e consta das cartas de aproximação e de saída. O nível de transição varia com o QNH e é definido pelo órgão de controle, ou pelo piloto onde só há informação de voo, pela tabela da AIP Brasil ENR 1.7.",
+   "Quanto menor o QNH, maior o nível de transição. Com QNH baixo, os níveis de voo ficam mais baixos em altitude real, e é preciso um nível mais alto para garantir a margem acima da altitude de transição.",
+   "Na subida, ajusta-se 1013,2 hPa ao passar pela altitude de transição. Na descida, ajusta-se o QNH ao passar pelo nível de transição, ou quando o controle determinar."
+  ],
+  "aplicacoes": [
+   "Erro de ajuste na transição é causa clássica de desvio de altitude. O ajuste deve ser conferido pelos dois pilotos."
+  ],
+  "definicoes": [
+   {
+    "termo": "QNH",
+    "texto": "pressão reduzida ao nível médio do mar; o altímetro indica altitude"
+   },
+   {
+    "termo": "QFE",
+    "texto": "pressão ao nível do aeródromo; o altímetro indica altura"
+   },
+   {
+    "termo": "QNE",
+    "texto": "ajuste padrão de 1013,2 hPa; o altímetro indica nível de voo"
+   },
+   {
+    "termo": "Altitude de transição",
+    "texto": "altitude na qual, ou abaixo da qual, a posição vertical é referida a altitudes"
+   },
+   {
+    "termo": "Nível de transição",
+    "texto": "nível de voo mais baixo utilizável acima da altitude de transição"
+   },
+   {
+    "termo": "Camada de transição",
+    "texto": "espaço entre a altitude e o nível de transição"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Tabela (altitude de transição de 6.000 ft): QNH de 995,1 a 1013,2",
+    "texto": "FL070; de 1013,3 a 1031,6 = FL065; de 1031,7 a 1050,3 = FL060"
+   },
+   {
+    "termo": "",
+    "texto": "Cada faixa de QNH mais baixa acrescenta 500 ft ao nível de transição"
+   }
+  ],
+  "exemplos": [
+   "Altitude de transição de 5.000 ft e QNH 1020: nível de transição FL055.",
+   "Mesma altitude de transição e QNH 1000: FL060."
+  ],
+  "erros_frequentes": [
+   "Ajustar 1013,2 hPa no nível de transição durante a subida.",
+   "Achar que o nível de transição consta da carta."
+  ],
+  "pegadinhas": [
+   "Relação entre QNH e nível de transição apresentada como direta.",
+   "Tabela pedida de memória, como no relato dos candidatos."
+  ],
+  "resumo": [
+   "QNH: altitude. QFE: altura. QNE: nível de voo.",
+   "Altitude de transição é fixa; nível de transição varia.",
+   "QNH maior, nível de transição menor.",
+   "Subida: 1013,2 na altitude de transição. Descida: QNH no nível de transição."
+  ],
+  "relacionados": [
+   "mod-met-atm",
+   "mod-reg-vfrifr",
+   "mod-met-pres"
+  ],
+  "diagramas": [
+   "transicao"
+  ],
+  "materiais": [
+   "m-ica10037",
+   "m-aip-enr17",
+   "m-anacpedia-nt",
+   "m-aim-73",
+   "m-phak08",
+   "m-sky-altset",
+   "m-sky-tatl",
+   "m-sky-qcodes",
+   "m-yt-altim",
+   "m-yt-nt"
+  ],
+  "total_questoes": 10
+ },
+ {
+  "id": "mod-reg-ssr",
+  "assunto": "reg-ssr",
+  "disciplina": "REG",
+  "titulo": "Transponder, emergências e falha de comunicações",
+  "subtopicos": [
+   "Transponder",
+   "Códigos de emergência",
+   "Minimum Fuel e MAYDAY FUEL",
+   "Falha de comunicações"
+  ],
+  "introducao": [
+   "Códigos especiais, expressões de emergência e declarações de combustível formam um vocabulário pequeno, de memorização obrigatória."
+  ],
+  "explicacao": [
+   "MINIMUM FUEL não é emergência e não garante prioridade. Informa que a aeronave está comprometida com um aeródromo e não suporta mudanças. MAYDAY FUEL é declarado quando o combustível previsto no pouso, no aeródromo mais próximo em que se possa pousar com segurança, for inferior à reserva final.",
+   "Falha de comunicações em voo IFR: em condições visuais, prosseguir visual, pousar no aeródromo adequado mais próximo e informar. Em condições por instrumentos, seguir o plano de voo em vigor, com os tempos e níveis da regulamentação.",
+   "Segundo a AIP Brasil, o transponder com reporte de altitude é exigido nas classes A a E e, na classe G, acima do FL100. A frequência de emergência é 121,5 MHz."
+  ],
+  "aplicacoes": [
+   "Declarar cedo e com a expressão correta dá ao controle tempo para agir. A hesitação em declarar MINIMUM FUEL é um fator recorrente em ocorrências."
+  ],
+  "definicoes": [
+   {
+    "termo": "7500",
+    "texto": "interferência ilícita"
+   },
+   {
+    "termo": "7600",
+    "texto": "falha de comunicações"
+   },
+   {
+    "termo": "7700",
+    "texto": "emergência"
+   },
+   {
+    "termo": "MAYDAY",
+    "texto": "socorro: perigo grave e iminente, com necessidade de auxílio imediato"
+   },
+   {
+    "termo": "PAN PAN",
+    "texto": "urgência: condição que afeta a segurança, sem necessidade de auxílio imediato"
+   },
+   {
+    "termo": "MINIMUM FUEL",
+    "texto": "aviso de que qualquer atraso pode levar a pouso abaixo da reserva final"
+   },
+   {
+    "termo": "MAYDAY FUEL",
+    "texto": "emergência de combustível"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Tratar MINIMUM FUEL como pedido de prioridade.",
+   "Trocar 7500 e 7700."
+  ],
+  "pegadinhas": [
+   "Códigos em ordem embaralhada.",
+   "MAYDAY e PAN PAN com definições invertidas."
+  ],
+  "resumo": [
+   "7500, 7600, 7700: interferência, rádio, emergência.",
+   "MAYDAY: socorro. PAN PAN: urgência.",
+   "MINIMUM FUEL avisa; MAYDAY FUEL é emergência.",
+   "Falha de rádio em condições visuais: pousar no aeródromo adequado mais próximo."
+  ],
+  "relacionados": [
+   "mod-reg-ats",
+   "mod-reg-com",
+   "mod-sis-121"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10037",
+   "m-mca10016",
+   "m-aip-enr11",
+   "m-aip-enr16",
+   "m-icao-an2",
+   "m-sky-acas",
+   "m-sky-xpdr"
+  ],
+  "total_questoes": 10
+ },
+ {
+  "id": "mod-reg-sinais",
+  "assunto": "reg-sinais",
+  "disciplina": "REG",
+  "titulo": "Sinais luminosos e luzes de aeronaves",
+  "subtopicos": [
+   "Sinais luminosos",
+   "Luzes de navegação e anticolisão"
+  ],
+  "introducao": [
+   "A tabela de sinais luminosos da torre é pequena e simétrica. O mesmo sinal tem um significado para aeronave em voo e outro para aeronave no solo."
+  ],
+  "explicacao": [
+   "A lógica ajuda a memorizar. Verde autoriza. Vermelho proíbe ou manda esperar. Contínuo trata da pista: pousar, decolar, parar. Intermitente trata de movimento: regressar, taxiar, afastar-se.",
+   "Não existe branco contínuo na tabela. O sinal pirotécnico vermelho significa, apesar de instruções anteriores, não pousar por enquanto.",
+   "Luzes de navegação: vermelha na asa esquerda, verde na direita e branca na cauda. À noite, a combinação de cores vistas indica a posição relativa e o sentido da outra aeronave."
+  ],
+  "aplicacoes": [
+   "Os sinais são o meio de comunicação da torre com aeronave em falha de rádio. A aeronave acusa recebimento balançando as asas de dia, ou piscando os faróis à noite."
+  ],
+  "definicoes": [
+   {
+    "termo": "Verde contínuo",
+    "texto": "em voo, livre pouso; no solo, livre decolagem"
+   },
+   {
+    "termo": "Verde intermitente",
+    "texto": "em voo, regresse para pousar; no solo, livre táxi"
+   },
+   {
+    "termo": "Vermelho contínuo",
+    "texto": "em voo, dê passagem e continue no circuito; no solo, pare"
+   },
+   {
+    "termo": "Vermelho intermitente",
+    "texto": "em voo, aeródromo impraticável, não pouse; no solo, afaste-se da área de pouso em uso"
+   },
+   {
+    "termo": "Branco intermitente",
+    "texto": "em voo, pouse neste aeródromo e dirija-se ao pátio; no solo, regresse ao ponto de partida"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Aplicar a aeronave em voo o significado do solo.",
+   "Trocar vermelho contínuo e vermelho intermitente."
+  ],
+  "pegadinhas": [
+   "Alternativas com o significado correto da cor, mas da outra situação.",
+   "Menção a branco contínuo."
+  ],
+  "resumo": [
+   "Verde contínuo: pouso ou decolagem.",
+   "Verde intermitente: regresse para pousar ou táxi.",
+   "Vermelho contínuo: dê passagem ou pare.",
+   "Vermelho intermitente: não pouse ou afaste-se.",
+   "Branco intermitente: pouse e vá ao pátio, ou regresse ao ponto de partida."
+  ],
+  "relacionados": [
+   "mod-reg-regras",
+   "mod-reg-ssr",
+   "mod-reg-ad"
+  ],
+  "diagramas": [
+   "sinais"
+  ],
+  "materiais": [
+   "m-ica10012",
+   "m-icao-an2",
+   "m-afh11",
+   "m-phak14",
+   "m-lift-sinais"
+  ],
+  "total_questoes": 8
+ },
+ {
+  "id": "mod-reg-ad",
+  "assunto": "reg-ad",
+  "disciplina": "REG",
+  "titulo": "Operações em aeroportos e baixa visibilidade",
+  "subtopicos": [
+   "Operações em baixa visibilidade",
+   "Stop bars",
+   "Runway braking action",
+   "Luzes e sinalização de pista"
+  ],
+  "introducao": [
+   "Barras de parada, mínimos de decolagem por RVR e luzes de pista são temas de operação real, que as empresas aéreas gostam de cobrar."
+  ],
+  "explicacao": [
+   "A AIP Brasil AD 1.1 exige barras de parada em todas as posições de espera da pista para operações com RVR inferior a 350 m. Uma nota admite compensar a ausência por outros meios, como limitar aeronaves e veículos na área de manobras.",
+   "Mínimos de decolagem para aviões na tabela geral: 1.600 m sem requisitos especiais; 800 m com sinalização de eixo; e RVR de 500 m, 350 m e 150 m conforme luzes e sensores disponíveis.",
+   "A barra acesa nunca é cruzada, mesmo com autorização verbal. Luzes: borda de pista branca, cabeceira verde, fim de pista vermelho; pista de táxi com borda azul e eixo verde. PAPI na rampa: duas vermelhas e duas brancas."
+  ],
+  "aplicacoes": [
+   "Em Guarulhos, segundo o relatório desta pesquisa, a publicação do aeroporto prevê rotas padronizadas com RVR abaixo de 400 m e um movimento por vez entre 400 m e 200 m. A pergunta relatada pelos candidatos sobre esse cenário chegou truncada."
+  ],
+  "definicoes": [
+   {
+    "termo": "Operações em baixa visibilidade",
+    "texto": "procedimentos aplicados quando o RVR cai abaixo de valores definidos"
+   },
+   {
+    "termo": "Barra de parada",
+    "texto": "fileira de luzes vermelhas embutidas, transversal à pista de táxi, na posição de espera"
+   },
+   {
+    "termo": "RVR",
+    "texto": "alcance visual na pista"
+   },
+   {
+    "termo": "RWYCC",
+    "texto": "código de condição de pista, de 0 a 6"
+   },
+   {
+    "termo": "PAPI",
+    "texto": "indicador de trajetória de aproximação de precisão"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Cruzar barra de parada acesa por ter ouvido a autorização.",
+   "Confundir o RVR de 350 m das barras com o de 550 m da categoria I."
+  ],
+  "pegadinhas": [
+   "Autorização de tráfego não é autorização de decolagem.",
+   "Cores das luzes de táxi invertidas."
+  ],
+  "resumo": [
+   "Barras de parada abaixo de RVR 350 m.",
+   "Barra acesa não se cruza.",
+   "Decolagem: 1.600 m, 800 m e RVR 500, 350 e 150 m.",
+   "RWYCC: 6 seca, 0 frenagem menor que ruim.",
+   "PAPI: duas vermelhas e duas brancas."
+  ],
+  "relacionados": [
+   "mod-reg-sinais",
+   "mod-met-nuvens",
+   "mod-nav-ils",
+   "mod-prf-pouso"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-aip-ad11",
+   "m-rbac154",
+   "m-rbac154pdf",
+   "m-aim-21",
+   "m-aim-23",
+   "m-phak14",
+   "m-sky-rscr",
+   "m-sky-vgsi"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-reg-com",
+  "assunto": "reg-com",
+  "disciplina": "REG",
+  "titulo": "Comunicações, AIP e publicações",
+  "subtopicos": [
+   "Procedimentos de comunicação",
+   "AIP Brasil",
+   "NOTAM e publicações"
+  ],
+  "introducao": [
+   "Fraseologia padronizada e publicações atualizadas são barreiras contra o mal-entendido. A prova cobra o que deve ser cotejado e como a informação aeronáutica é organizada."
+  ],
+  "explicacao": [
+   "Devem ser cotejados: autorizações de rota; autorizações e instruções para ingressar, pousar, decolar, cruzar e regressar pela pista; pista em uso; ajuste de altímetro; código transponder; instruções de nível, proa e velocidade; nível de transição.",
+   "A parte GEN da AIP traz informações gerais e serviços. A ENR traz regras, procedimentos e espaço aéreo. A AD traz os aeródromos. Mudanças operacionais importantes seguem o ciclo AIRAC.",
+   "Segundo a AIP Brasil, em aeródromo sem órgão de tráfego aéreo e sem frequência publicada, a coordenação entre aeronaves usa 123,45 MHz."
+  ],
+  "aplicacoes": [
+   "O cotejamento fecha o ciclo da comunicação. A consulta de NOTAM e da emenda vigente da AIP faz parte do planejamento de todo voo."
+  ],
+  "definicoes": [
+   {
+    "termo": "Cotejamento",
+    "texto": "repetição, pelo piloto, da autorização ou instrução recebida"
+   },
+   {
+    "termo": "AIP",
+    "texto": "publicação de informação aeronáutica, com as partes GEN, ENR e AD"
+   },
+   {
+    "termo": "NOTAM",
+    "texto": "aviso de mudança ou perigo cujo conhecimento oportuno é essencial"
+   },
+   {
+    "termo": "AIRAC",
+    "texto": "sistema de datas comuns de vigência, a cada 28 dias"
+   },
+   {
+    "termo": "AIC",
+    "texto": "circular de informação aeronáutica"
+   },
+   {
+    "termo": "ROTAER",
+    "texto": "manual auxiliar de rotas aéreas"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Usar ROGER no lugar do cotejamento.",
+   "Confundir NOTAM com SIGMET."
+  ],
+  "pegadinhas": [
+   "Itens de informação, como vento, apresentados como de cotejamento obrigatório.",
+   "Sigla AIRAC confundida com AIC."
+  ],
+  "resumo": [
+   "Autorizações de pista são sempre cotejadas.",
+   "AIP: GEN, ENR e AD.",
+   "AIRAC: ciclo de 28 dias.",
+   "NOTAM: informação temporária e essencial.",
+   "123,45 MHz como frequência de coordenação quando não há outra."
+  ],
+  "relacionados": [
+   "mod-reg-ssr",
+   "mod-reg-fpl",
+   "mod-sis-ing"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ica10037",
+   "m-mca10016",
+   "m-aip-enr11",
+   "m-aip-gen31",
+   "m-rbac61"
+  ],
+  "total_questoes": 8
+ },
+ {
+  "id": "mod-prf-vel",
+  "assunto": "prf-vel",
+  "disciplina": "PRF",
+  "titulo": "Velocidades de decolagem e de referência",
+  "subtopicos": [
+   "V1, VR, V2 e VREF",
+   "VMCG e VMCA",
+   "VS e VSR"
+  ],
+  "introducao": [
+   "As velocidades de decolagem são definidas na certificação e amarradas umas às outras por margens. Saber o que cada uma garante e o que a limita resolve a maioria das questões."
+  ],
+  "explicacao": [
+   "V1 é a velocidade máxima em que a primeira ação de parada deve estar iniciada para parar na distância disponível, e a mínima em que a decolagem pode prosseguir após a falha do motor. Fica entre a VMCG e a VR, e não pode exceder a VMBE.",
+   "A VR não pode ser menor que 1,05 VMCA e deve permitir atingir a V2 a 35 ft com um motor inoperante. A V2 mínima é de 1,13 VSR nos bimotores e de 1,10 VMCA.",
+   "A VSR substituiu a antiga velocidade de estol mínima, medida com menos de 1 g. Como a VSR é maior, os fatores diminuíram: 1,2 Vs passou a 1,13 VSR e 1,3 Vs passou a 1,23 VSR, com a mesma margem real."
+  ],
+  "aplicacoes": [
+   "V1 maior alonga a parada e encurta a continuação. O despacho escolhe a V1 dentro da faixa permitida para obter o maior peso."
+  ],
+  "definicoes": [
+   {
+    "termo": "VMCG",
+    "texto": "velocidade mínima de controle no solo com o motor crítico inoperante, só com comandos aerodinâmicos"
+   },
+   {
+    "termo": "VMCA",
+    "texto": "velocidade mínima de controle no ar com o motor crítico inoperante e até 5° de inclinação para o motor bom"
+   },
+   {
+    "termo": "VEF",
+    "texto": "velocidade em que se assume a falha do motor crítico"
+   },
+   {
+    "termo": "V1",
+    "texto": "velocidade de decisão"
+   },
+   {
+    "termo": "VR",
+    "texto": "velocidade de rotação"
+   },
+   {
+    "termo": "VLOF",
+    "texto": "velocidade em que a aeronave deixa o solo"
+   },
+   {
+    "termo": "V2",
+    "texto": "velocidade de segurança de decolagem"
+   },
+   {
+    "termo": "VMBE",
+    "texto": "velocidade máxima de energia de frenagem"
+   },
+   {
+    "termo": "VSR",
+    "texto": "velocidade de estol de referência, a 1 g"
+   },
+   {
+    "termo": "VREF",
+    "texto": "velocidade de referência de pouso, de no mínimo 1,23 VSR0"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "",
+    "texto": "VMCG ≤ VEF < V1 ≤ VR"
+   },
+   {
+    "termo": "",
+    "texto": "V1 ≤ VMBE"
+   },
+   {
+    "termo": "",
+    "texto": "VR ≥ 1,05 VMCA"
+   },
+   {
+    "termo": "",
+    "texto": "V2 ≥ 1,13 VSR e ≥ 1,10 VMCA"
+   },
+   {
+    "termo": "",
+    "texto": "VREF ≥ 1,23 VSR0"
+   }
+  ],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Tratar V1 como o instante de decidir: nela, a ação de parada já deve ter começado.",
+   "Usar 1,3 como fator atual da VREF."
+  ],
+  "pegadinhas": [
+   "Fatores antigos (1,2 Vs e 1,3 Vs) ao lado dos atuais.",
+   "VMCG demonstrada com uso do comando da roda do nariz."
+  ],
+  "resumo": [
+   "VMCG ≤ V1 ≤ VR, e V1 ≤ VMBE.",
+   "V2: segurança com motor inoperante, a 35 ft.",
+   "VREF ≥ 1,23 VSR0 (antigo 1,3 Vs).",
+   "VSR é a velocidade de estol a 1 g."
+  ],
+  "relacionados": [
+   "mod-prf-pista",
+   "mod-prf-dec",
+   "mod-prf-pouso",
+   "mod-aer-arrasto"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-rbac25",
+   "m-rbac01",
+   "m-afh16",
+   "m-lii-cfr25",
+   "m-ecfr25b",
+   "m-gtg-pdf",
+   "m-gtg-perf",
+   "m-enap",
+   "m-sky-v1",
+   "m-resumao",
+   "m-yt-vspeeds",
+   "m-yt-prepazul",
+   "m-yt-rto"
+  ],
+  "total_questoes": 15
+ },
+ {
+  "id": "mod-prf-pista",
+  "assunto": "prf-pista",
+  "disciplina": "PRF",
+  "titulo": "Distâncias declaradas e comprimentos de pista",
+  "subtopicos": [
+   "TORA, TODA, ASDA e LDA",
+   "Stopway",
+   "Clearway",
+   "Comprimento real, efetivo e retificado",
+   "Pista balanceada"
+  ],
+  "introducao": [
+   "A pista oferecida ao piloto não é só o asfalto. Stopway e clearway acrescentam distâncias com usos diferentes, e três dos relatos dos candidatos tratam disso."
+  ],
+  "explicacao": [
+   "A stopway serve só para parar. Aumenta a ASDA e, por consequência, pode permitir V1 e peso maiores. A clearway serve só para voar sobre ela. Aumenta a TODA e, pelo RBAC 154, não pode exceder metade da TORA.",
+   "A cabeceira deslocada reduz a LDA naquele sentido, mas não a TORA.",
+   "As apostilas brasileiras usam ainda uma cadeia própria: comprimento real, o físico; comprimento efetivo, o real corrigido para obstáculos; e comprimento retificado, o efetivo corrigido para vento e declividade."
+  ],
+  "aplicacoes": [
+   "As distâncias declaradas constam da publicação do aeródromo e alimentam os cálculos de peso máximo de decolagem."
+  ],
+  "definicoes": [
+   {
+    "termo": "TORA",
+    "texto": "distância disponível para a corrida de decolagem"
+   },
+   {
+    "termo": "TODA",
+    "texto": "TORA mais a clearway"
+   },
+   {
+    "termo": "ASDA",
+    "texto": "TORA mais a stopway"
+   },
+   {
+    "termo": "LDA",
+    "texto": "distância disponível para pouso"
+   },
+   {
+    "termo": "Stopway",
+    "texto": "área além da pista, capaz de suportar a aeronave em uma decolagem interrompida"
+   },
+   {
+    "termo": "Clearway",
+    "texto": "área livre de obstáculos além da pista, sobre a qual a aeronave pode fazer parte da subida inicial"
+   },
+   {
+    "termo": "Pista balanceada",
+    "texto": "condição em que a distância de decolagem iguala a de aceleração e parada"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "TODA",
+    "texto": "TORA + clearway"
+   },
+   {
+    "termo": "ASDA",
+    "texto": "TORA + stopway"
+   },
+   {
+    "termo": "",
+    "texto": "Clearway ≤ 0,5 × TORA"
+   },
+   {
+    "termo": "LDA",
+    "texto": "pista − cabeceira deslocada"
+   }
+  ],
+  "exemplos": [
+   "TORA de 2.500 m, stopway de 200 m e clearway de 400 m: TODA de 2.900 m e ASDA de 2.700 m."
+  ],
+  "erros_frequentes": [
+   "Somar a stopway à TODA.",
+   "Dizer que a clearway pode ter o comprimento da pista."
+  ],
+  "pegadinhas": [
+   "Pergunta sobre o que a stopway aumenta com V1 entre as alternativas: a V1 pode aumentar, mas a definição direta é a ASDA.",
+   "Limite de 0,25 no lugar de 0,5 para a clearway."
+  ],
+  "resumo": [
+   "Stopway entra na ASDA. Clearway entra na TODA.",
+   "Clearway até metade da TORA.",
+   "Real, efetivo (obstáculos) e retificado (vento e declividade).",
+   "Pista balanceada: distância de decolagem igual à de aceleração e parada."
+  ],
+  "relacionados": [
+   "mod-prf-vel",
+   "mod-prf-dec",
+   "mod-prf-pouso",
+   "mod-reg-ad"
+  ],
+  "diagramas": [
+   "pista"
+  ],
+  "materiais": [
+   "m-rbac154",
+   "m-rbac154pdf",
+   "m-aim-23",
+   "m-gtg-pdf",
+   "m-gtg-perf",
+   "m-sky-clearway",
+   "m-sky-stopway",
+   "m-resumao",
+   "m-blog-perf"
+  ],
+  "total_questoes": 17
+ },
+ {
+  "id": "mod-prf-dec",
+  "assunto": "prf-dec",
+  "disciplina": "PRF",
+  "titulo": "Performance de decolagem",
+  "subtopicos": [
+   "Fatores de decolagem",
+   "Segmentos de decolagem",
+   "Gross e Net Flight Path",
+   "Motor inoperante"
+  ],
+  "introducao": [
+   "A decolagem de um jato é calculada supondo a falha do motor crítico no pior momento. Daí vêm as distâncias, os segmentos de subida e os limites de peso."
+  ],
+  "explicacao": [
+   "Em pista seca, a distância de decolagem é a maior entre a distância com motor inoperante até 35 ft e 115% da distância com todos os motores.",
+   "Gradientes mínimos dos bimotores com um motor inoperante: positivo no primeiro segmento, 2,4% no segundo e 1,2% no final. Trimotores: 0,3%, 2,7% e 1,5%. Quadrimotores: 0,5%, 3,0% e 1,7%. A trajetória líquida reduz a bruta em 0,8%, 0,9% ou 1,0% e deve livrar os obstáculos por 35 ft.",
+   "A distância aumenta com peso, altitude pressão, temperatura, vento de cauda e aclive. No cálculo credita-se no máximo 50% do vento de proa e debita-se no mínimo 150% do vento de cauda.",
+   "O peso máximo do dia é o menor entre os limites de estrutura, pista, subida, obstáculos, pneus, freios e peso de pouso no destino mais o consumo."
+  ],
+  "aplicacoes": [
+   "Com sobra de pista e de subida usa-se empuxo reduzido por temperatura assumida, que poupa o motor. Mais flape encurta a corrida e piora a subida."
+  ],
+  "definicoes": [
+   {
+    "termo": "Distância de decolagem",
+    "texto": "até 35 ft de altura (15 ft em pista molhada)"
+   },
+   {
+    "termo": "Distância de aceleração e parada",
+    "texto": "acelerar até a V1 e parar"
+   },
+   {
+    "termo": "Primeiro segmento",
+    "texto": "da saída do solo até o recolhimento completo do trem"
+   },
+   {
+    "termo": "Segundo segmento",
+    "texto": "do trem recolhido até pelo menos 400 ft, à V2"
+   },
+   {
+    "termo": "Terceiro segmento",
+    "texto": "aceleração e recolhimento dos flapes"
+   },
+   {
+    "termo": "Segmento final",
+    "texto": "configuração limpa até 1.500 ft"
+   },
+   {
+    "termo": "Trajetória líquida",
+    "texto": "trajetória bruta reduzida por uma margem regulamentar"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Líquida",
+    "texto": "bruta − 0,8% (bimotor)"
+   },
+   {
+    "termo": "",
+    "texto": "Segundo segmento: 2,4% (bimotor)"
+   },
+   {
+    "termo": "",
+    "texto": "Vento: 50% da proa, 150% da cauda"
+   }
+  ],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Confundir 2,4% (segundo segmento) com 2,1% (approach climb) e 3,2% (landing climb).",
+   "Achar que vento de proa é creditado integralmente."
+  ],
+  "pegadinhas": [
+   "Gradiente de SID (3,3%, todos os motores) misturado aos de certificação.",
+   "35 ft trocado por 50 ft, que é do pouso."
+  ],
+  "resumo": [
+   "35 ft em pista seca, 15 ft em molhada.",
+   "Segundo segmento do bimotor: 2,4%.",
+   "Líquida = bruta − 0,8%.",
+   "50% da proa e 150% da cauda.",
+   "O menor limite define o peso."
+  ],
+  "relacionados": [
+   "mod-prf-vel",
+   "mod-prf-pista",
+   "mod-prf-sub",
+   "mod-met-atm"
+  ],
+  "diagramas": [
+   "segmentos"
+  ],
+  "materiais": [
+   "m-rbac25",
+   "m-afh",
+   "m-afh06",
+   "m-afh16",
+   "m-phak11",
+   "m-lii-cfr25",
+   "m-phak11pdf",
+   "m-ecfr25b",
+   "m-gtg-pdf",
+   "m-gtg-perf",
+   "m-enap",
+   "m-sky-da",
+   "m-yt-prepazul",
+   "m-yt-rto",
+   "m-yt-pista15"
+  ],
+  "total_questoes": 19
+ },
+ {
+  "id": "mod-prf-sub",
+  "assunto": "prf-sub",
+  "disciplina": "PRF",
+  "titulo": "Subida, cruzeiro e driftdown",
+  "subtopicos": [
+   "Performance de subida",
+   "Gradientes de subida",
+   "Cruzeiro",
+   "Driftdown"
+  ],
+  "introducao": [
+   "Depois da decolagem, a performance passa a ser questão de eficiência e de margens: quanto se sobe, a que custo se voa e o que acontece se um motor falhar em rota."
+  ],
+  "explicacao": [
+   "O gradiente de subida vale, aproximadamente, o excesso de empuxo dividido pelo peso. A razão de subida depende do excesso de potência. O vento não altera a razão de subida, só o ângulo em relação ao solo.",
+   "Em cruzeiro, a altitude ótima sobe à medida que o peso diminui, e por isso se sobe em degraus. A LRC aceita perder 1% de alcance específico para ganhar velocidade. O índice de custo pondera custo de tempo e de combustível.",
+   "No driftdown usa-se empuxo máximo contínuo e a velocidade de menor ângulo de descida até estabilizar no novo teto. A trajetória líquida deve livrar o terreno com as margens do regulamento de operação."
+  ],
+  "aplicacoes": [
+   "Em rotas sobre terreno elevado, o despacho verifica a trajetória de driftdown e define pontos de decisão e rotas de escape."
+  ],
+  "definicoes": [
+   {
+    "termo": "VX",
+    "texto": "velocidade de melhor ângulo de subida"
+   },
+   {
+    "termo": "VY",
+    "texto": "velocidade de melhor razão de subida"
+   },
+   {
+    "termo": "Teto absoluto",
+    "texto": "altitude em que a razão de subida máxima é zero"
+   },
+   {
+    "termo": "Teto de serviço",
+    "texto": "altitude com uma razão de subida residual definida"
+   },
+   {
+    "termo": "Alcance específico",
+    "texto": "distância percorrida por unidade de combustível"
+   },
+   {
+    "termo": "MRC e LRC",
+    "texto": "cruzeiro de máximo alcance e de longo alcance"
+   },
+   {
+    "termo": "Driftdown",
+    "texto": "descida gradual após falha de motor acima do teto com motor inoperante"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "",
+    "texto": "Gradiente ≈ (empuxo − arrasto) ÷ peso"
+   }
+  ],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Usar a VX para subir mais rápido.",
+   "Achar que a altitude ótima diminui com a redução de peso."
+  ],
+  "pegadinhas": [
+   "Teto absoluto (zero) e de serviço (razão residual) trocados.",
+   "Vento de proa apresentado como fator que aumenta a razão de subida."
+  ],
+  "resumo": [
+   "VX: ângulo. VY: razão.",
+   "Gradiente: excesso de empuxo sobre o peso.",
+   "Altitude ótima sobe com o consumo.",
+   "LRC: 1% menos alcance, mais velocidade.",
+   "Driftdown: empuxo máximo contínuo e descida gradual."
+  ],
+  "relacionados": [
+   "mod-prf-dec",
+   "mod-aer-mach",
+   "mod-aer-choque",
+   "mod-sis-121"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak11",
+   "m-lii-cfr25",
+   "m-phak11pdf",
+   "m-ecfr25b",
+   "m-gtg-pdf",
+   "m-gtg-perf",
+   "m-sky-coffin"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-prf-pouso",
+  "assunto": "prf-pouso",
+  "disciplina": "PRF",
+  "titulo": "Pouso, landing climb, approach climb e arremetida",
+  "subtopicos": [
+   "Performance de pouso",
+   "Landing climb",
+   "Approach climb",
+   "Arremetida"
+  ],
+  "introducao": [
+   "Dois relatos dos candidatos tratam das subidas de arremetida exigidas na certificação. São requisitos parecidos no nome e diferentes em tudo o mais."
+  ],
+  "explicacao": [
+   "Landing climb (14 CFR 25.119, adotado pelo RBAC 25): gradiente de 3,2%, todos os motores, trem baixado e flapes de pouso, com o empuxo disponível 8 segundos após o avanço das manetes, na VREF.",
+   "Approach climb (25.121(d)): motor crítico inoperante, flapes de aproximação, trem recolhido, velocidade de até 1,4 VSR e gradiente de 2,1% nos bimotores, 2,4% nos trimotores e 2,7% nos quadrimotores.",
+   "Bancos antigos dão 1,3 Vs como velocidade da landing climb. É a redação anterior à VSR, equivalente a 1,23 VSR.",
+   "No despacho de jatos, a distância demonstrada deve caber em 60% da pista disponível. Para pista molhada somam-se 15%."
+  ],
+  "aplicacoes": [
+   "O peso máximo de pouso pode ser limitado pela approach climb em aeroportos altos e quentes, e pela distância de pouso em pistas curtas ou molhadas."
+  ],
+  "definicoes": [
+   {
+    "termo": "Landing climb",
+    "texto": "arremetida com todos os motores, em configuração de pouso"
+   },
+   {
+    "termo": "Approach climb",
+    "texto": "arremetida com um motor inoperante, em configuração de aproximação e trem recolhido"
+   },
+   {
+    "termo": "Distância de pouso demonstrada",
+    "texto": "de 50 ft sobre a cabeceira, na VREF, até a parada"
+   },
+   {
+    "termo": "Distância de pouso requerida",
+    "texto": "distância demonstrada acrescida dos fatores de despacho"
+   },
+   {
+    "termo": "Hidroplanagem dinâmica",
+    "texto": "perda de contato do pneu com o pavimento sobre lâmina de água"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Requerida (seca)",
+    "texto": "demonstrada ÷ 0,6"
+   },
+   {
+    "termo": "Requerida (molhada)",
+    "texto": "requerida seca × 1,15"
+   },
+   {
+    "termo": "Hidroplanagem dinâmica: V (kt)",
+    "texto": "9 × √pressão do pneu (psi)"
+   }
+  ],
+  "exemplos": [
+   "Demonstrada de 1.200 m: 2.000 m em pista seca e 2.300 m em pista molhada.",
+   "Pneu com 144 psi: 9 × 12 = 108 kt."
+  ],
+  "erros_frequentes": [
+   "Trocar as condições de motor entre as duas subidas.",
+   "Aplicar 60% como multiplicador."
+  ],
+  "pegadinhas": [
+   "1,3 Vs e VREF na mesma questão: a resposta depende da geração do banco.",
+   "1,4 VSR, que é teto da approach climb, apresentado como velocidade da landing climb."
+  ],
+  "resumo": [
+   "Landing climb: 3,2%, todos os motores, pouso, VREF.",
+   "Approach climb: 2,1%, um motor fora, aproximação, até 1,4 VSR.",
+   "Pouso de jato: 60% da pista; molhada, mais 15%.",
+   "Referência de 50 ft sobre a cabeceira."
+  ],
+  "relacionados": [
+   "mod-prf-vel",
+   "mod-prf-pista",
+   "mod-met-ws",
+   "mod-reg-ad"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-rbac25",
+   "m-afh09",
+   "m-phak11",
+   "m-lii-cfr25",
+   "m-phak11pdf",
+   "m-ecfr25b",
+   "m-cfr25119",
+   "m-gtg-pdf",
+   "m-gtg-perf",
+   "m-yt-pista15",
+   "m-v1-climb"
+  ],
+  "total_questoes": 14
+ },
+ {
+  "id": "mod-peb-def",
+  "assunto": "peb-def",
+  "disciplina": "PEB",
+  "titulo": "Pesos estruturais e operacionais",
+  "subtopicos": [
+   "PBO e PAZC",
+   "Carga paga",
+   "Pesos de táxi, decolagem e pouso",
+   "Zero Fuel Weight",
+   "Combustível"
+  ],
+  "introducao": [
+   "O carregamento parte de uma cadeia de pesos e de três limites. O cálculo de carga paga máxima é o exercício típico."
+  ],
+  "explicacao": [
+   "Há três limites máximos principais: zero combustível, decolagem e pouso. O peso máximo zero combustível protege a raiz das asas: o combustível nas asas alivia a flexão, e todo peso acima desse limite precisa ser combustível.",
+   "O peso de decolagem permitido é o menor entre: o máximo de decolagem do dia; o máximo de pouso mais o consumo da etapa; e o máximo zero combustível mais o combustível de decolagem.",
+   "A carga paga máxima é o peso de decolagem permitido menos o PBO e menos o combustível de decolagem. Etapas curtas costumam ser limitadas pelo peso de pouso; etapas longas, pelo de decolagem."
+  ],
+  "aplicacoes": [
+   "O despacho ajusta combustível e carga para respeitar os três limites e ainda os limites de performance do dia."
+  ],
+  "definicoes": [
+   {
+    "termo": "Peso básico operacional (PBO)",
+    "texto": "aeronave vazia mais tripulação e itens operacionais"
+   },
+   {
+    "termo": "Carga paga",
+    "texto": "passageiros, bagagens e carga"
+   },
+   {
+    "termo": "Peso zero combustível",
+    "texto": "PBO mais carga paga"
+   },
+   {
+    "termo": "Peso de decolagem",
+    "texto": "peso zero combustível mais combustível de decolagem"
+   },
+   {
+    "termo": "Peso de pouso",
+    "texto": "peso de decolagem menos o consumo da etapa"
+   },
+   {
+    "termo": "Peso de táxi",
+    "texto": "peso de decolagem mais combustível de táxi"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Peso de decolagem permitido",
+    "texto": "menor entre (máximo de decolagem), (máximo de pouso + consumo), (máximo zero combustível + combustível de decolagem)"
+   },
+   {
+    "termo": "Carga paga máxima",
+    "texto": "peso de decolagem permitido − PBO − combustível de decolagem"
+   }
+  ],
+  "exemplos": [
+   "PBO 30.000; zero combustível 40.000; decolagem 52.000; pouso 45.000; combustível 9.000; consumo 6.000. Limites: 52.000, 51.000 e 49.000. Carga paga: 49.000 − 30.000 − 9.000 = 10.000 kg."
+  ],
+  "erros_frequentes": [
+   "Usar só o peso máximo de decolagem.",
+   "Esquecer de somar o consumo ao peso máximo de pouso."
+  ],
+  "pegadinhas": [
+   "Alternativas que correspondem a cada limite tomado isoladamente.",
+   "Peso de pouso calculado subtraindo todo o combustível."
+  ],
+  "resumo": [
+   "Zero combustível = PBO + carga paga.",
+   "Três limites: zero combustível, decolagem e pouso.",
+   "Vale o menor.",
+   "Carga paga = permitido − PBO − combustível de decolagem."
+  ],
+  "relacionados": [
+   "mod-peb-cg",
+   "mod-prf-dec",
+   "mod-sis-121"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-wbh",
+   "m-phak10pdf",
+   "m-phak10",
+   "m-gtg-pdf",
+   "m-resumao",
+   "m-yt-peb1",
+   "m-yt-pebconc"
+  ],
+  "total_questoes": 10
+ },
+ {
+  "id": "mod-peb-cg",
+  "assunto": "peb-cg",
+  "disciplina": "PEB",
+  "titulo": "Centro de gravidade: cálculo, limites e efeitos",
+  "subtopicos": [
+   "Braço e momento",
+   "Limites de CG",
+   "CG dianteiro e traseiro",
+   "Influência na performance e estabilidade"
+  ],
+  "introducao": [
+   "A posição do centro de gravidade define a estabilidade e a controlabilidade em arfagem. A prova cobra o cálculo e os efeitos de um CG dianteiro ou traseiro."
+  ],
+  "explicacao": [
+   "CG dianteiro: mais estabilidade, comandos mais pesados, maior força de cauda para baixo e, por isso, mais arrasto, mais consumo e velocidade de estol maior. No limite, falta profundor para rodar e arredondar.",
+   "CG traseiro: menos estabilidade, comandos leves, menor arrasto e menor velocidade de estol. Além do limite, a aeronave pode rodar sozinha antes da VR, tocar a cauda e ficar incontrolável em arfagem.",
+   "O limite dianteiro é definido pela autoridade do profundor. O traseiro, pela estabilidade mínima. O compensador do estabilizador é ajustado para a decolagem conforme o CG calculado."
+  ],
+  "aplicacoes": [
+   "Um erro de carregamento ou de ajuste do compensador aparece na rotação. Tendência de sair do solo antes da VR indica CG mais traseiro que o calculado."
+  ],
+  "definicoes": [
+   {
+    "termo": "Datum",
+    "texto": "plano de referência a partir do qual se medem os braços"
+   },
+   {
+    "termo": "Braço",
+    "texto": "distância de um item ao datum"
+   },
+   {
+    "termo": "Momento",
+    "texto": "peso multiplicado pelo braço"
+   },
+   {
+    "termo": "CG",
+    "texto": "momento total dividido pelo peso total"
+   },
+   {
+    "termo": "CMA",
+    "texto": "corda média aerodinâmica"
+   },
+   {
+    "termo": "Limites de CG",
+    "texto": "posições extremas dianteira e traseira aprovadas"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "CG",
+    "texto": "Σ momentos ÷ Σ pesos"
+   },
+   {
+    "termo": "%CMA",
+    "texto": "(CG − bordo de ataque da CMA) ÷ CMA × 100"
+   },
+   {
+    "termo": "Deslocamento do CG",
+    "texto": "(peso movido × distância) ÷ peso total"
+   },
+   {
+    "termo": "Novo CG",
+    "texto": "(peso × CG + peso adicionado × braço) ÷ (peso + peso adicionado)"
+   }
+  ],
+  "exemplos": [
+   "2.000 kg a 3,0 m, 400 kg a 2,0 m e 600 kg a 4,0 m: CG = 9.200 ÷ 3.000 = 3,07 m.",
+   "500 kg movidos 10 m para trás em 50.000 kg: CG 0,10 m para trás."
+  ],
+  "erros_frequentes": [
+   "Fazer média simples dos braços sem ponderar pelos pesos.",
+   "Atribuir maior velocidade de estol ao CG traseiro."
+  ],
+  "pegadinhas": [
+   "Deslocamento da carga apresentado como deslocamento do CG.",
+   "Efeitos de CG dianteiro e traseiro trocados."
+  ],
+  "resumo": [
+   "CG = momento total ÷ peso total.",
+   "Dianteiro: estável, mais arrasto, estol mais alto.",
+   "Traseiro: menos estável, eficiente, risco de rotação antecipada.",
+   "Limite dianteiro: profundor. Traseiro: estabilidade."
+  ],
+  "relacionados": [
+   "mod-peb-def",
+   "mod-aer-estab",
+   "mod-prf-vel"
+  ],
+  "diagramas": [
+   "cg"
+  ],
+  "materiais": [
+   "m-wbh",
+   "m-phak10pdf",
+   "m-phak10",
+   "m-sky-wb",
+   "m-sky-highalt",
+   "m-yt-peb1",
+   "m-yt-peb3",
+   "m-yt-pebcg",
+   "m-yt-pebconc",
+   "m-yt-pebpc"
+  ],
+  "total_questoes": 15
+ },
+ {
+  "id": "mod-aer-forcas",
+  "assunto": "aer-forcas",
+  "disciplina": "AER",
+  "titulo": "Forças, vento relativo e sustentação",
+  "subtopicos": [
+   "Sustentação, tração, arrasto e peso",
+   "Vento relativo",
+   "Ângulo de ataque",
+   "Bernoulli e Venturi"
+  ],
+  "introducao": [
+   "As quatro forças e o vento relativo são a base da teoria de voo. As questões costumam depender de uma palavra: direção, sentido ou referência."
+  ],
+  "explicacao": [
+   "Pelo teorema de Bernoulli, em escoamento subsônico, onde a velocidade aumenta a pressão estática diminui. No extradorso o ar acelera e a pressão cai, o que gera a maior parte da sustentação. No tubo de Venturi, a garganta tem velocidade máxima e pressão mínima.",
+   "A sustentação depende da densidade, do quadrado da velocidade, da área e do coeficiente de sustentação, que cresce com o ângulo de ataque até o ângulo crítico.",
+   "Em voo reto e nivelado sem aceleração, a sustentação equilibra o peso e a tração equilibra o arrasto. Em subida estabilizada, a tração supera o arrasto para sustentar a componente do peso ao longo da trajetória."
+  ],
+  "aplicacoes": [
+   "Como a sustentação varia com V², pequenas perdas de velocidade em baixa velocidade exigem grandes aumentos de ângulo de ataque."
+  ],
+  "definicoes": [
+   {
+    "termo": "Vento relativo",
+    "texto": "escoamento do ar em relação ao aerofólio, paralelo à trajetória e de sentido oposto ao do deslocamento"
+   },
+   {
+    "termo": "Ângulo de ataque",
+    "texto": "ângulo entre a corda e o vento relativo"
+   },
+   {
+    "termo": "Sustentação",
+    "texto": "componente da resultante aerodinâmica perpendicular ao vento relativo"
+   },
+   {
+    "termo": "Arrasto",
+    "texto": "componente paralela ao vento relativo, no mesmo sentido dele"
+   },
+   {
+    "termo": "Tração",
+    "texto": "força propulsiva, aproximadamente oposta ao arrasto"
+   },
+   {
+    "termo": "Ângulo de incidência",
+    "texto": "ângulo fixo entre a corda e o eixo longitudinal"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "L",
+    "texto": "½ × ρ × V² × S × CL"
+   },
+   {
+    "termo": "Pressão total",
+    "texto": "pressão estática + pressão dinâmica (constante)"
+   }
+  ],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Definir a sustentação como força vertical.",
+   "Medir o ângulo de ataque em relação ao horizonte."
+  ],
+  "pegadinhas": [
+   "Mesma direção e mesmo sentido do vento relativo é arrasto; sentido contrário é tração. Foi a questão relatada.",
+   "Ângulo de ataque confundido com atitude ou incidência."
+  ],
+  "resumo": [
+   "Vento relativo: paralelo e oposto à trajetória.",
+   "Sustentação: perpendicular ao vento relativo.",
+   "Arrasto: paralelo, mesmo sentido.",
+   "Ângulo de ataque: corda e vento relativo.",
+   "Sustentação varia com V²."
+  ],
+  "relacionados": [
+   "mod-aer-arrasto",
+   "mod-aer-estab",
+   "mod-met-atm"
+  ],
+  "diagramas": [
+   "forcas",
+   "aoa"
+  ],
+  "materiais": [
+   "m-afh",
+   "m-phak",
+   "m-phak05",
+   "m-phak04pdf",
+   "m-phak05pdf",
+   "m-afh04",
+   "m-phak04",
+   "m-yt-aerofolio",
+   "m-yt-fisica"
+  ],
+  "total_questoes": 12
+ },
+ {
+  "id": "mod-aer-arrasto",
+  "assunto": "aer-arrasto",
+  "disciplina": "AER",
+  "titulo": "Camada limite, arrasto, estol e dispositivos",
+  "subtopicos": [
+   "Camada limite",
+   "Separação do fluxo",
+   "Vortex generators",
+   "Arrasto",
+   "Estol e fator de carga"
+  ],
+  "introducao": [
+   "O comportamento da fina camada de ar junto à asa explica o arrasto, o estol e a função de quase todos os dispositivos instalados sobre ela."
+  ],
+  "explicacao": [
+   "A camada laminar tem pouco atrito e separa-se com facilidade. A turbulenta tem mais atrito e mais energia, e resiste à separação. Geradores de vórtices energizam a camada limite.",
+   "O estol ocorre sempre no mesmo ângulo de ataque. A velocidade de estol varia com o peso, o fator de carga e a configuração. Em curva nivelada, n = 1 ÷ cos da inclinação, e a velocidade de estol cresce com a raiz de n.",
+   "Flapes aumentam o coeficiente de sustentação máximo e o arrasto. Slats adiam a separação. Spoilers destroem sustentação. O efeito solo reduz o arrasto induzido. A esteira é mais forte com a aeronave pesada, limpa e lenta."
+  ],
+  "aplicacoes": [
+   "Gelo e contaminação antecipam a separação e reduzem o ângulo de estol. Em jatos, os geradores de vórtices também controlam a separação atrás da onda de choque."
+  ],
+  "definicoes": [
+   {
+    "termo": "Camada limite",
+    "texto": "região junto à superfície em que a velocidade do ar vai de zero à do escoamento livre"
+   },
+   {
+    "termo": "Separação",
+    "texto": "descolamento do escoamento da superfície"
+   },
+   {
+    "termo": "Arrasto parasita",
+    "texto": "de forma, de atrito e de interferência; cresce com V²"
+   },
+   {
+    "termo": "Arrasto induzido",
+    "texto": "consequência da sustentação; maior em baixa velocidade"
+   },
+   {
+    "termo": "Fator de carga",
+    "texto": "razão entre a sustentação e o peso"
+   },
+   {
+    "termo": "Ângulo de ataque crítico",
+    "texto": "ângulo a partir do qual a asa estola"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "n",
+    "texto": "1 ÷ cos φ"
+   },
+   {
+    "termo": "Vs em curva",
+    "texto": "Vs × √n"
+   },
+   {
+    "termo": "",
+    "texto": "Arrasto total mínimo na velocidade de melhor razão entre sustentação e arrasto"
+   }
+  ],
+  "exemplos": [
+   "Curva de 60°: n = 2; velocidade de estol 41% maior."
+  ],
+  "erros_frequentes": [
+   "Associar o estol a uma velocidade fixa.",
+   "Dizer que o arrasto induzido aumenta com a velocidade."
+  ],
+  "pegadinhas": [
+   "Fator de carga e multiplicador da velocidade de estol trocados (2 e 1,41).",
+   "Esteira mais forte atribuída a aeronave com flapes."
+  ],
+  "resumo": [
+   "Estol: ângulo de ataque crítico.",
+   "Curva de 60°: 2 g e estol 41% maior.",
+   "Induzido cai com a velocidade; parasita sobe.",
+   "Geradores de vórtices retardam a separação.",
+   "Esteira forte: pesada, limpa e lenta."
+  ],
+  "relacionados": [
+   "mod-aer-forcas",
+   "mod-aer-choque",
+   "mod-reg-ats",
+   "mod-met-gelo"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak05",
+   "m-phak05pdf",
+   "m-afh04",
+   "m-afh05",
+   "m-phak04",
+   "m-phak06",
+   "m-sky-wake",
+   "m-sky-ground"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-aer-estab",
+  "assunto": "aer-estab",
+  "disciplina": "AER",
+  "titulo": "Estabilidade, Dutch roll e yaw damper",
+  "subtopicos": [
+   "Estabilidade estática e dinâmica",
+   "Equilíbrio estável, instável e indiferente",
+   "Estabilidade longitudinal, lateral e direcional",
+   "Dutch roll",
+   "Yaw damper"
+  ],
+  "introducao": [
+   "Estabilidade é a resposta da aeronave a uma perturbação sem ação do piloto. Nos jatos de asa enflechada, o equilíbrio entre estabilidade lateral e direcional produz o Dutch roll."
+  ],
+  "explicacao": [
+   "A estabilidade longitudinal vem do estabilizador horizontal e exige o CG à frente do ponto neutro. A lateral vem do diedro, do enflechamento e da posição da asa. A direcional vem da deriva.",
+   "Quando a estabilidade lateral é forte em relação à direcional, uma guinada provoca rolamento, que provoca guinada oposta, e a aeronave oscila: é o Dutch roll. É mais evidente em asas enflechadas e em grande altitude, onde o amortecimento é menor. Quando ocorre o contrário, direcional forte e lateral fraca, a tendência é a instabilidade espiral.",
+   "O yaw damper mede a razão de guinada e aplica leme contrário. A ação manual com o sistema inoperante varia entre fontes e depende do manual de cada aeronave."
+  ],
+  "aplicacoes": [
+   "Com o yaw damper inoperante, os manuais costumam limitar altitude e velocidade. A descida para ar mais denso aumenta o amortecimento."
+  ],
+  "definicoes": [
+   {
+    "termo": "Estabilidade estática",
+    "texto": "tendência inicial após a perturbação"
+   },
+   {
+    "termo": "Estabilidade dinâmica",
+    "texto": "comportamento ao longo do tempo"
+   },
+   {
+    "termo": "Equilíbrio estável, instável e indiferente",
+    "texto": "retorna, afasta-se ou permanece"
+   },
+   {
+    "termo": "Estabilidade longitudinal",
+    "texto": "em arfagem, em torno do eixo lateral"
+   },
+   {
+    "termo": "Estabilidade lateral",
+    "texto": "em rolamento, em torno do eixo longitudinal"
+   },
+   {
+    "termo": "Estabilidade direcional",
+    "texto": "em guinada, em torno do eixo vertical"
+   },
+   {
+    "termo": "Dutch roll",
+    "texto": "oscilação acoplada de rolamento e guinada"
+   },
+   {
+    "termo": "Yaw damper",
+    "texto": "sistema que amortece oscilações de guinada"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Associar estabilidade longitudinal ao eixo longitudinal.",
+   "Confundir Dutch roll com instabilidade espiral."
+  ],
+  "pegadinhas": [
+   "Pergunta relatada sobre a ação do piloto em Dutch roll: as alternativas não foram lembradas, e as fontes divergem.",
+   "Mach trim oferecido como solução para o Dutch roll."
+  ],
+  "resumo": [
+   "Estática: tendência inicial. Dinâmica: evolução no tempo.",
+   "Longitudinal: eixo lateral, estabilizador, CG.",
+   "Dutch roll: lateral forte, direcional fraca.",
+   "Yaw damper amortece o Dutch roll."
+  ],
+  "relacionados": [
+   "mod-aer-choque",
+   "mod-peb-cg",
+   "mod-sis-motor"
+  ],
+  "diagramas": [
+   "dutchroll"
+  ],
+  "materiais": [
+   "m-ac61107",
+   "m-afh-gloss",
+   "m-phak05",
+   "m-phak05pdf",
+   "m-phak-gloss",
+   "m-afh13",
+   "m-afh05",
+   "m-sky-dutch",
+   "m-sky-wb",
+   "m-v1-dutch"
+  ],
+  "total_questoes": 12
+ },
+ {
+  "id": "mod-aer-mach",
+  "assunto": "aer-mach",
+  "disciplina": "AER",
+  "titulo": "Número de Mach, velocidade do som e velocidades",
+  "subtopicos": [
+   "Número de Mach",
+   "Velocidade do som",
+   "Relações entre TAS, Mach e temperatura",
+   "Compressibilidade"
+  ],
+  "introducao": [
+   "Em jatos, o número de Mach passa a ser o limite que importa em altitude. Tudo parte de uma razão simples e da dependência da velocidade do som com a temperatura."
+  ],
+  "explicacao": [
+   "A velocidade do som vale cerca de 39 vezes a raiz da temperatura absoluta, em nós: 661 kt a 15 °C e cerca de 574 kt a −56,5 °C.",
+   "Em subida com velocidade calibrada constante, a velocidade verdadeira e o Mach aumentam. Em subida com Mach constante na troposfera, a velocidade verdadeira e a calibrada diminuem. Por isso os jatos sobem com velocidade indicada constante até a altitude de transição e, dali em diante, com Mach constante.",
+   "Em baixa altitude o limite é a VMO; em alta, o MMO. Os efeitos de compressibilidade tornam-se relevantes em números de Mach elevados."
+  ],
+  "aplicacoes": [
+   "O mesmo Mach em ar mais frio corresponde a menor velocidade verdadeira. O planejamento de cruzeiro usa o Mach, e o tempo de voo depende da temperatura em rota."
+  ],
+  "definicoes": [
+   {
+    "termo": "Número de Mach",
+    "texto": "velocidade verdadeira dividida pela velocidade do som local"
+   },
+   {
+    "termo": "Velocidade do som",
+    "texto": "depende só da temperatura do ar"
+   },
+   {
+    "termo": "Velocidade calibrada",
+    "texto": "velocidade indicada corrigida de erros de posição e de instrumento"
+   },
+   {
+    "termo": "Velocidade verdadeira",
+    "texto": "velocidade em relação à massa de ar"
+   },
+   {
+    "termo": "MMO e VMO",
+    "texto": "limites operacionais de Mach e de velocidade"
+   },
+   {
+    "termo": "Regime transônico",
+    "texto": "do Mach crítico até cerca de Mach 1,2"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "M",
+    "texto": "TAS ÷ a"
+   },
+   {
+    "termo": "",
+    "texto": "a (kt) ≈ 39 × √T (K)"
+   },
+   {
+    "termo": "TAS",
+    "texto": "M × a"
+   }
+  ],
+  "exemplos": [
+   "TAS de 600 e velocidade do som de 800: M = 0,75.",
+   "Mach 0,80 com a = 580 kt: TAS = 464 kt."
+  ],
+  "erros_frequentes": [
+   "Inverter a razão e obter Mach maior que 1 em voo subsônico.",
+   "Dizer que a velocidade do som depende da pressão ou da altitude em si."
+  ],
+  "pegadinhas": [
+   "Números didáticos sem unidade, como no relato: basta a razão.",
+   "Subida com velocidade calibrada constante e subida com Mach constante trocadas."
+  ],
+  "resumo": [
+   "M = TAS ÷ velocidade do som.",
+   "Velocidade do som depende só da temperatura.",
+   "Velocidade calibrada constante na subida: TAS e Mach aumentam.",
+   "Mach constante na subida: TAS e velocidade calibrada diminuem."
+  ],
+  "relacionados": [
+   "mod-aer-choque",
+   "mod-met-atm",
+   "mod-prf-sub"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-ac61107",
+   "m-afh16",
+   "m-phak05",
+   "m-phak05pdf",
+   "m-phak08pdf",
+   "m-phak-gloss",
+   "m-sky-mcrit",
+   "m-yt-altavel"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-aer-choque",
+  "assunto": "aer-choque",
+  "disciplina": "AER",
+  "titulo": "Mach crítico, ondas de choque e Mach tuck",
+  "subtopicos": [
+   "Mach crítico",
+   "Ondas de choque",
+   "Mach tuck e tuck under",
+   "Mach trim",
+   "Asas enflechadas",
+   "Ângulo de Mach"
+  ],
+  "introducao": [
+   "Acima do Mach crítico surgem ondas de choque sobre a asa. Delas decorrem o arrasto de onda, o buffet e a tendência de picar que o Mach trim compensa."
+  ],
+  "explicacao": [
+   "O ar acelera sobre o extradorso e atinge Mach 1 localmente antes de a aeronave chegar lá. Forma-se uma onda de choque, com aumento brusco de pressão e possível separação atrás dela. O arrasto cresce depressa.",
+   "Com o avanço da velocidade, o centro de pressão recua e o fluxo descendente sobre a cauda diminui. O nariz tende a baixar, o que aumenta a velocidade e agrava o efeito: é o Mach tuck. O Mach trim atua no compensador em função do Mach.",
+   "O enflechamento aumenta o Mach crítico, pois só a componente do escoamento perpendicular ao bordo de ataque conta. Em troca, favorece o estol de ponta, o fluxo transversal e o Dutch roll. Perfis supercríticos também adiam o aumento de arrasto."
+  ],
+  "aplicacoes": [
+   "Com o Mach trim inoperante, os manuais limitam o Mach. Voar alto demais para o peso estreita a margem entre os dois limites de buffet."
+  ],
+  "definicoes": [
+   {
+    "termo": "Mach crítico",
+    "texto": "menor Mach de voo em que o escoamento local atinge a velocidade do som"
+   },
+   {
+    "termo": "Onda de choque normal",
+    "texto": "perpendicular ao escoamento; atrás dela o fluxo é subsônico"
+   },
+   {
+    "termo": "Arrasto de onda",
+    "texto": "arrasto associado às ondas de choque"
+   },
+   {
+    "termo": "Mach tuck ou tuck under",
+    "texto": "tendência de picar em regime transônico"
+   },
+   {
+    "termo": "Mach trim",
+    "texto": "sistema que compensa automaticamente essa tendência"
+   },
+   {
+    "termo": "Coffin corner",
+    "texto": "região em que o buffet de baixa e o de alta velocidade se aproximam"
+   },
+   {
+    "termo": "Ângulo de Mach",
+    "texto": "ângulo do cone de perturbação em voo supersônico"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "sen μ",
+    "texto": "1 ÷ M"
+   }
+  ],
+  "exemplos": [
+   "Mach 2: sen μ = 0,5, logo μ = 30°."
+  ],
+  "erros_frequentes": [
+   "Confundir Mach crítico com MMO.",
+   "Atribuir ao yaw damper a correção do tuck under."
+  ],
+  "pegadinhas": [
+   "Tuck under e Mach tuck são o mesmo fenômeno.",
+   "Enflechamento apresentado como melhoria das características de estol."
+  ],
+  "resumo": [
+   "Mach crítico: primeiro ponto sônico local.",
+   "Onda de choque: arrasto de onda e separação.",
+   "Mach tuck: centro de pressão recua, nariz baixa.",
+   "Mach trim compensa.",
+   "Enflechamento eleva o Mach crítico."
+  ],
+  "relacionados": [
+   "mod-aer-mach",
+   "mod-aer-estab",
+   "mod-aer-arrasto",
+   "mod-prf-sub"
+  ],
+  "diagramas": [
+   "choque",
+   "machtuck"
+  ],
+  "materiais": [
+   "m-ac61107",
+   "m-afh-gloss",
+   "m-afh16",
+   "m-phak05",
+   "m-phak05pdf",
+   "m-nasa-oblique",
+   "m-nasa-expans",
+   "m-nasa-machang",
+   "m-nasa-normal",
+   "m-sky-machtuck",
+   "m-sky-mcrit",
+   "m-sky-coffin",
+   "m-sky-highalt",
+   "m-yt-altavel",
+   "m-yt-mcrit",
+   "m-yt-transonic"
+  ],
+  "total_questoes": 14
+ },
+ {
+  "id": "mod-nav-basica",
+  "assunto": "nav-basica",
+  "disciplina": "NAV",
+  "titulo": "Navegação básica e cálculos",
+  "subtopicos": [
+   "Navegação convencional",
+   "Rumos e proas",
+   "Tempo, velocidade e distância"
+  ],
+  "introducao": [
+   "Alguns cálculos mentais sustentam toda a navegação: tempo e distância, correção de rumo, vento e planejamento de descida."
+  ],
+  "explicacao": [
+   "Para passar de rumo verdadeiro a magnético soma-se a declinação oeste e subtrai-se a leste. No Brasil a declinação é oeste em quase todo o território.",
+   "A regra do 1 em 60 diz que um desvio de 1 NM após 60 NM equivale a 1° de erro.",
+   "A componente de vento de través é a velocidade do vento multiplicada pelo seno do ângulo entre o vento e a pista.",
+   "Para uma descida de 3° usam-se 3 NM por 1.000 ft a perder, e razão de descida de cerca de 5 vezes a velocidade em relação ao solo."
+  ],
+  "aplicacoes": [
+   "Esses cálculos servem de verificação cruzada do computador de bordo e são pedidos em entrevistas técnicas."
+  ],
+  "definicoes": [
+   {
+    "termo": "Rumo",
+    "texto": "direção da trajetória sobre o solo"
+   },
+   {
+    "termo": "Proa",
+    "texto": "direção para onde aponta o nariz"
+   },
+   {
+    "termo": "Declinação magnética",
+    "texto": "diferença entre o norte verdadeiro e o magnético"
+   },
+   {
+    "termo": "Deriva",
+    "texto": "ângulo entre a proa e o rumo, causado pelo vento"
+   },
+   {
+    "termo": "Velocidade em relação ao solo",
+    "texto": "velocidade verdadeira corrigida pelo vento"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "Tempo",
+    "texto": "distância ÷ velocidade"
+   },
+   {
+    "termo": "Erro (graus)",
+    "texto": "desvio ÷ distância × 60"
+   },
+   {
+    "termo": "Través",
+    "texto": "vento × sen do ângulo"
+   },
+   {
+    "termo": "Distância de descida (NM)",
+    "texto": "milhares de pés × 3"
+   },
+   {
+    "termo": "",
+    "texto": "Razão de descida (ft/min) ≈ velocidade no solo × 5"
+   }
+  ],
+  "exemplos": [
+   "240 kt e 60 NM: 15 minutos.",
+   "FL330 a 3.000 ft: 30 × 3 = 90 NM.",
+   "Vento a 30° com 20 kt: 10 kt de través."
+  ],
+  "erros_frequentes": [
+   "Subtrair a declinação oeste.",
+   "Usar a altitude inicial inteira no cálculo de descida, sem descontar a final."
+  ],
+  "pegadinhas": [
+   "Rumo recíproco entre as alternativas.",
+   "Componente de proa no lugar da de través."
+  ],
+  "resumo": [
+   "Declinação oeste soma.",
+   "1 em 60.",
+   "Través = vento × seno do ângulo.",
+   "Descida a 3°: 3 NM por 1.000 ft."
+  ],
+  "relacionados": [
+   "mod-nav-radio",
+   "mod-met-vento",
+   "mod-nav-proc"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak-gloss",
+   "m-phak16",
+   "m-sky-rules"
+  ],
+  "total_questoes": 7
+ },
+ {
+  "id": "mod-nav-radio",
+  "assunto": "nav-radio",
+  "disciplina": "NAV",
+  "titulo": "Auxílios-rádio: VOR, DME, NDB e ADF",
+  "subtopicos": [
+   "VOR",
+   "DME",
+   "NDB e ADF",
+   "Radiais",
+   "QDM e QDR"
+  ],
+  "introducao": [
+   "Os auxílios convencionais continuam na base dos procedimentos e das avaliações em simulador. Cada um tem um princípio, uma faixa de frequência e erros típicos."
+  ],
+  "explicacao": [
+   "O VOR opera de 108 a 117,95 MHz e depende de linha de visada. A posição em relação à estação não depende da proa. Para voar para a estação seleciona-se o recíproco da radial, com indicação TO.",
+   "O DME mede em linha direta. O erro em relação à distância no solo é maior perto e acima da estação.",
+   "O NDB sofre efeito noturno, refração costeira e interferência de trovoadas. O QDM é a proa magnética somada à marcação relativa."
+  ],
+  "aplicacoes": [
+   "Interceptar e manter radiais e marcações, com correção de vento, é o núcleo das avaliações de voo por instrumentos."
+  ],
+  "definicoes": [
+   {
+    "termo": "VOR",
+    "texto": "radiofarol omnidirecional em VHF, que fornece radiais magnéticas"
+   },
+   {
+    "termo": "Radial",
+    "texto": "marcação magnética a partir da estação"
+   },
+   {
+    "termo": "DME",
+    "texto": "equipamento que mede a distância inclinada até a estação"
+   },
+   {
+    "termo": "NDB",
+    "texto": "radiofarol não direcional em baixa e média frequência"
+   },
+   {
+    "termo": "ADF",
+    "texto": "receptor de bordo cuja agulha aponta para o NDB"
+   },
+   {
+    "termo": "QDM",
+    "texto": "rumo magnético para a estação"
+   },
+   {
+    "termo": "QDR",
+    "texto": "marcação magnética a partir da estação"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "QDM",
+    "texto": "proa magnética + marcação relativa"
+   },
+   {
+    "termo": "QDR",
+    "texto": "QDM ± 180°"
+   },
+   {
+    "termo": "",
+    "texto": "Alcance VHF (NM) ≈ 1,23 × √altura (ft)"
+   }
+  ],
+  "exemplos": [
+   "Proa de 040° e marcação relativa de 100°: QDM de 140° e QDR de 320°."
+  ],
+  "erros_frequentes": [
+   "Dizer que a radial depende da proa.",
+   "Tratar a distância do DME como distância no solo."
+  ],
+  "pegadinhas": [
+   "QDM e QDR com definições trocadas.",
+   "Erros do NDB atribuídos ao VOR."
+  ],
+  "resumo": [
+   "Radial parte da estação.",
+   "QDM = proa + marcação relativa.",
+   "DME: distância inclinada.",
+   "VOR: linha de visada. NDB: efeito noturno e costeiro."
+  ],
+  "relacionados": [
+   "mod-nav-basica",
+   "mod-nav-ils",
+   "mod-nav-proc"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-aim-11",
+   "m-tcaim-com",
+   "m-casa-ndb",
+   "m-phak16",
+   "m-ifh",
+   "m-sky-vor",
+   "m-sky-dme",
+   "m-euroc-gn7",
+   "m-sky-qcodes",
+   "m-sky-cdi",
+   "m-yt-vor",
+   "m-yt-vorndb"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-nav-ils",
+  "assunto": "nav-ils",
+  "disciplina": "NAV",
+  "titulo": "ILS e tipos de aproximação",
+  "subtopicos": [
+   "ILS",
+   "Aproximações de precisão",
+   "Aproximações de não precisão"
+  ],
+  "introducao": [
+   "A distinção entre aproximação de precisão e de não precisão define o tipo de mínimo e a conduta ao atingi-lo."
+  ],
+  "explicacao": [
+   "Nas aproximações de precisão há guia vertical, e o mínimo é uma altitude de decisão: ao atingi-la, pousa-se ou arremete-se. Nas de não precisão o mínimo é um piso, a MDA, que só se abandona com referências visuais.",
+   "Categoria I: altura de decisão de 200 ft ou mais e RVR de 550 m ou mais. Categoria II: abaixo de 200 ft e não inferior a 100 ft, com RVR de 300 m ou mais. Categoria III: abaixo de 100 ft ou sem altura de decisão.",
+   "A rampa padrão é de 3°, cerca de 300 ft por milha náutica. A captura da rampa por cima pode levar a uma falsa rampa."
+  ],
+  "aplicacoes": [
+   "A conferência de altura e distância na final é uma barreira simples contra rampa falsa e erro de altímetro."
+  ],
+  "definicoes": [
+   {
+    "termo": "Localizador",
+    "texto": "orientação lateral do ILS, em VHF"
+   },
+   {
+    "termo": "Glide slope",
+    "texto": "orientação vertical do ILS, em UHF"
+   },
+   {
+    "termo": "DA ou DH",
+    "texto": "altitude ou altura de decisão"
+   },
+   {
+    "termo": "MDA ou MDH",
+    "texto": "altitude ou altura mínima de descida"
+   },
+   {
+    "termo": "Ponto de aproximação perdida",
+    "texto": "ponto em que a arremetida deve ser iniciada, no máximo"
+   },
+   {
+    "termo": "Categorias I, II e III",
+    "texto": "classes de operação ILS por altura de decisão e RVR"
+   }
+  ],
+  "formulas": [
+   {
+    "termo": "",
+    "texto": "Altura na rampa de 3° ≈ distância (NM) × 300 ft"
+   }
+  ],
+  "exemplos": [
+   "A 5 NM da zona de toque: cerca de 1.500 ft."
+  ],
+  "erros_frequentes": [
+   "Tratar a MDA como altitude de decisão.",
+   "Inverter as frequências de localizador e glide slope."
+  ],
+  "pegadinhas": [
+   "Valores da categoria II apresentados como da categoria I.",
+   "Arremetida imediata ao atingir a MDA, antes do ponto de aproximação perdida."
+  ],
+  "resumo": [
+   "Precisão: guia vertical e DA. Não precisão: MDA.",
+   "Categoria I: 200 ft e 550 m.",
+   "Rampa de 3°: 300 ft por NM.",
+   "Localizador em VHF; glide slope em UHF."
+  ],
+  "relacionados": [
+   "mod-nav-radio",
+   "mod-nav-pbn",
+   "mod-nav-proc",
+   "mod-reg-ad"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-aip-enr15",
+   "m-iph",
+   "m-iph4",
+   "m-aim-11",
+   "m-icao9365",
+   "m-tcaim-com",
+   "m-casa-ils",
+   "m-ifh",
+   "m-sky-ils",
+   "m-sky-rules",
+   "m-sky-cdfa",
+   "m-yt-procifr"
+  ],
+  "total_questoes": 8
+ },
+ {
+  "id": "mod-nav-pbn",
+  "assunto": "nav-pbn",
+  "disciplina": "NAV",
+  "titulo": "RNAV, RNP, PBN e GNSS",
+  "subtopicos": [
+   "RNAV",
+   "RNP",
+   "PBN"
+  ],
+  "introducao": [
+   "A navegação baseada em performance descreve o que a aeronave precisa cumprir em cada rota ou procedimento, em vez de dizer que equipamento usar."
+  ],
+  "explicacao": [
+   "O conceito PBN tem três componentes: a infraestrutura de auxílios, a especificação de navegação e a aplicação de navegação.",
+   "O número da especificação é a precisão lateral, em milhas náuticas, a manter em 95% do tempo de voo. O que diferencia RNP de RNAV é o monitoramento e o alerta a bordo.",
+   "O receptor precisa de quatro satélites para posição em três dimensões, de cinco para detectar um satélite defeituoso e de seis para excluí-lo.",
+   "Nas aproximações RNP, a linha LNAV é de não precisão. LNAV/VNAV e LPV têm guia vertical."
+  ],
+  "aplicacoes": [
+   "SID, STAR e aproximações de aeroportos de grande movimento são hoje procedimentos PBN. A aprovação operacional e a base de dados atualizada são pré-requisitos."
+  ],
+  "definicoes": [
+   {
+    "termo": "PBN",
+    "texto": "navegação baseada em performance"
+   },
+   {
+    "termo": "RNAV",
+    "texto": "navegação de área, sem exigência de monitoramento a bordo"
+   },
+   {
+    "termo": "RNP",
+    "texto": "navegação de área com monitoramento e alerta de performance a bordo"
+   },
+   {
+    "termo": "GNSS",
+    "texto": "sistema global de navegação por satélite"
+   },
+   {
+    "termo": "RAIM",
+    "texto": "monitoramento autônomo de integridade do receptor"
+   },
+   {
+    "termo": "LNAV, LNAV/VNAV e LPV",
+    "texto": "linhas de mínimos das aproximações RNP"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Dizer que RNP é simplesmente mais precisa que RNAV.",
+   "Tratar LNAV como aproximação com guia vertical."
+  ],
+  "pegadinhas": [
+   "Número da especificação interpretado como quantidade de satélites.",
+   "Quatro satélites oferecidos como suficientes para RAIM."
+  ],
+  "resumo": [
+   "PBN: infraestrutura, especificação e aplicação.",
+   "RNP = RNAV com monitoramento e alerta a bordo.",
+   "RNP 1: 1 NM em 95% do tempo.",
+   "RAIM: cinco satélites.",
+   "LNAV: sem guia vertical."
+  ],
+  "relacionados": [
+   "mod-nav-ils",
+   "mod-nav-proc",
+   "mod-nav-rota"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-iph",
+   "m-iph2",
+   "m-iph4",
+   "m-aim-11",
+   "m-aim-12",
+   "m-aim-73",
+   "m-sky-pbn",
+   "m-sky-waypoint",
+   "m-yt-pbn",
+   "m-yt-rnavrnp"
+  ],
+  "total_questoes": 7
+ },
+ {
+  "id": "mod-nav-proc",
+  "assunto": "nav-proc",
+  "disciplina": "NAV",
+  "titulo": "Procedimentos IFR: espera, SID, STAR e IAC",
+  "subtopicos": [
+   "Procedimentos de espera",
+   "SID",
+   "STAR",
+   "IAC"
+  ],
+  "introducao": [
+   "Os procedimentos por instrumentos padronizam saídas, chegadas, esperas e aproximações. Os números da espera e a sequência de segmentos são cobrança certa."
+  ],
+  "explicacao": [
+   "Espera padrão: curvas à direita, perna de afastamento de 1 minuto até 14.000 ft e de 1 minuto e meio acima. Entradas: direta, paralela e deslocada, conforme o setor de chegada.",
+   "Velocidades máximas de espera na AIP Brasil: 230 kt até 14.000 ft, 240 kt de 14.000 a 20.000 ft, 265 kt de 20.000 a 34.000 ft e Mach 0,83 acima. A razão de subida ou descida em espera fica entre 500 e 1.000 ft/min.",
+   "O gradiente mínimo padrão de subida em SID é de 3,3%, salvo valor maior publicado. A STAR liga a rota ao início da aproximação."
+  ],
+  "aplicacoes": [
+   "Ajustar a velocidade antes do fixo de espera e identificar a entrada correta são itens observados em qualquer avaliação em simulador."
+  ],
+  "definicoes": [
+   {
+    "termo": "SID",
+    "texto": "saída padrão por instrumentos"
+   },
+   {
+    "termo": "STAR",
+    "texto": "chegada padrão por instrumentos"
+   },
+   {
+    "termo": "IAC",
+    "texto": "carta de aproximação por instrumentos"
+   },
+   {
+    "termo": "Espera",
+    "texto": "manobra predeterminada que mantém a aeronave em espaço definido"
+   },
+   {
+    "termo": "Fixo de aproximação final",
+    "texto": "ponto em que começa o segmento final"
+   },
+   {
+    "termo": "Segmentos",
+    "texto": "chegada, inicial, intermediário, final e aproximação perdida"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Espera padrão com curvas à esquerda.",
+   "Confundir o gradiente de SID com os gradientes de certificação com motor inoperante."
+  ],
+  "pegadinhas": [
+   "265 kt oferecido para a faixa até 14.000 ft.",
+   "Segmentos em ordem trocada."
+  ],
+  "resumo": [
+   "Espera padrão: direita, 1 minuto até 14.000 ft.",
+   "230, 240, 265 kt e Mach 0,83.",
+   "Entradas: direta, paralela e deslocada.",
+   "SID: 3,3% padrão.",
+   "Segmentos: chegada, inicial, intermediário, final e aproximação perdida."
+  ],
+  "relacionados": [
+   "mod-nav-ils",
+   "mod-nav-pbn",
+   "mod-nav-rota",
+   "mod-reg-alt"
+  ],
+  "diagramas": [
+   "espera"
+  ],
+  "materiais": [
+   "m-aip-enr15",
+   "m-aip-gen32",
+   "m-iph",
+   "m-iph4",
+   "m-aim-53",
+   "m-icao9365",
+   "m-ifh",
+   "m-iph1",
+   "m-sky-hold",
+   "m-sky-iap",
+   "m-sky-circling",
+   "m-sky-cdfa",
+   "m-yt-espera1",
+   "m-yt-espera2",
+   "m-yt-procifr",
+   "m-yt-vor",
+   "m-yt-vorndb",
+   "m-pansops2"
+  ],
+  "total_questoes": 11
+ },
+ {
+  "id": "mod-nav-rota",
+  "assunto": "nav-rota",
+  "disciplina": "NAV",
+  "titulo": "Aerovias, níveis mínimos, cartas e NOTAM",
+  "subtopicos": [
+   "Aerovias superiores e inferiores",
+   "Níveis mínimos de voo",
+   "Altitudes mínimas de segurança",
+   "Interpretação de cartas",
+   "NOTAM"
+  ],
+  "introducao": [
+   "Em rota, a segurança depende de altitudes mínimas corretas e de informação atualizada. Cartas e NOTAM são as fontes."
+  ],
+  "explicacao": [
+   "No Brasil, segundo a AIP, as aerovias inferiores até o FL145 são classe D e, acima dele, classe A, como as aerovias superiores.",
+   "Fora de aerovia, o nível mínimo IFR considera a maior elevação em 8 km para cada lado da rota, mais 1.000 ft, ou 2.000 ft em região montanhosa.",
+   "A MSA é altitude de orientação e de emergência. Não garante recepção de auxílios.",
+   "O NOTAM informa mudanças temporárias em instalações, serviços, procedimentos e perigos."
+  ],
+  "aplicacoes": [
+   "O briefing de qualquer voo inclui as altitudes mínimas da rota, a MSA do destino e os NOTAM de partida, destino, alternativas e rota."
+  ],
+  "definicoes": [
+   {
+    "termo": "Aerovia",
+    "texto": "área de controle em forma de corredor"
+   },
+   {
+    "termo": "MEA",
+    "texto": "altitude mínima em rota, que garante obstáculos e recepção de auxílios"
+   },
+   {
+    "termo": "MSA",
+    "texto": "altitude mínima de setor, com 1.000 ft de margem em raio de 25 NM"
+   },
+   {
+    "termo": "ENRC, ARC, SID, STAR, IAC, ADC e PDC",
+    "texto": "cartas de rota, área, saída, chegada, aproximação, aeródromo e estacionamento"
+   },
+   {
+    "termo": "NOTAM",
+    "texto": "aviso de informação temporária essencial"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Confundir MSA com altitude de procedimento.",
+   "Aplicar 1.000 ft de margem em região montanhosa."
+  ],
+  "pegadinhas": [
+   "Raio da MSA trocado por 10 NM.",
+   "Siglas de cartas parecidas (IAC e ADC)."
+  ],
+  "resumo": [
+   "Aerovia inferior até o FL145: classe D.",
+   "Fora de aerovia: 8 km para cada lado, mais 1.000 ou 2.000 ft.",
+   "MSA: 25 NM e 1.000 ft.",
+   "IAC é a carta de aproximação por instrumentos."
+  ],
+  "relacionados": [
+   "mod-reg-esp",
+   "mod-reg-vfrifr",
+   "mod-nav-proc",
+   "mod-reg-com"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-aip-enr13",
+   "m-aip-gen32",
+   "m-iph2",
+   "m-aim-53",
+   "m-sky-msa"
+  ],
+  "total_questoes": 7
+ },
+ {
+  "id": "mod-sis-motor",
+  "assunto": "sis-motor",
+  "disciplina": "SIS",
+  "titulo": "Sistemas de aeronaves a reação",
+  "subtopicos": [
+   "Motores a reação",
+   "Pressurização",
+   "Instrumentos e pitot-estático",
+   "TCAS e TAWS"
+  ],
+  "introducao": [
+   "A prova de seleção não é um exame de tipo, mas espera noções gerais de motores a reação, pressurização, instrumentos e sistemas de alerta."
+  ],
+  "explicacao": [
+   "O empuxo cai com a altitude e, acima de uma temperatura de referência, com a temperatura. O ar de sangria alimenta pressurização, ar condicionado, antigelo e partida, e seu uso reduz o empuxo.",
+   "Com o pitot totalmente obstruído, o velocímetro passa a reagir como altímetro: sobe na subida e cai na descida. Com as tomadas estáticas obstruídas, o altímetro fica parado e o variômetro indica zero.",
+   "O aviso de resolução do TCAS tem precedência sobre a instrução do controle e comanda manobra só no plano vertical."
+  ],
+  "aplicacoes": [
+   "Reconhecer indicações não confiáveis de velocidade e seguir o aviso de resolução sem hesitar são respostas treinadas porque a intuição costuma apontar para o lado errado."
+  ],
+  "definicoes": [
+   {
+    "termo": "Turbofan",
+    "texto": "motor em que parte do ar passa só pelo fan, por fora do núcleo"
+   },
+   {
+    "termo": "Razão de derivação",
+    "texto": "massa de ar derivada dividida pela massa que passa pelo núcleo"
+   },
+   {
+    "termo": "Estol de compressor",
+    "texto": "perturbação do escoamento nas palhetas do compressor"
+   },
+   {
+    "termo": "Ar de sangria",
+    "texto": "ar extraído do compressor para sistemas"
+   },
+   {
+    "termo": "Válvula de saída de fluxo",
+    "texto": "controla a pressão da cabine"
+   },
+   {
+    "termo": "TCAS",
+    "texto": "sistema anticolisão de bordo"
+   },
+   {
+    "termo": "TAWS",
+    "texto": "sistema de alerta de proximidade do terreno"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Reduzir potência com velocidade crescente por pitot obstruído.",
+   "Seguir a instrução do controle contra o aviso de resolução."
+  ],
+  "pegadinhas": [
+   "Pitot obstruído com dreno aberto, caso em que a indicação cai a zero, misturado ao bloqueio total.",
+   "Aviso de tráfego tratado como ordem de manobra."
+  ],
+  "resumo": [
+   "Alta derivação: eficiência e menos ruído.",
+   "Sangria reduz o empuxo.",
+   "Pitot bloqueado: velocímetro vira altímetro.",
+   "Aviso de resolução prevalece sobre o controle."
+  ],
+  "relacionados": [
+   "mod-sis-gelo",
+   "mod-aer-estab",
+   "mod-reg-ssr"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-afh16",
+   "m-phak07pdf",
+   "m-afh13",
+   "m-afh15",
+   "m-phak07",
+   "m-phak08",
+   "m-sky-acas",
+   "m-sky-taws",
+   "m-sky-pitot",
+   "m-sky-hypoxia",
+   "m-sky-tuc",
+   "m-sky-bleed",
+   "m-acas-guide"
+  ],
+  "total_questoes": 12
+ },
+ {
+  "id": "mod-sis-gelo",
+  "assunto": "sis-gelo",
+  "disciplina": "SIS",
+  "titulo": "Proteção contra gelo e fluidos de degelo",
+  "subtopicos": [
+   "Sistemas de proteção contra gelo",
+   "Fluidos de degelo e antigelo"
+  ],
+  "introducao": [
+   "A proteção contra gelo começa no solo, com a aeronave limpa, e continua em voo com sistemas térmicos, pneumáticos e elétricos."
+  ],
+  "explicacao": [
+   "Nos jatos, bordos de ataque e entradas de ar dos motores usam ar quente de sangria. Sondas e para-brisas são aquecidos eletricamente. Em turboélices são comuns botas pneumáticas e aquecimento elétrico das hélices.",
+   "No solo, o tempo de proteção começa no início da aplicação final do fluido e depende do tipo, da diluição, da temperatura e da precipitação. Os fluidos espessados protegem por mais tempo e desprendem-se na corrida de decolagem.",
+   "Vale o conceito de aeronave limpa: não se decola com gelo, neve ou geada nas superfícies críticas."
+  ],
+  "aplicacoes": [
+   "O uso de antigelo de motor e de asa tem penalidade de performance que entra no cálculo de decolagem e de arremetida."
+  ],
+  "definicoes": [
+   {
+    "termo": "Antigelo",
+    "texto": "impede a formação do gelo"
+   },
+   {
+    "termo": "Degelo",
+    "texto": "remove o gelo formado"
+   },
+   {
+    "termo": "Botas pneumáticas",
+    "texto": "câmaras infláveis no bordo de ataque, típicas de turboélices"
+   },
+   {
+    "termo": "Fluido tipo I",
+    "texto": "pouco viscoso, usado sobretudo para degelo"
+   },
+   {
+    "termo": "Fluidos tipos II e IV",
+    "texto": "espessados, usados para antigelo"
+   },
+   {
+    "termo": "Tempo de proteção",
+    "texto": "tempo estimado em que o fluido impede a aderência de contaminação"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Contar o tempo de proteção a partir do fim da aplicação.",
+   "Atribuir ao fluido tipo I o maior tempo de proteção."
+  ],
+  "pegadinhas": [
+   "Definições de antigelo e degelo trocadas.",
+   "Botas pneumáticas atribuídas a jatos."
+  ],
+  "resumo": [
+   "Antigelo previne; degelo remove.",
+   "Jatos: ar de sangria. Turboélices: botas.",
+   "Tipos II e IV protegem por mais tempo.",
+   "Tempo de proteção conta do início da aplicação final."
+  ],
+  "relacionados": [
+   "mod-met-gelo",
+   "mod-sis-motor",
+   "mod-prf-dec"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak07pdf",
+   "m-icao9640",
+   "m-phak07",
+   "m-sky-icing"
+  ],
+  "total_questoes": 6
+ },
+ {
+  "id": "mod-sis-121",
+  "assunto": "sis-121",
+  "disciplina": "SIS",
+  "titulo": "RBAC 121: combustível, reservas e alternados",
+  "subtopicos": [
+   "Planejamento de combustível",
+   "Reservas de combustível",
+   "Aeródromos alternativos"
+  ],
+  "introducao": [
+   "O RBAC 121 rege a operação das empresas aéreas. Para a prova, interessam principalmente a composição do combustível, as regras de alternativa, a cabine estéril e os limites de rota dos bimotores."
+  ],
+  "explicacao": [
+   "O combustível requerido soma táxi, etapa, contingência, alternativa e reserva final, mais o adicional quando aplicável (seção 121.645).",
+   "A alternativa de decolagem é exigida quando o tempo na partida está abaixo dos mínimos de pouso, ou quando não for possível retornar por outro motivo. Para bimotores, deve estar a até uma hora de voo com um motor inoperante; para aviões com três ou mais motores, a até duas horas (seção 121.617).",
+   "Sem aprovação ETOPS, um bimotor a turbina não pode ter na rota ponto a mais de 75 minutos de voo de um aeródromo adequado, com um motor inoperante e ar calmo (seção 121.161).",
+   "Em voo, MINIMUM FUEL avisa que não há margem para atrasos, e MAYDAY FUEL declara que o pouso ocorrerá abaixo da reserva final.",
+   "A cabine estéril proíbe tarefas e conversas não essenciais nas fases críticas: táxi, decolagem, pouso e todas as operações abaixo de 10.000 ft, exceto o voo de cruzeiro (seção 121.542)."
+  ],
+  "aplicacoes": [
+   "A leitura do TAF do destino e das alternativas define se a alternativa é exigida e quanto combustível levar."
+  ],
+  "definicoes": [
+   {
+    "termo": "Combustível de táxi",
+    "texto": "consumo previsto antes da decolagem"
+   },
+   {
+    "termo": "Combustível da etapa",
+    "texto": "da decolagem ao pouso no destino"
+   },
+   {
+    "termo": "Contingência",
+    "texto": "para fatores imprevistos; 10% do combustível da etapa, ou 5% com programa de monitoramento, e nunca menos que 5 minutos de espera"
+   },
+   {
+    "termo": "Alternativa",
+    "texto": "para arremeter no destino, subir, voar até a alternativa, descer e pousar"
+   },
+   {
+    "termo": "Reserva final",
+    "texto": "para aviões a turbina, 30 minutos em espera a 450 m (1.500 ft) sobre o aeródromo, em atmosfera padrão"
+   },
+   {
+    "termo": "Combustível adicional e discricionário",
+    "texto": "exigido por cenários de falha, ou acrescentado a critério do piloto em comando"
+   },
+   {
+    "termo": "MEL",
+    "texto": "lista de equipamentos mínimos do operador, aprovada pela ANAC"
+   },
+   {
+    "termo": "ETOPS",
+    "texto": "operação de bimotores além do limite básico de tempo até um aeródromo adequado"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Tratar a contingência como combustível que não pode ser usado.",
+   "Confundir reserva final com combustível de alternativa.",
+   "Aplicar 5% de contingência como regra geral."
+  ],
+  "pegadinhas": [
+   "45 minutos, valor de motor convencional, oferecido para turbina.",
+   "Alternativa de decolagem associada à duração do voo.",
+   "60 minutos como limite de bimotores sem ETOPS: no RBAC 121 são 75 minutos."
+  ],
+  "resumo": [
+   "Táxi, etapa, contingência, alternativa e reserva final.",
+   "Contingência: 10% da etapa; 5% com monitoramento; mínimo de 5 minutos de espera.",
+   "Reserva final de turbina: 30 minutos em espera a 1.500 ft.",
+   "Alternativa de decolagem: partida abaixo dos mínimos de pouso; até 1 hora para bimotores.",
+   "Sem ETOPS: 75 minutos para bimotores.",
+   "Cabine estéril: táxi, decolagem, pouso e abaixo de 10.000 ft, exceto cruzeiro."
+  ],
+  "relacionados": [
+   "mod-reg-ssr",
+   "mod-reg-fpl",
+   "mod-peb-def",
+   "mod-met-taf"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-rbac121",
+   "m-rbac121pdf"
+  ],
+  "total_questoes": 8
+ },
+ {
+  "id": "mod-sis-crm",
+  "assunto": "sis-crm",
+  "disciplina": "SIS",
+  "titulo": "Fatores humanos e CRM",
+  "subtopicos": [
+   "Fatores humanos",
+   "CRM",
+   "Fisiologia de voo"
+  ],
+  "introducao": [
+   "A maior parte dos acidentes envolve desempenho humano. CRM e gerenciamento de ameaças e erros são as ferramentas que a tripulação usa para manter as margens."
+  ],
+  "explicacao": [
+   "No modelo do queijo suíço, falhas ativas e condições latentes atravessam as camadas de defesa quando os furos se alinham.",
+   "A comunicação assertiva permite que qualquer tripulante exponha dúvidas e discordâncias relevantes. Um gradiente de autoridade muito acentuado bloqueia esse fluxo.",
+   "Fisiologia: a hipóxia de altitude é a hipóxica, e seus sintomas incluem euforia. O tempo de consciência útil no FL350 é de 30 a 60 segundos. A ilusão somatogravítica faz a aceleração parecer cabragem e leva o piloto a baixar o nariz."
+  ],
+  "aplicacoes": [
+   "Briefings, chamadas padronizadas, verificação cruzada e cabine estéril são a aplicação prática desses conceitos."
+  ],
+  "definicoes": [
+   {
+    "termo": "CRM",
+    "texto": "uso eficaz de todos os recursos disponíveis para a segurança e a eficiência do voo"
+   },
+   {
+    "termo": "TEM",
+    "texto": "gerenciamento de ameaças e erros"
+   },
+   {
+    "termo": "Ameaça",
+    "texto": "evento externo à tripulação que aumenta a complexidade"
+   },
+   {
+    "termo": "Erro",
+    "texto": "ação ou omissão da tripulação"
+   },
+   {
+    "termo": "Estado indesejado da aeronave",
+    "texto": "desvio de posição, velocidade ou configuração"
+   },
+   {
+    "termo": "Consciência situacional",
+    "texto": "percepção, compreensão e projeção"
+   },
+   {
+    "termo": "Hipóxia",
+    "texto": "deficiência de oxigênio nos tecidos"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Confundir ameaça, que vem de fora, com erro, que é da tripulação.",
+   "Achar que a hipóxia é sempre percebida por quem a sofre."
+  ],
+  "pegadinhas": [
+   "Tipos de hipóxia com as causas trocadas.",
+   "Ilusão somatogravítica descrita como sensação de descida."
+  ],
+  "resumo": [
+   "TEM: ameaças, erros e estados indesejados.",
+   "Consciência situacional: perceber, compreender e projetar.",
+   "Hipóxia de altitude: hipóxica.",
+   "FL350: 30 a 60 segundos de consciência útil.",
+   "Assertividade vence o gradiente de autoridade."
+  ],
+  "relacionados": [
+   "mod-sis-motor",
+   "mod-reg-com",
+   "mod-sis-121"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-phak02pdf",
+   "m-aim-81",
+   "m-phak17",
+   "m-phak02",
+   "m-rmh",
+   "m-sky-tem",
+   "m-sky-crm",
+   "m-sky-hypoxia",
+   "m-sky-tuc",
+   "m-sky-sa",
+   "m-sky-reason",
+   "m-fsf-alar22",
+   "m-yt-crm",
+   "m-yt-crm5",
+   "m-yt-cenipa"
+  ],
+  "total_questoes": 9
+ },
+ {
+  "id": "mod-sis-ing",
+  "assunto": "sis-ing",
+  "disciplina": "SIS",
+  "titulo": "Inglês técnico aeronáutico",
+  "subtopicos": [
+   "Vocabulário técnico",
+   "Fraseologia em inglês"
+  ],
+  "introducao": [
+   "A Azul exige proficiência em inglês, e relatos antigos mencionam prova e entrevista nesse idioma. Dominar a fraseologia padrão e o vocabulário técnico básico evita perder pontos fáceis."
+  ],
+  "explicacao": [
+   "A palavra takeoff só é usada na autorização de decolagem ou no seu cancelamento. Nos demais casos usa-se departure.",
+   "Vocabulário frequente: headwind, tailwind e crosswind (vento de proa, de cauda e de través); gust (rajada); wind shear (cortante de vento); landing gear (trem de pouso); flaps e slats; thrust reverser (reversor); bleed air (ar de sangria); stall (estol); yaw damper; braking action (ação de frenagem); runway excursion e runway incursion.",
+   "Emergência: MAYDAY para socorro e PAN PAN para urgência, três vezes cada."
+  ],
+  "aplicacoes": [
+   "Em voo internacional e em avaliações, a fraseologia padrão reduz a carga de interpretação. Quando ela não basta, usa-se inglês simples e direto."
+  ],
+  "definicoes": [
+   {
+    "termo": "ROGER",
+    "texto": "recebi toda a sua última transmissão"
+   },
+   {
+    "termo": "WILCO",
+    "texto": "entendi e vou cumprir"
+   },
+   {
+    "termo": "AFFIRM e NEGATIVE",
+    "texto": "sim e não"
+   },
+   {
+    "termo": "UNABLE",
+    "texto": "não posso cumprir"
+   },
+   {
+    "termo": "SAY AGAIN",
+    "texto": "repita"
+   },
+   {
+    "termo": "STANDBY",
+    "texto": "aguarde"
+   },
+   {
+    "termo": "HOLD SHORT",
+    "texto": "pare antes do ponto indicado"
+   },
+   {
+    "termo": "LINE UP AND WAIT",
+    "texto": "alinhe e aguarde"
+   },
+   {
+    "termo": "GO AROUND",
+    "texto": "arremeta"
+   }
+  ],
+  "formulas": [],
+  "exemplos": [],
+  "erros_frequentes": [
+   "Usar ROGER como sim.",
+   "Responder a uma instrução de pista só com WILCO, sem cotejar."
+  ],
+  "pegadinhas": [
+   "ROGER, WILCO e AFFIRM lado a lado.",
+   "HOLD SHORT confundido com espera em voo."
+  ],
+  "resumo": [
+   "ROGER: recebido. WILCO: cumprirei.",
+   "UNABLE: não posso cumprir.",
+   "HOLD SHORT: não ingressar.",
+   "Takeoff só na autorização de decolagem."
+  ],
+  "relacionados": [
+   "mod-reg-com",
+   "mod-reg-ssr",
+   "mod-sis-crm"
+  ],
+  "diagramas": [],
+  "materiais": [
+   "m-rbac61",
+   "m-phak08pdf"
+  ],
+  "total_questoes": 6
+ }
+]

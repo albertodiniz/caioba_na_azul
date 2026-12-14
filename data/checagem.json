@@ -1,0 +1,232 @@
+{
+ "data": "2026-12-13",
+ "total": 507,
+ "com_registro": 507,
+ "metodos": [
+  {
+   "id": "fonte",
+   "rotulo": "Conferida em fonte oficial",
+   "descricao": "O fato que decide a resposta foi lido em norma ou publicação oficial em vigor, aberta na data da checagem: AIP Brasil, RBAC 121 e 154, MCA 100-16, 14 CFR Part 25, Anexo 2 da ICAO, manual de códigos da OMM, glossário do INMET e páginas da NASA e do serviço meteorológico dos Estados Unidos.",
+   "total": 199
+  },
+  {
+   "id": "manual",
+   "rotulo": "Conferida em manual de referência",
+   "descricao": "O fato foi lido em manual de referência aberto na data da checagem: manuais da FAA, da Airbus, da ICAO e de outras autoridades, e a SKYbrary. É referência técnica, não norma brasileira.",
+   "total": 252
+  },
+  {
+   "id": "anterior",
+   "rotulo": "Conferida em edição anterior da norma",
+   "descricao": "Só abriu uma edição anterior da norma. A nota da questão diz qual edição foi lida e o que ficou sem conferir.",
+   "total": 5
+  },
+  {
+   "id": "calculo",
+   "rotulo": "Cálculo refeito",
+   "descricao": "As contas foram refeitas, inclusive as das alternativas erradas, e uma expressão de verificação roda a cada geração dos dados.",
+   "total": 48
+  },
+  {
+   "id": "tecnica",
+   "rotulo": "Revisão técnica, sem fonte aberta",
+   "descricao": "Nenhuma fonte aberta confirmou o ponto central. A questão fica no banco por coerência técnica, e a nota explica o que falta.",
+   "total": 3
+  }
+ ],
+ "por_disciplina": [
+  {
+   "id": "MET",
+   "nome": "Meteorologia aeronáutica",
+   "total": 152,
+   "fonte": 56,
+   "manual": 81,
+   "anterior": 2,
+   "calculo": 12,
+   "tecnica": 1
+  },
+  {
+   "id": "REG",
+   "nome": "Regulamentos, regras do ar, ATS e AIP",
+   "total": 102,
+   "fonte": 85,
+   "manual": 15,
+   "anterior": 1,
+   "calculo": 1,
+   "tecnica": 0
+  },
+  {
+   "id": "PRF",
+   "nome": "Performance de aeronaves",
+   "total": 76,
+   "fonte": 35,
+   "manual": 33,
+   "anterior": 0,
+   "calculo": 6,
+   "tecnica": 2
+  },
+  {
+   "id": "PEB",
+   "nome": "Peso e balanceamento",
+   "total": 25,
+   "fonte": 0,
+   "manual": 14,
+   "anterior": 0,
+   "calculo": 11,
+   "tecnica": 0
+  },
+  {
+   "id": "AER",
+   "nome": "Aerodinâmica, teoria de voo e alta velocidade",
+   "total": 60,
+   "fonte": 3,
+   "manual": 50,
+   "anterior": 0,
+   "calculo": 7,
+   "tecnica": 0
+  },
+  {
+   "id": "NAV",
+   "nome": "Navegação aérea e operações IFR",
+   "total": 51,
+   "fonte": 7,
+   "manual": 31,
+   "anterior": 2,
+   "calculo": 11,
+   "tecnica": 0
+  },
+  {
+   "id": "SIS",
+   "nome": "Sistemas, RBAC 121, CRM e inglês técnico",
+   "total": 41,
+   "fonte": 13,
+   "manual": 28,
+   "anterior": 0,
+   "calculo": 0,
+   "tecnica": 0
+  }
+ ],
+ "corrigidas": [
+  "AER-0005",
+  "AER-0013",
+  "AER-0021",
+  "AER-0033",
+  "AER-0040",
+  "AER-0046",
+  "AER-0053",
+  "AER-0058",
+  "AER-0060",
+  "MET-0016",
+  "MET-0030",
+  "MET-0035",
+  "MET-0038",
+  "MET-0049",
+  "MET-0050",
+  "MET-0052",
+  "MET-0056",
+  "MET-0059",
+  "MET-0060",
+  "MET-0063",
+  "MET-0065",
+  "MET-0074",
+  "MET-0075",
+  "MET-0078",
+  "MET-0085",
+  "MET-0086",
+  "MET-0087",
+  "MET-0090",
+  "MET-0091",
+  "MET-0092",
+  "MET-0093",
+  "MET-0094",
+  "MET-0095",
+  "MET-0105",
+  "MET-0106",
+  "MET-0107",
+  "MET-0112",
+  "MET-0113",
+  "MET-0114",
+  "MET-0115",
+  "MET-0116",
+  "MET-0123",
+  "MET-0124",
+  "MET-0148",
+  "MET-0150",
+  "NAV-0014",
+  "NAV-0028",
+  "NAV-0032",
+  "NAV-0042",
+  "NAV-0043",
+  "PRF-0012",
+  "PRF-0021",
+  "PRF-0032",
+  "PRF-0059",
+  "PEB-0024",
+  "REG-0015",
+  "REG-0026",
+  "REG-0031",
+  "REG-0036",
+  "REG-0045",
+  "REG-0063",
+  "REG-0070",
+  "REG-0071",
+  "REG-0075",
+  "REG-0076",
+  "REG-0078",
+  "REG-0083",
+  "REG-0092",
+  "REG-0101",
+  "SIS-0002",
+  "SIS-0011",
+  "SIS-0012",
+  "SIS-0021",
+  "SIS-0022",
+  "SIS-0024",
+  "SIS-0031",
+  "SIS-0032",
+  "SIS-0038"
+ ],
+ "reescritas": [
+  "MET-0123",
+  "MET-0150",
+  "REG-0070",
+  "REG-0083"
+ ],
+ "gabarito_alterado": [
+  "AER-0046",
+  "AER-0058",
+  "AER-0060",
+  "MET-0074",
+  "PRF-0032",
+  "PRF-0059",
+  "PEB-0024",
+  "REG-0071",
+  "REG-0078"
+ ],
+ "pendentes": [
+  {
+   "id": "AER-0024",
+   "nota": "Questão mantida fora do banco, em validação pendente. A técnica manual para Dutch roll com yaw damper inoperante não aparece nos manuais da FAA abertos nesta checagem, e depende do manual de cada aeronave."
+  },
+  {
+   "id": "REG-0037",
+   "nota": "Questão mantida fora do banco, em validação pendente. A AIP ENR 1.10 lida em 13/12/2026 ainda traz 35 minutos para CHG e DLA (item 1.3.2.3). O texto da ICA 100-11 de 2026 não pôde ser lido."
+  },
+  {
+   "id": "REG-0038",
+   "nota": "Questão mantida fora do banco, em validação pendente. A AIP ENR 1.10 lida em 13/12/2026 traz 45 minutos, ou 30 pela internet (item 1.3.1.3). A antecedência única de 30 minutos vem de fonte secundária sobre a ICA 100-11 de 2026."
+  }
+ ],
+ "limites": [
+  "A conferência foi feita por IA, com uma ferramenta de consulta à web que responde a perguntas fechadas sobre cada documento. Nenhum instrutor, examinador ou especialista humano revisou o banco.",
+  "A ICA 100-12 (Regras do Ar), edição de 2024, não abriu em texto integral. As regras do ar foram conferidas na AIP Brasil, no Anexo 2 da ICAO (11ª edição, 2024) e, em um caso, na edição de 2016 da ICA.",
+  "A ICA 100-37 (Serviços de Tráfego Aéreo) e o Anexo 11 da ICAO não abriram. Uma questão sobre as fases de emergência foi reescrita para cobrar só a definição, conferida em manual.",
+  "A ICA 105-16 (códigos meteorológicos), edição de 2025, não abriu. Foram lidos a edição de 2017, a AIP Brasil GEN 3.5 e o Manual de Códigos da OMM, edição de 2025.",
+  "O Anexo 3 da ICAO foi lido na 20ª edição; a 21ª, de 2025, não abriu.",
+  "O texto da ICA 100-11 de 2026 (plano de voo) não foi lido. Duas questões sobre prazos de plano de voo continuam fora do banco, em validação pendente.",
+  "Do PANS-OPS (Doc 8168) só abriram páginas de 2006 do Volume II. Duas questões sobre o tempo da perna de afastamento da espera levam o selo de edição anterior.",
+  "O Instrument Flying Handbook e os capítulos 14, 16 e 17 do PHAK, da FAA, não abriram por causa do tamanho dos arquivos. Os pontos que dependiam deles foram conferidos em outras publicações, indicadas em cada questão.",
+  "Manuais da FAA, da Airbus, da ICAO, da Transport Canada, da CASA e a SKYbrary são referências técnicas, não norma brasileira. Onde a regra brasileira difere, a questão cita a fonte brasileira.",
+  "Uma fonte confirmar a alternativa correta não prova que a questão cai na prova. As questões inéditas continuam sendo material de treino elaborado por IA, e não questões oficiais."
+ ]
+}

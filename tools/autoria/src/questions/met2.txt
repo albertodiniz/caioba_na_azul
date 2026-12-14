@@ -1,0 +1,219 @@
+#Q met-cb 2 sub=Cumulonimbus e trovoadas
+E: O estágio de maturidade de uma trovoada caracteriza-se por:
+A: correntes ascendentes e descendentes simultâneas e início da precipitação à superfície
+B: apenas correntes ascendentes, sem precipitação :: Descreve o estágio de cumulus (formação).
+C: predomínio de correntes descendentes e enfraquecimento da célula :: Descreve o estágio de dissipação.
+D: ausência de turbulência e de relâmpagos :: A maturidade é o estágio mais intenso da trovoada.
+X: A célula passa por três estágios: cumulus (só ascendentes), maturidade (ascendentes e descendentes, chuva, granizo, raios, turbulência máxima) e dissipação (descendentes predominam, forma-se a bigorna).
+K: Estágios da trovoada
+R: m-awh ; ciclo de vida da trovoada
+M: m-yt-trov163
+
+#Q met-cb 2 sub=Cumulonimbus e trovoadas
+E: As três condições necessárias à formação de trovoadas são:
+A: umidade suficiente, atmosfera instável e um mecanismo de levantamento
+B: ar seco, atmosfera estável e inversão térmica :: São condições que inibem a convecção.
+C: umidade, atmosfera estável e vento calmo :: Sem instabilidade não há desenvolvimento vertical.
+D: temperatura negativa à superfície, umidade e subsidência :: Subsidência suprime nuvens, e não se exige temperatura negativa à superfície.
+X: O levantamento pode ser térmico (convecção), orográfico, frontal ou por convergência. Sem um dos três ingredientes, o cumulonimbus não se desenvolve.
+K: Ingredientes da trovoada
+R: m-sky-cb ; formação do cumulonimbus
+
+#Q met-cb 2 sub=Turbulência
+E: Nuvens lenticulares estacionárias (altocumulus lenticularis) a sotavento de uma cadeia de montanhas indicam:
+A: ondas de montanha, com possibilidade de turbulência forte e rotores
+B: ar calmo e estável, sem turbulência :: A aparência lisa da nuvem engana; o ar atravessa a nuvem em alta velocidade.
+C: aproximação de frente quente :: Lenticulares são nuvens orográficas, sem relação direta com frentes.
+D: formação iminente de nevoeiro :: Não têm relação com saturação junto ao solo.
+X: Vento forte perpendicular à cordilheira, em ar estável, gera ondas a sotavento. As lenticulares marcam as cristas das ondas, e abaixo delas podem existir rotores com turbulência severa.
+K: Ondas de montanha e turbulência orográfica
+R: m-awh ; mountain waves
+
+#Q met-cb 1 sub=Turbulência
+E: A turbulência causada pelo aquecimento desigual da superfície, mais intensa nas tardes de verão sobre o continente, é a turbulência:
+A: convectiva (térmica)
+B: mecânica :: É causada pelo atrito do vento com o relevo e as construções.
+C: de céu claro (CAT) :: Ocorre em altitude, associada à corrente de jato.
+D: de esteira :: É causada pelos vórtices de outra aeronave.
+X: As térmicas sobem sobre superfícies mais quentes e descem sobre as mais frias. O topo da camada turbulenta costuma ser marcado pela base ou pelo topo dos cumulus.
+K: Tipos de turbulência
+R: m-yt-turb161 ; classificação das turbulências
+M: m-awh
+
+#Q met-cb 3 sub=Cumulonimbus e trovoadas
+E: Ao contornar uma trovoada severa identificada no radar, recomenda-se manter afastamento lateral de pelo menos:
+A: 20 NM
+B: 2 NM :: Granizo e turbulência forte podem ocorrer muito além dessa distância.
+C: 5 NM :: Insuficiente para células severas.
+D: 100 NM :: Excede em muito a recomendação e raramente é praticável.
+X: O PHAK recomenda contornar por pelo menos 20 NM qualquer trovoada severa ou com eco extremo no radar, pois o granizo pode cair a milhas da nuvem. O AWH acrescenta que não se deve voar sob a bigorna, onde pode haver turbulência severa em ar claro.
+K: Distância de desvio de trovoadas
+R: m-awh ; thunderstorm avoidance
+
+#Q met-cb 2 sub=Correntes ascendentes e descendentes
+E: Entre os fenômenos associados ao cumulonimbus, representa perigo particular para aeronaves em pouso e decolagem:
+A: a corrente descendente intensa que se espalha junto ao solo (downburst ou microburst)
+B: a redução da temperatura no interior da nuvem :: Não é o perigo principal nas fases de baixa altura.
+C: o halo em torno do Sol :: Fenômeno óptico de cirrostratus, sem perigo.
+D: a formação de orvalho na pista :: Sem relação com o cumulonimbus.
+X: A corrente descendente, ao atingir o solo, espalha-se horizontalmente e cria cortante de vento severa em baixa altura, quando a aeronave tem pouca energia e pouca altura para recuperar.
+K: Downburst e microburst
+R: m-sky-microburst ; definição e perigos
+
+#Q met-ws 2 o=C key=b7 sub=Efeitos na performance
+E: Uma aeronave em aproximação final atravessa uma corrente descendente forte associada a windshear. O efeito sobre a aeronave é:
+A: afundamento abaixo da trajetória, com perda de energia e de performance
+B: aumento da sustentação e subida acima da trajetória :: Esse é o efeito de vento de proa crescente, não de corrente descendente.
+C: aumento da velocidade em relação ao solo sem alteração de trajetória :: A trajetória é diretamente afetada pelo ar descendente.
+D: nenhum efeito, desde que a velocidade indicada seja mantida :: Mesmo com velocidade mantida, a massa de ar desce e leva a aeronave.
+X: A corrente descendente desloca a aeronave para baixo. No microburst típico ela é seguida de vento de cauda crescente, que reduz a velocidade indicada e a sustentação. O conjunto é uma cortante que reduz a performance.
+K: Windshear redutor de performance
+P: A alternativa de aumento de sustentação descreve a primeira fase do microburst (vento de proa crescente), não a corrente descendente.
+R: m-ac0054 ; efeitos do microburst na trajetória
+M: m-sky-perfshear,m-fobn-ws
+
+#Q met-ws 2 sub=Windshear
+E: Windshear (cortante de vento) é definido como:
+A: variação da direção e/ou da velocidade do vento em uma curta distância, horizontal ou vertical
+B: vento de superfície com velocidade acima de 30 kt :: Vento forte e constante não é cortante.
+C: turbulência associada exclusivamente a ondas de montanha :: Cortante tem várias origens: trovoadas, frentes, inversões, brisas.
+D: rajada cuja velocidade excede em 10 kt o vento médio :: Esse é o critério de informação de rajada no METAR.
+X: A cortante pode ocorrer em qualquer nível, mas é crítica junto ao solo, na decolagem e na aproximação, quando a aeronave tem pouca altura e pouca energia para se recuperar.
+K: Definição de windshear
+R: m-sky-llws ; definição
+
+#Q met-ws 3 sub=Microburst
+E: Ao atravessar um microburst na aproximação, a sequência típica encontrada pela aeronave é:
+A: vento de proa crescente, corrente descendente e, em seguida, vento de cauda crescente
+B: vento de cauda crescente, corrente ascendente e vento de proa crescente :: A ordem e o sentido vertical estão invertidos.
+C: corrente ascendente contínua e aumento da velocidade indicada :: O núcleo do microburst é descendente.
+D: vento de través constante, sem variação de velocidade indicada :: O microburst produz forte variação de componente longitudinal.
+X: Primeiro a velocidade indicada sobe e a aeronave tende a ficar acima da rampa, o que pode induzir o piloto a reduzir potência. Em seguida vêm o afundamento e a perda brusca de velocidade com o vento de cauda, quando a aeronave já está com pouca energia.
+K: Sequência do microburst
+P: O ganho inicial de performance é o sinal de alerta, não um alívio.
+R: m-ac0054 ; encontro com microburst na aproximação
+
+#Q met-ws 2 sub=Efeitos na performance
+E: Durante a aproximação, um aumento repentino do vento de proa (ou redução do vento de cauda) provoca inicialmente:
+A: aumento da velocidade indicada e tendência de subir acima da trajetória
+B: redução da velocidade indicada e afundamento :: Efeito de vento de proa decrescente ou de cauda crescente.
+C: redução da velocidade indicada e subida :: Combinação incoerente com o ganho de vento de proa.
+D: nenhuma variação da velocidade indicada :: A inércia da aeronave faz a velocidade indicada variar com a mudança do vento.
+X: A aeronave tende a manter a velocidade em relação ao solo por inércia. Se o vento de proa aumenta, a velocidade em relação ao ar sobe momentaneamente: é a cortante que aumenta a performance.
+K: Cortante que aumenta a performance
+R: m-sky-perfshear ; increasing performance shear
+
+#Q met-ws 2 sub=Microburst
+E: Em relação às dimensões e à duração, o microburst é uma corrente descendente:
+A: concentrada, com diâmetro de até cerca de 4 km e duração de poucos minutos
+B: extensa, com centenas de quilômetros e duração de várias horas :: Escala de sistema frontal, não de microburst.
+C: restrita ao interior da nuvem, sem atingir a superfície :: O perigo está justamente no espalhamento junto ao solo.
+D: permanente sobre regiões montanhosas :: É fenômeno convectivo transitório.
+X: O microburst é a forma mais concentrada de downburst. Dura em geral de 5 a 15 minutos e pode produzir variações de vento superiores à capacidade de performance da aeronave. Pode ocorrer com chuva (úmido) ou com virga (seco).
+K: Escala do microburst
+R: m-sky-microburst ; características
+
+#Q met-gelo 2 sub=Gelo claro
+E: O gelo claro (cristal ou liso) forma-se tipicamente:
+A: com gotas grandes super-resfriadas, entre 0 °C e −10 °C, em nuvens cumuliformes ou chuva congelante
+B: com gotículas pequenas, abaixo de −20 °C, em nuvens estratiformes :: Condições de formação de escarcha.
+C: por sublimação do vapor em superfície fria, em ar claro :: Processo de formação de geada.
+D: somente acima do FL300, em cirrus :: Cirrus são formados por cristais de gelo, que em geral não aderem à estrutura fria da aeronave.
+X: As gotas grandes não congelam de imediato: escorrem pela superfície e congelam gradualmente, formando uma camada transparente, densa, pesada e difícil de remover. É o tipo mais perigoso.
+K: Formação de gelo claro
+R: m-sky-icing ; clear ice
+M: m-yt-gelo162
+
+#Q met-gelo 2 sub=Escarcha
+E: A escarcha (gelo opaco) apresenta aspecto branco e leitoso porque:
+A: as gotículas pequenas congelam instantaneamente ao impacto, aprisionando ar
+B: as gotas grandes escorrem antes de congelar :: Isso produz gelo claro, transparente.
+C: é formada por sublimação em ar claro :: Isso descreve a geada.
+D: contém partículas de poeira :: O aspecto vem do ar aprisionado, não de impurezas.
+X: A escarcha forma-se em temperaturas mais baixas, tipicamente em nuvens estratiformes. É quebradiça e mais fácil de remover que o gelo claro, mas deforma o perfil do bordo de ataque.
+K: Formação de escarcha
+R: m-sky-icing ; rime ice
+
+#Q met-gelo 2 sub=Condições de formação
+E: Para que haja formação de gelo estrutural em voo, é necessário:
+A: água visível em estado líquido (nuvem ou precipitação) e temperatura da superfície da aeronave igual ou inferior a 0 °C
+B: ar seco e temperatura abaixo de −40 °C :: Sem água líquida não há acúmulo, e abaixo de −40 °C praticamente só há cristais.
+C: temperatura acima de 10 °C e umidade elevada :: Com a superfície acima de 0 °C a água não congela.
+D: voar acima da tropopausa :: Lá praticamente não há água líquida.
+X: A faixa de maior risco fica entre 0 °C e −15 °C, onde a concentração de água super-resfriada é maior. Abaixo de −40 °C as nuvens são formadas quase só por cristais de gelo.
+K: Condições para gelo estrutural
+R: m-sky-icing ; condições de formação
+
+#Q met-gelo 3 sub=Condições de formação
+E: A situação que produz a formação de gelo mais rápida e severa é o voo em:
+A: chuva congelante (FZRA), abaixo de uma camada de ar mais quente
+B: cirrus, no nível de cruzeiro :: Cristais de gelo, em geral, não aderem à estrutura fria da aeronave.
+C: nevoeiro com temperatura de +5 °C :: Com temperatura positiva não há congelamento.
+D: ar claro e seco a −30 °C :: Sem água líquida não há acúmulo.
+X: A chuva formada em ar quente cai em uma camada com temperatura negativa e as gotas grandes ficam super-resfriadas. Ao atingir a aeronave, congelam em gelo claro de acúmulo muito rápido. É típico sob frentes quentes.
+K: Chuva congelante
+R: m-sky-icing ; freezing rain
+
+#Q met-gelo 2 sub=Condições de formação
+E: O acúmulo de gelo nas asas provoca:
+A: redução da sustentação máxima e aumento do arrasto, do peso e da velocidade de estol
+B: aumento da sustentação e redução do arrasto :: O gelo degrada o perfil; os efeitos são opostos.
+C: redução do peso e da velocidade de estol :: O peso aumenta e a velocidade de estol também.
+D: apenas aumento do peso, sem efeito aerodinâmico :: O efeito aerodinâmico é o mais grave.
+X: Mesmo uma rugosidade fina no bordo de ataque reduz o coeficiente de sustentação máximo e o ângulo de estol. A aeronave pode estolar acima da velocidade prevista e antes do aviso de estol. O peso acrescentado pelo gelo é o efeito menos importante: o que degrada o voo é a perturbação do escoamento.
+K: Efeitos aerodinâmicos do gelo
+R: m-sky-icing ; efeitos
+
+#Q met-gelo 1 sub=Gelo misto
+E: O gelo misto é:
+A: a combinação de gelo claro e escarcha, formado por gotas de tamanhos variados
+B: a combinação de geada e orvalho :: Nenhum dos dois é gelo de impacto em voo.
+C: gelo formado apenas no carburador :: Gelo de carburador é outro fenômeno, ligado à expansão e à evaporação.
+D: gelo formado somente em solo :: O gelo misto forma-se em voo, em nuvem.
+X: Ocorre em geral entre −10 °C e −15 °C, com gotas de tamanhos variados. Tem aspecto irregular e pode formar protuberâncias que alteram muito o escoamento.
+K: Gelo misto
+R: m-sky-icing ; mixed ice
+
+#Q met-serv 2 o=C st=fonte key=b1 sub=Quem elabora cada produto
+E: Na estrutura atual do serviço de meteorologia aeronáutica brasileiro, descrita na AIP Brasil, o METAR e o SPECI são confeccionados e divulgados por:
+A: Estação Meteorológica de Superfície (EMS)
+B: Centro Meteorológico Integrado (CMI) do CIMAER :: O CMI elabora previsões e mensagens de vigilância, como TAF, SIGMET e AIRMET.
+C: Estação Meteorológica de Altitude (EMA) :: A EMA faz radiossondagem e divulga TEMP e PILOT.
+D: Centro Meteorológico Militar (CMM) :: O CMM apoia a aviação militar na unidade em que está instalado.
+X: A EMS realiza as observações à superfície e confecciona METAR e SPECI. As estações automáticas (EMS-A) divulgam METAR AUTO e SPECI AUTO.
+K: EMS elabora METAR e SPECI
+P: Em bancos antigos a resposta em sequência era EMS, CMA e CMV. A estrutura mudou com a criação do CIMAER.
+R: m-aip-gen35 ; item 7.1 (estações meteorológicas)
+M: m-navbrasil-met
+
+#Q met-serv 3 o=C st=fonte sub=Quem elabora cada produto
+E: Segundo a AIP Brasil, o TAF, o SIGMET e o AIRMET estão hoje entre os produtos elaborados por:
+A: Centro Meteorológico Integrado (CMI), órgão operacional do CIMAER
+B: Estação Meteorológica de Superfície (EMS) :: A EMS faz observações e confecciona METAR e SPECI, não previsões.
+C: Estação de Radar Meteorológico (ERM) :: A ERM opera radares meteorológicos, sem emitir mensagens de previsão.
+D: Torre de controle do aeródromo :: Órgão ATS não elabora previsões meteorológicas.
+X: Pela AIP, o CMI é o órgão operacional do CIMAER e reúne vigilância e previsão nas FIR, nas TMA e nos aeródromos. Entre os seus produtos estão as cartas SIGWX, o GAMET, o TAF, os avisos de aeródromo e de cortante do vento, o SIGMET, o AIRMET e o serviço VOLMET.
+K: CMI/CIMAER elabora previsões e vigilância
+P: Em banco antigo, o TAF era do CMA e o SIGMET, do CMV (Centro Meteorológico de Vigilância). As siglas CMV e CNMA não aparecem na AIP atual.
+R: m-aip-gen35 ; item 2.1.2 (produtos do CMI)
+M: m-cimaer-hist,m-navbrasil-met
+
+#Q met-serv 2 st=fonte sub=Estrutura do serviço
+E: A autoridade meteorológica aeronáutica no Brasil é:
+A: o Departamento de Controle do Espaço Aéreo (DECEA)
+B: a Agência Nacional de Aviação Civil (ANAC) :: A ANAC regula a aviação civil, mas não é a autoridade meteorológica.
+C: o Instituto Nacional de Meteorologia (INMET) :: O INMET é o serviço meteorológico nacional civil, não a autoridade para a aviação.
+D: o Centro de Investigação e Prevenção de Acidentes Aeronáuticos (CENIPA) :: O CENIPA trata de investigação e prevenção de acidentes.
+X: Os serviços são prestados pelo próprio DECEA, com destaque para o CIMAER, pela NAV Brasil e por outras empresas autorizadas, seguindo o Anexo 3 da ICAO.
+K: DECEA como autoridade meteorológica
+R: m-aip-gen35 ; item 1.3
+
+#Q met-serv 2 st=fonte sub=Estrutura do serviço
+E: O serviço que divulga METAR, SPECI, TAF e SIGMET por radiotelefonia, em frequências do Serviço Móvel Aeronáutico, para aeronaves em voo, é o:
+A: VOLMET
+B: ATIS :: O ATIS transmite informações de um aeródromo específico, incluindo pista em uso e procedimentos.
+C: NOTAM :: É aviso sobre instalações, serviços e perigos, não meteorologia.
+D: GAMET :: É uma previsão de área para voos em níveis baixos, não um serviço de radiodifusão.
+X: Na AIP Brasil, os indicativos de chamada do VOLMET são METEORO BRASÍLIA, METEORO CURITIBA, METEORO AMAZÔNICO e METEORO RECIFE. O D-VOLMET fornece METAR, SPECI, TAF e SIGMET por enlace de dados, a pedido da tripulação.
+K: VOLMET
+R: m-aip-gen35 ; itens 2.1.3 e 3.3

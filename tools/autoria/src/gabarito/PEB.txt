@@ -1,0 +1,27 @@
+# Registros da checagem do gabarito — Peso e balanceamento (13/12/2026)
+# ID | método (F fonte oficial vigente, M manual de referência, H edição anterior da norma, C cálculo refeito, R revisão técnica) | material ; local | o que foi conferido | o que foi corrigido
+PEB-0001 | M | m-wbh ; capítulo 9 | O manual da FAA usa o peso básico operacional como ponto de partida e define a carga paga como o peso zero combustível menos o básico operacional. O termo PBO foi conferido em resumo de estudo brasileiro: peso básico mais tripulação e copa.
+PEB-0002 | M | m-wbh ; capítulo 9 (Determining the Maximum Amount of Payload That Can Be Carried) | Peso zero combustível = peso básico operacional + carga paga.
+PEB-0003 | M | m-gtg-pdf ; item B 2.4 | O peso máximo zero combustível existe porque o momento fletor na raiz da asa é maior quando há pouco combustível nas asas.
+PEB-0004 | C | m-wbh ; capítulo 9 (Determining the Maximum Amount of Payload That Can Be Carried) | Conta refeita: menor entre 52.000, 45.000 + 6.000 e 40.000 + 9.000 = 49.000 kg; carga paga = 49.000 − 30.000 − 9.000 = 10.000 kg. O método do menor limite é o do manual.
+PEB-0005 | C | m-wbh ; capítulo 9 (Determining the Maximum Amount of Payload That Can Be Carried) | Conta refeita: menor entre 52.000, 46.000 + 3.000 e 42.000 + 10.000 = 49.000 kg, limitado pelo pouso.
+PEB-0006 | M | m-wbh ; capítulo 9 | Peso de pouso = peso de decolagem menos o combustível consumido.
+PEB-0007 | M | m-phak10pdf ; Stability and Center of Gravity | O CG traseiro reduz a estabilidade e deixa as forças de comando muito leves. O manual de peso e balanceamento, capítulo 9, mostra que o ajuste do estabilizador para a decolagem depende do CG. A saída do solo antes da VR é a consequência descrita no relato do candidato.
+PEB-0008 | M | m-sky-wb ; Effect of Load Distribution | Com carregamento dianteiro a aeronave estola em velocidade maior, precisa de mais carga para baixo na cauda e voa mais devagar. O PHAK, capítulo 10, confirma velocidade de estol e forças de comando maiores.
+PEB-0009 | M | m-phak10pdf ; Stability and Center of Gravity | O CG atrás do limite reduz a estabilidade estática e dinâmica e pode dificultar a recuperação de estol.
+PEB-0010 | C | m-phak10pdf ; Principles of Weight and Balance Computations | Conta refeita: (6.000 + 800 + 2.400) ÷ 3.000 = 3,07 m.
+PEB-0011 | C | m-wbh ; capítulo 3 (Mean Aerodynamic Chord) | Fórmula do manual: distância atrás do bordo de ataque da corda × 100 ÷ corda. Conta refeita: (11,0 − 10,0) ÷ 4,0 × 100 = 25%.
+PEB-0012 | C | m-phak10pdf ; Shifting, Adding, and Removing Weight | Fórmula do manual: peso movido ÷ peso total = deslocamento do CG ÷ distância. Conta refeita: 500 × 10 ÷ 50.000 = 0,10 m.
+PEB-0013 | M | m-phak10pdf ; Terms and Definitions | Momento é o produto do peso pelo braço; o CG é o momento total dividido pelo peso total.
+PEB-0014 | M | m-sky-wb ; Effect of Load Distribution | Com carregamento traseiro a cauda precisa de menos carga para baixo e a aeronave voa com menos arrasto. A SKYbrary registra que o CG traseiro melhora a economia de combustível e reduz a estabilidade, e que alguns aviões transferem combustível para a cauda com esse fim.
+PEB-0015 | M | m-wbh ; capítulo 1 | CG muito à frente: falta autoridade de profundor para rodar e arredondar. CG muito atrás: instabilidade.
+PEB-0016 | C | m-phak10pdf ; Shifting, Adding, and Removing Weight | Conta refeita: (480.000 + 36.600) ÷ 42.000 = 12,30 m.
+PEB-0017 | M | m-wbh ; capítulo 9 | Carga paga: a parte da carga útil que gera receita, isto é, passageiros, bagagens e carga.
+PEB-0018 | C | m-wbh ; capítulo 9 | Conta refeita: 28.000 + 9.500 + 8.000 − 5.200 = 40.300 kg.
+PEB-0019 | C | m-phak10pdf ; Terms and Definitions | Conta refeita: 45.500 + 300 = 45.800 kg. O manual define o peso máximo de rampa como o que inclui o combustível de táxi.
+PEB-0020 | C | m-wbh ; capítulo 9 | Conta refeita: 49.000 − 47.200 = 1.800 kg.
+PEB-0021 | C | m-wbh ; capítulo 3 (Mean Aerodynamic Chord) | Conta refeita: 0,20 × 3,5 = 0,7 m; 14,0 + 0,7 = 14,7 m.
+PEB-0022 | C | m-phak10pdf ; Shifting, Adding, and Removing Weight | Conta refeita: 60.000 × 0,05 ÷ 15 = 200 kg.
+PEB-0023 | M | m-wbh ; capítulo 9 (Determining the Correct Stabilizer Trim Setting) | O ajuste do estabilizador para a decolagem é obtido do CG em percentual da corda média, em tabela do manual de voo.
+PEB-0024 | M | m-wbh ; capítulos 5 e 8 | O manual manda conferir o CG com o peso de decolagem e com o de pouso, porque o consumo de combustível o desloca. | A alternativa correta incluía a condição de zero combustível, que o texto lido não exige.
+PEB-0025 | M | m-phak10pdf ; Stability and Center of Gravity | Com o CG à frente do limite, arredondar no pouso pode ficar difícil ou impossível.

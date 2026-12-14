@@ -1,0 +1,106 @@
+#M reg-regras | Regras do ar e direito de passagem
+intro: As regras do ar tornam previsível o comportamento de cada aeronave. O direito de passagem define quem manobra e quem mantém rumo e velocidade.
+def: Direito de passagem = prioridade de uma aeronave sobre outra em situação de conflito ;; Aproximação de frente = aeronaves em rumos opostos ou quase opostos ;; Convergência = trajetórias que se cruzam em níveis próximos ;; Ultrapassagem = aproximação por trás, dentro de 70° de cada lado do eixo da aeronave da frente
+exp: De frente, as duas aeronaves desviam para a direita. Em convergência, cede quem tem a outra à sua direita. Na ultrapassagem, a aeronave ultrapassada tem a preferência e a que ultrapassa desvia pela direita. ¶ No pouso, quem está em voo ou no solo cede a quem pousa ou está na final. Entre duas em aproximação, a mais alta cede à mais baixa, que não pode usar a regra para cortar a frente de outra. ¶ Entre categorias, aeronaves motorizadas cedem a dirigíveis, planadores e balões e às que rebocam. Quem tem a preferência mantém rumo e velocidade. Nenhuma regra dispensa o piloto em comando de evitar a colisão.
+rel: reg-vfrifr, reg-sinais, sis-motor
+apl: As regras valem sobretudo no ambiente visual e em aeródromos não controlados. Em espaço controlado, o TCAS e o ATC acrescentam camadas, sem revogar as regras.
+err: Desviar para a esquerda na aproximação de frente. ;; Dar a preferência a quem vê a outra pela direita.
+peg: Convergência com os lados trocados. ;; Prioridade atribuída à aeronave mais veloz ou mais pesada.
+res: De frente: ambas à direita. ;; Convergência: cede quem tem a outra à direita. ;; Ultrapassagem: pela direita. ;; Pouso: a mais baixa tem prioridade. ;; O piloto em comando é o responsável final.
+
+#M reg-esp | Classificação e estrutura do espaço aéreo
+intro: A classe do espaço aéreo diz que voos são permitidos, quem é separado de quem e que serviço é prestado. A tabela da AIP Brasil ENR 1.4 é a fonte direta.
+def: Espaço aéreo controlado = onde se presta serviço de controle de tráfego aéreo ;; CTR = zona de controle, do solo a um limite superior, em torno de aeródromos ;; TMA = área de controle terminal ;; CTA e UTA = áreas de controle inferior e superior ;; FIR = região de informação de voo ;; ATZ = zona de tráfego de aeródromo
+exp: Classe A: só IFR, todos separados. Classe B: IFR e VFR, todos separados. Classe C: IFR separado de IFR e de VFR; VFR separado de IFR e informado sobre outros VFR. Classe D: separação só entre IFR; VFR recebe informação de tráfego. Classe E: IFR controlado; VFR sem autorização nem rádio. Classe F: assessoramento. Classe G: apenas informação de voo. ¶ O limite de 250 kt de velocidade indicada abaixo de 10.000 ft aparece na tabela da AIP para as classes C a G. ¶ No Brasil, segundo a AIP: classe A nas CTA e TMA entre o FL145 e o FL245, nas UTA e nas aerovias superiores e inferiores acima do FL145; classe D nas aerovias inferiores até o FL145; classe F nas rotas de assessoramento; classe G nas FIR.
+rel: reg-vfrifr, reg-ats, nav-rota
+apl: A classe define se um voo VFR pode entrar sem autorização e de quem o piloto IFR deve esperar separação. Em classes D e E, ver e evitar continua essencial.
+err: Achar que na classe C todos são separados entre si. ;; Dizer que voo VFR é permitido na classe A.
+peg: Descrições das classes B, C e D trocadas. ;; Limite de velocidade expresso em velocidade verdadeira.
+res: A: só IFR. B: todos separados. ;; C: VFR separado de IFR. D: separação só entre IFR. ;; E: VFR sem autorização. G: só informação de voo. ;; 250 kt indicados abaixo de 10.000 ft. ;; Brasil: aerovias inferiores até o FL145 são classe D.
+
+#M reg-vfrifr | Regras de voo visual e por instrumentos
+intro: As regras VFR e IFR fixam mínimos meteorológicos, alturas e níveis. Os números se repetem em provas e precisam estar na memória.
+def: VMC = condições meteorológicas iguais ou superiores aos mínimos visuais ;; VFR especial = voo VFR autorizado pelo controle abaixo dos mínimos, em zona de controle ;; Nível de cruzeiro = nível mantido em rota, escolhido pela tabela de rumos magnéticos ;; Nível mínimo IFR = menor nível que garante separação de obstáculos
+exp: Mínimos de visibilidade em voo: 8 km no FL100 ou acima e 5 km abaixo, com 1.500 m de distância horizontal e 300 m de distância vertical das nuvens. Para operar VFR em aeródromo: teto de 1.500 ft e visibilidade de 5 km. ¶ No Brasil o voo VFR é limitado a níveis abaixo do FL150. Alturas mínimas: 1.000 ft acima do obstáculo mais alto em raio de 600 m sobre áreas povoadas e 500 ft nos demais lugares. ¶ Níveis de cruzeiro: rumos magnéticos de 000° a 179°, níveis ímpares; de 180° a 359°, pares. VFR soma 500 ft. Fora de aerovia, o nível mínimo IFR considera a maior elevação em 8 km para cada lado, mais 1.000 ft, ou 2.000 ft em região montanhosa. ¶ O VFR noturno em rota exige piloto e aeronave habilitados para IFR, salvo voos locais.
+rel: reg-esp, reg-alt, nav-rota
+form: Rumo 000° a 179° = IFR ímpar (FL070), VFR ímpar + 500 (FL075) ;; Rumo 180° a 359° = IFR par (FL080), VFR par + 500 (FL085)
+ex: IFR com rumo magnético de 270°: nível par, por exemplo FL080. ;; VFR com rumo de 090°: FL055.
+apl: A escolha do nível no plano de voo e a decisão de prosseguir visual dependem diretamente desses valores.
+err: Usar a proa em vez do rumo magnético. ;; Trocar 8 km e 5 km.
+peg: Alternativas com 1.000 ft e 3 km, valores de outros países. ;; Nível correto em paridade, mas com 500 ft a mais ou a menos.
+res: VMC: 8 km no FL100 ou acima, 5 km abaixo. ;; Aeródromo VFR: 1.500 ft e 5 km. ;; VFR abaixo do FL150. ;; 1.000 ft sobre cidades, 500 ft no restante. ;; Leste ímpar, oeste par; VFR soma 500 ft.
+
+#M reg-ats | Serviços de tráfego aéreo, vetoração e separação
+intro: Os serviços de tráfego aéreo previnem colisões e ordenam o fluxo. A prova cobra quem presta cada serviço, os mínimos de separação e as responsabilidades na vetoração.
+def: Serviço de controle de tráfego aéreo = previne colisões e mantém o fluxo ordenado ;; Serviço de informação de voo = fornece avisos e informações úteis ;; Serviço de alerta = aciona busca e salvamento ;; Vetoração = orientação de navegação por proas, com base em vigilância ATS ;; Identificação = reconhecimento da aeronave na apresentação de vigilância
+exp: O controle divide-se entre torre (TWR), controle de aproximação (APP) e centro de controle de área (ACC). ¶ Separação vertical: 1.000 ft até o FL410 em espaço RVSM, e 2.000 ft acima. Separação por vigilância, segundo a AIP Brasil: 5 NM, que pode ser reduzida a 3 NM, e 10 NM quando só há radar de rota em área terminal. Aplicam-se os mínimos de esteira quando maiores. ¶ Ao vetorar um voo IFR, o controlador responde pela separação de obstáculos até a aeronave retomar a navegação própria. A aeronave identificada fica dispensada de reportar pontos compulsórios. ¶ As fases do serviço de alerta são INCERFA, ALERFA e DETRESFA, em ordem de gravidade.
+rel: reg-esp, reg-ssr, aer-arrasto
+form: Esteira: leve até 7.000 kg; média acima de 7.000 e abaixo de 136.000 kg; pesada a partir de 136.000 kg
+apl: Em linha aérea, quase todo o voo ocorre sob vigilância. Saber o que muda quando se está sob vetoração evita descidas abaixo de altitudes seguras por falha de entendimento.
+err: Achar que sob vetoração o piloto fica dispensado de monitorar o terreno. A responsabilidade formal é do controle, mas a vigilância da tripulação continua. ;; Dizer que a separação RVSM é de 2.000 ft.
+peg: Enunciado truncado nos relatos: sob vetoração, a aeronave estará em espaço... A leitura mais provável é espaço aéreo controlado. ;; ALERFA e INCERFA trocadas.
+res: Três serviços: controle, informação de voo e alerta. ;; Vigilância: 5 NM, redução a 3 NM. ;; RVSM: 1.000 ft do FL290 ao FL410. ;; Vetoração IFR: obstáculos por conta do controlador. ;; INCERFA, ALERFA, DETRESFA.
+
+#M reg-fpl | Plano de voo e mensagens
+intro: O plano de voo passou por mudança normativa em novembro de 2026, com a nova ICA 100-11. Alguns prazos mudaram e a AIP ainda não havia sido atualizada na data desta pesquisa.
+def: PVC = plano de voo completo ;; PVS = plano de voo simplificado ;; RPL = plano de voo repetitivo ;; EOBT = hora estimada de calços fora ;; CNL, CHG e DLA = mensagens de cancelamento, modificação e atraso ;; AFIL = plano apresentado em voo ;; Y e Z = voo que começa IFR e passa a VFR, e o inverso
+exp: O que não mudou: o plano vale por 45 minutos a partir da EOBT; pode ser apresentado com até 120 horas de antecedência; as mensagens CNL, CHG e DLA só se aplicam a plano que ainda não recebeu autorização do controle; depois disso, a alteração é pedida por rádio. O plano simplificado exige 10 minutos de antecedência e o AFIL, 10 minutos antes do ponto de entrada. ¶ O que mudou, segundo fontes secundárias: a antecedência mínima do plano completo passou a 30 minutos por qualquer meio (antes, 45 minutos, ou 30 pela internet), e as mensagens CHG e DLA passaram a ser aceitas durante toda a vigência do plano (antes, até 35 minutos após a EOBT). ¶ O texto da nova ICA não pôde ser lido nesta pesquisa: o portal do DECEA só exibiu o primeiro artigo. As questões sobre esses dois prazos estão na área de validação pendente.
+rel: reg-com, sis-121
+apl: O prazo de validade define quando é preciso enviar mensagem de atraso para não perder o plano e a autorização.
+err: Confundir validade do plano (45 minutos) com prazo antigo das mensagens (35 minutos). ;; Tratar a EOBT como hora de decolagem.
+peg: Alternativas com 30, 35 e 45 minutos lado a lado. ;; Letras Y e Z invertidas.
+res: Validade: 45 minutos após a EOBT. ;; Antecedência máxima: 120 horas. ;; CNL, CHG e DLA só antes da autorização do controle. ;; Y começa IFR; Z começa VFR. ;; Prazo de CHG e DLA: 35 minutos no banco antigo; vigência do plano na regra nova, a confirmar.
+
+#M reg-alt | Altimetria: QNH, QNE, QFE e transição
+intro: O altímetro mede pressão. O valor que ele mostra depende da referência ajustada, e a transição entre referências tem regras próprias.
+def: QNH = pressão reduzida ao nível médio do mar; o altímetro indica altitude ;; QFE = pressão ao nível do aeródromo; o altímetro indica altura ;; QNE = ajuste padrão de 1013,2 hPa; o altímetro indica nível de voo ;; Altitude de transição = altitude na qual, ou abaixo da qual, a posição vertical é referida a altitudes ;; Nível de transição = nível de voo mais baixo utilizável acima da altitude de transição ;; Camada de transição = espaço entre a altitude e o nível de transição
+exp: A altitude de transição é fixa e consta das cartas de aproximação e de saída. O nível de transição varia com o QNH e é definido pelo órgão de controle, ou pelo piloto onde só há informação de voo, pela tabela da AIP Brasil ENR 1.7. ¶ Quanto menor o QNH, maior o nível de transição. Com QNH baixo, os níveis de voo ficam mais baixos em altitude real, e é preciso um nível mais alto para garantir a margem acima da altitude de transição. ¶ Na subida, ajusta-se 1013,2 hPa ao passar pela altitude de transição. Na descida, ajusta-se o QNH ao passar pelo nível de transição, ou quando o controle determinar.
+rel: met-atm, reg-vfrifr, met-pres
+form: Tabela (altitude de transição de 6.000 ft): QNH de 995,1 a 1013,2 = FL070; de 1013,3 a 1031,6 = FL065; de 1031,7 a 1050,3 = FL060 ;; Cada faixa de QNH mais baixa acrescenta 500 ft ao nível de transição
+ex: Altitude de transição de 5.000 ft e QNH 1020: nível de transição FL055. ;; Mesma altitude de transição e QNH 1000: FL060.
+diag: transicao
+apl: Erro de ajuste na transição é causa clássica de desvio de altitude. O ajuste deve ser conferido pelos dois pilotos.
+err: Ajustar 1013,2 hPa no nível de transição durante a subida. ;; Achar que o nível de transição consta da carta.
+peg: Relação entre QNH e nível de transição apresentada como direta. ;; Tabela pedida de memória, como no relato dos candidatos.
+res: QNH: altitude. QFE: altura. QNE: nível de voo. ;; Altitude de transição é fixa; nível de transição varia. ;; QNH maior, nível de transição menor. ;; Subida: 1013,2 na altitude de transição. Descida: QNH no nível de transição.
+
+#M reg-ssr | Transponder, emergências e falha de comunicações
+intro: Códigos especiais, expressões de emergência e declarações de combustível formam um vocabulário pequeno, de memorização obrigatória.
+def: 7500 = interferência ilícita ;; 7600 = falha de comunicações ;; 7700 = emergência ;; MAYDAY = socorro: perigo grave e iminente, com necessidade de auxílio imediato ;; PAN PAN = urgência: condição que afeta a segurança, sem necessidade de auxílio imediato ;; MINIMUM FUEL = aviso de que qualquer atraso pode levar a pouso abaixo da reserva final ;; MAYDAY FUEL = emergência de combustível
+exp: MINIMUM FUEL não é emergência e não garante prioridade. Informa que a aeronave está comprometida com um aeródromo e não suporta mudanças. MAYDAY FUEL é declarado quando o combustível previsto no pouso, no aeródromo mais próximo em que se possa pousar com segurança, for inferior à reserva final. ¶ Falha de comunicações em voo IFR: em condições visuais, prosseguir visual, pousar no aeródromo adequado mais próximo e informar. Em condições por instrumentos, seguir o plano de voo em vigor, com os tempos e níveis da regulamentação. ¶ Segundo a AIP Brasil, o transponder com reporte de altitude é exigido nas classes A a E e, na classe G, acima do FL100. A frequência de emergência é 121,5 MHz.
+rel: reg-ats, reg-com, sis-121
+apl: Declarar cedo e com a expressão correta dá ao controle tempo para agir. A hesitação em declarar MINIMUM FUEL é um fator recorrente em ocorrências.
+err: Tratar MINIMUM FUEL como pedido de prioridade. ;; Trocar 7500 e 7700.
+peg: Códigos em ordem embaralhada. ;; MAYDAY e PAN PAN com definições invertidas.
+res: 7500, 7600, 7700: interferência, rádio, emergência. ;; MAYDAY: socorro. PAN PAN: urgência. ;; MINIMUM FUEL avisa; MAYDAY FUEL é emergência. ;; Falha de rádio em condições visuais: pousar no aeródromo adequado mais próximo.
+
+#M reg-sinais | Sinais luminosos e luzes de aeronaves
+intro: A tabela de sinais luminosos da torre é pequena e simétrica. O mesmo sinal tem um significado para aeronave em voo e outro para aeronave no solo.
+def: Verde contínuo = em voo, livre pouso; no solo, livre decolagem ;; Verde intermitente = em voo, regresse para pousar; no solo, livre táxi ;; Vermelho contínuo = em voo, dê passagem e continue no circuito; no solo, pare ;; Vermelho intermitente = em voo, aeródromo impraticável, não pouse; no solo, afaste-se da área de pouso em uso ;; Branco intermitente = em voo, pouse neste aeródromo e dirija-se ao pátio; no solo, regresse ao ponto de partida
+exp: A lógica ajuda a memorizar. Verde autoriza. Vermelho proíbe ou manda esperar. Contínuo trata da pista: pousar, decolar, parar. Intermitente trata de movimento: regressar, taxiar, afastar-se. ¶ Não existe branco contínuo na tabela. O sinal pirotécnico vermelho significa, apesar de instruções anteriores, não pousar por enquanto. ¶ Luzes de navegação: vermelha na asa esquerda, verde na direita e branca na cauda. À noite, a combinação de cores vistas indica a posição relativa e o sentido da outra aeronave.
+rel: reg-regras, reg-ssr, reg-ad
+diag: sinais
+apl: Os sinais são o meio de comunicação da torre com aeronave em falha de rádio. A aeronave acusa recebimento balançando as asas de dia, ou piscando os faróis à noite.
+err: Aplicar a aeronave em voo o significado do solo. ;; Trocar vermelho contínuo e vermelho intermitente.
+peg: Alternativas com o significado correto da cor, mas da outra situação. ;; Menção a branco contínuo.
+res: Verde contínuo: pouso ou decolagem. ;; Verde intermitente: regresse para pousar ou táxi. ;; Vermelho contínuo: dê passagem ou pare. ;; Vermelho intermitente: não pouse ou afaste-se. ;; Branco intermitente: pouse e vá ao pátio, ou regresse ao ponto de partida.
+
+#M reg-ad | Operações em aeroportos e baixa visibilidade
+intro: Barras de parada, mínimos de decolagem por RVR e luzes de pista são temas de operação real, que as empresas aéreas gostam de cobrar.
+def: Operações em baixa visibilidade = procedimentos aplicados quando o RVR cai abaixo de valores definidos ;; Barra de parada = fileira de luzes vermelhas embutidas, transversal à pista de táxi, na posição de espera ;; RVR = alcance visual na pista ;; RWYCC = código de condição de pista, de 0 a 6 ;; PAPI = indicador de trajetória de aproximação de precisão
+exp: A AIP Brasil AD 1.1 exige barras de parada em todas as posições de espera da pista para operações com RVR inferior a 350 m. Uma nota admite compensar a ausência por outros meios, como limitar aeronaves e veículos na área de manobras. ¶ Mínimos de decolagem para aviões na tabela geral: 1.600 m sem requisitos especiais; 800 m com sinalização de eixo; e RVR de 500 m, 350 m e 150 m conforme luzes e sensores disponíveis. ¶ A barra acesa nunca é cruzada, mesmo com autorização verbal. Luzes: borda de pista branca, cabeceira verde, fim de pista vermelho; pista de táxi com borda azul e eixo verde. PAPI na rampa: duas vermelhas e duas brancas.
+rel: reg-sinais, met-nuvens, nav-ils, prf-pouso
+apl: Em Guarulhos, segundo o relatório desta pesquisa, a publicação do aeroporto prevê rotas padronizadas com RVR abaixo de 400 m e um movimento por vez entre 400 m e 200 m. A pergunta relatada pelos candidatos sobre esse cenário chegou truncada.
+err: Cruzar barra de parada acesa por ter ouvido a autorização. ;; Confundir o RVR de 350 m das barras com o de 550 m da categoria I.
+peg: Autorização de tráfego não é autorização de decolagem. ;; Cores das luzes de táxi invertidas.
+res: Barras de parada abaixo de RVR 350 m. ;; Barra acesa não se cruza. ;; Decolagem: 1.600 m, 800 m e RVR 500, 350 e 150 m. ;; RWYCC: 6 seca, 0 frenagem menor que ruim. ;; PAPI: duas vermelhas e duas brancas.
+
+#M reg-com | Comunicações, AIP e publicações
+intro: Fraseologia padronizada e publicações atualizadas são barreiras contra o mal-entendido. A prova cobra o que deve ser cotejado e como a informação aeronáutica é organizada.
+def: Cotejamento = repetição, pelo piloto, da autorização ou instrução recebida ;; AIP = publicação de informação aeronáutica, com as partes GEN, ENR e AD ;; NOTAM = aviso de mudança ou perigo cujo conhecimento oportuno é essencial ;; AIRAC = sistema de datas comuns de vigência, a cada 28 dias ;; AIC = circular de informação aeronáutica ;; ROTAER = manual auxiliar de rotas aéreas
+exp: Devem ser cotejados: autorizações de rota; autorizações e instruções para ingressar, pousar, decolar, cruzar e regressar pela pista; pista em uso; ajuste de altímetro; código transponder; instruções de nível, proa e velocidade; nível de transição. ¶ A parte GEN da AIP traz informações gerais e serviços. A ENR traz regras, procedimentos e espaço aéreo. A AD traz os aeródromos. Mudanças operacionais importantes seguem o ciclo AIRAC. ¶ Segundo a AIP Brasil, em aeródromo sem órgão de tráfego aéreo e sem frequência publicada, a coordenação entre aeronaves usa 123,45 MHz.
+rel: reg-ssr, reg-fpl, sis-ing
+apl: O cotejamento fecha o ciclo da comunicação. A consulta de NOTAM e da emenda vigente da AIP faz parte do planejamento de todo voo.
+err: Usar ROGER no lugar do cotejamento. ;; Confundir NOTAM com SIGMET.
+peg: Itens de informação, como vento, apresentados como de cotejamento obrigatório. ;; Sigla AIRAC confundida com AIC.
+res: Autorizações de pista são sempre cotejadas. ;; AIP: GEN, ENR e AD. ;; AIRAC: ciclo de 28 dias. ;; NOTAM: informação temporária e essencial. ;; 123,45 MHz como frequência de coordenação quando não há outra.

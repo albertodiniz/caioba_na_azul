@@ -1,0 +1,4592 @@
+{
+"AER-0001": {
+"correta": "A",
+"alts": {
+"A": "tração",
+"B": "arrasto",
+"C": "peso",
+"D": "sustentação"
+}
+},
+"AER-0002": {
+"correta": "C",
+"alts": {
+"A": "paralela ao vento relativo",
+"B": "paralela à corda da asa",
+"C": "perpendicular ao vento relativo",
+"D": "sempre vertical, oposta ao peso"
+}
+},
+"AER-0003": {
+"correta": "B",
+"alts": {
+"A": "a corda da asa e o eixo longitudinal",
+"B": "a corda do aerofólio e o vento relativo",
+"C": "o eixo longitudinal e o horizonte",
+"D": "a trajetória e o horizonte"
+}
+},
+"AER-0004": {
+"correta": "D",
+"alts": {
+"A": "a densidade aumenta",
+"B": "a pressão estática aumenta",
+"C": "a pressão total aumenta",
+"D": "a pressão estática diminui"
+}
+},
+"AER-0005": {
+"correta": "B",
+"alts": {
+"A": "a vazão de massa é menor que na entrada",
+"B": "a velocidade é máxima e a pressão estática é mínima",
+"C": "velocidade e pressão estática são máximas",
+"D": "a velocidade é mínima e a pressão estática é máxima"
+}
+},
+"AER-0006": {
+"correta": "A",
+"alts": {
+"A": "quadruplica",
+"B": "não se altera",
+"C": "fica oito vezes maior",
+"D": "dobra"
+}
+},
+"AER-0007": {
+"correta": "D",
+"alts": {
+"A": "a tração é igual ao peso",
+"B": "o arrasto é nulo",
+"C": "a sustentação é maior que o peso e a tração é maior que o arrasto",
+"D": "a sustentação equilibra o peso e a tração equilibra o arrasto"
+}
+},
+"AER-0008": {
+"correta": "C",
+"alts": {
+"A": "perpendicular à trajetória",
+"B": "sempre horizontal",
+"C": "o escoamento do ar em relação ao aerofólio, paralelo à trajetória e de sentido oposto ao do deslocamento",
+"D": "o vento meteorológico medido na superfície"
+}
+},
+"AER-0009": {
+"correta": "C",
+"alts": {
+"A": "só existe em velocidades supersônicas",
+"B": "produz menos arrasto de atrito e separa-se mais cedo",
+"C": "produz mais arrasto de atrito, mas resiste melhor à separação",
+"D": "não tem contato com a superfície"
+}
+},
+"AER-0010": {
+"correta": "B",
+"alts": {
+"A": "descarregar eletricidade estática",
+"B": "energizar a camada limite e retardar a separação do escoamento",
+"C": "reduzir o arrasto de atrito em cruzeiro",
+"D": "aumentar a estabilidade direcional"
+}
+},
+"AER-0011": {
+"correta": "A",
+"alts": {
+"A": "o ângulo de ataque crítico é excedido, qualquer que seja a velocidade ou a atitude",
+"B": "a velocidade indicada cai abaixo de um valor fixo, qualquer que seja o fator de carga",
+"C": "a potência é reduzida a marcha lenta",
+"D": "o nariz fica acima do horizonte"
+}
+},
+"AER-0012": {
+"correta": "D",
+"alts": {
+"A": "1,15 g e 7%",
+"B": "1,41 g e 41%",
+"C": "2 g e 100%",
+"D": "2 g e 41%"
+}
+},
+"AER-0013": {
+"correta": "B",
+"alts": {
+"A": "aumenta com o quadrado da velocidade",
+"B": "é maior em baixas velocidades e grandes ângulos de ataque, e diminui com o aumento da velocidade",
+"C": "não depende da sustentação",
+"D": "só existe em regime transônico"
+}
+},
+"AER-0014": {
+"correta": "A",
+"alts": {
+"A": "pesada, em configuração limpa e em baixa velocidade",
+"B": "leve, com flapes estendidos e em alta velocidade",
+"C": "no solo, com reversores acionados",
+"D": "em cruzeiro em grande altitude, em qualquer peso"
+}
+},
+"AER-0015": {
+"correta": "C",
+"alts": {
+"A": "redução da sustentação para um mesmo ângulo de ataque",
+"B": "aumento do arrasto induzido",
+"C": "redução do arrasto induzido",
+"D": "aumento da velocidade de estol"
+}
+},
+"AER-0016": {
+"correta": "D",
+"alts": {
+"A": "indiferente",
+"B": "dinâmico",
+"C": "instável",
+"D": "estável"
+}
+},
+"AER-0017": {
+"correta": "A",
+"alts": {
+"A": "estabilidade estática positiva e estabilidade dinâmica positiva",
+"B": "estabilidade estática positiva e dinâmica negativa",
+"C": "estabilidade neutra",
+"D": "estabilidade estática negativa e dinâmica positiva"
+}
+},
+"AER-0018": {
+"correta": "D",
+"alts": {
+"A": "longitudinal (rolamento), e é proporcionada pelo diedro",
+"B": "lateral, e é proporcionada pelos ailerons",
+"C": "vertical (guinada), e é proporcionada pela deriva",
+"D": "lateral (arfagem), e é proporcionada principalmente pelo estabilizador horizontal"
+}
+},
+"AER-0019": {
+"correta": "B",
+"alts": {
+"A": "o estabilizador horizontal e a posição dianteira do CG",
+"B": "o diedro positivo e o enflechamento das asas",
+"C": "a área da deriva e o comprimento da fuselagem traseira",
+"D": "os spoilers e os slats"
+}
+},
+"AER-0020": {
+"correta": "C",
+"alts": {
+"A": "de rolamento puro, causada por rajadas simétricas",
+"B": "exclusivamente de arfagem, de longo período",
+"C": "acoplada de rolamento e guinada, que surge quando a estabilidade lateral é forte em relação à estabilidade direcional",
+"D": "divergente e lenta em espiral, causada por estabilidade direcional excessiva"
+}
+},
+"AER-0021": {
+"correta": "A",
+"alts": {
+"A": "yaw damper",
+"B": "stick pusher",
+"C": "Mach trim",
+"D": "autothrottle"
+}
+},
+"AER-0022": {
+"correta": "D",
+"alts": {
+"A": "aviões com deriva muito grande e asas sem diedro",
+"B": "aviões de asa reta em baixa altitude",
+"C": "qualquer avião durante a corrida de decolagem",
+"D": "aviões de asas enflechadas voando em grande altitude"
+}
+},
+"AER-0023": {
+"correta": "B",
+"alts": {
+"A": "exatamente sobre o ponto neutro",
+"B": "à frente do ponto neutro",
+"C": "atrás do ponto neutro",
+"D": "atrás do limite traseiro de CG"
+}
+},
+"AER-0025": {
+"correta": "C",
+"alts": {
+"A": "0,80",
+"B": "1,33",
+"C": "0,75",
+"D": "0,60"
+}
+},
+"AER-0026": {
+"correta": "A",
+"alts": {
+"A": "apenas da temperatura",
+"B": "apenas da pressão",
+"C": "da densidade e da umidade, mas não da temperatura",
+"D": "da altitude, qualquer que seja a temperatura"
+}
+},
+"AER-0027": {
+"correta": "D",
+"alts": {
+"A": "742 kt",
+"B": "293 kt",
+"C": "661 kt",
+"D": "574 kt"
+}
+},
+"AER-0028": {
+"correta": "C",
+"alts": {
+"A": "725 kt",
+"B": "500 kt",
+"C": "464 kt",
+"D": "580 kt"
+}
+},
+"AER-0029": {
+"correta": "B",
+"alts": {
+"A": "a velocidade verdadeira permanece constante",
+"B": "a velocidade verdadeira e o número de Mach aumentam",
+"C": "a velocidade verdadeira aumenta e o número de Mach diminui",
+"D": "a velocidade verdadeira e o número de Mach diminuem"
+}
+},
+"AER-0030": {
+"correta": "B",
+"alts": {
+"A": "a velocidade verdadeira aumenta e a calibrada diminui",
+"B": "a velocidade verdadeira e a velocidade calibrada diminuem",
+"C": "a velocidade verdadeira permanece constante",
+"D": "a velocidade verdadeira e a velocidade calibrada aumentam"
+}
+},
+"AER-0031": {
+"correta": "A",
+"alts": {
+"A": "transônico",
+"B": "subsônico",
+"C": "supersônico",
+"D": "hipersônico"
+}
+},
+"AER-0032": {
+"correta": "D",
+"alts": {
+"A": "número de Mach de voo igual a 1",
+"B": "número de Mach em que toda a aeronave está em escoamento supersônico",
+"C": "número de Mach máximo operacional",
+"D": "menor número de Mach de voo em que o escoamento local atinge a velocidade do som em algum ponto da aeronave"
+}
+},
+"AER-0033": {
+"correta": "C",
+"alts": {
+"A": "stall warning",
+"B": "yaw damper",
+"C": "Mach trim",
+"D": "speed brake"
+}
+},
+"AER-0034": {
+"correta": "C",
+"alts": {
+"A": "falha do yaw damper",
+"B": "aumento da sustentação nas pontas das asas",
+"C": "recuo do centro de pressão e alteração do escoamento sobre a cauda, com a formação de ondas de choque acima do Mach crítico",
+"D": "avanço do centro de gravidade pelo consumo de combustível"
+}
+},
+"AER-0035": {
+"correta": "B",
+"alts": {
+"A": "aumentar a sustentação em baixa velocidade",
+"B": "aumentar o número de Mach crítico",
+"C": "reduzir o peso estrutural",
+"D": "melhorar as características de estol"
+}
+},
+"AER-0036": {
+"correta": "D",
+"alts": {
+"A": "redução da velocidade de estol",
+"B": "estol de raiz, com forte tendência de picar",
+"C": "aumento do amortecimento do Dutch roll",
+"D": "estol de ponta de asa, com deslocamento do centro de pressão para a frente e tendência de cabrar"
+}
+},
+"AER-0037": {
+"correta": "A",
+"alts": {
+"A": "passa de supersônico a subsônico, com aumento de pressão estática, densidade e temperatura",
+"B": "não sofre alteração de energia",
+"C": "permanece supersônico, apenas mudando de direção",
+"D": "passa de subsônico a supersônico, com queda de pressão"
+}
+},
+"AER-0038": {
+"correta": "C",
+"alts": {
+"A": "90°",
+"B": "60°",
+"C": "30°",
+"D": "45°"
+}
+},
+"AER-0039": {
+"correta": "B",
+"alts": {
+"A": "ponto neutro",
+"B": "coffin corner",
+"C": "altitude de transição",
+"D": "pista balanceada"
+}
+},
+"AER-0040": {
+"correta": "A",
+"alts": {
+"A": "de onda",
+"B": "induzido",
+"C": "de atrito",
+"D": "de interferência"
+}
+},
+"AER-0041": {
+"correta": "D",
+"alts": {
+"A": "da área da asa",
+"B": "da densidade do ar e da velocidade",
+"C": "do peso da aeronave",
+"D": "do ângulo de ataque e da forma do aerofólio"
+}
+},
+"AER-0042": {
+"correta": "A",
+"alts": {
+"A": "aumentar o ângulo de ataque, para elevar o coeficiente de sustentação",
+"B": "diminuir o ângulo de ataque",
+"C": "manter o ângulo de ataque constante",
+"D": "recolher os flapes para aumentar a sustentação"
+}
+},
+"AER-0043": {
+"correta": "C",
+"alts": {
+"A": "coincide sempre com o bordo de fuga",
+"B": "permanece fixo no centro de gravidade",
+"C": "desloca-se para a frente",
+"D": "desloca-se para trás"
+}
+},
+"AER-0044": {
+"correta": "B",
+"alts": {
+"A": "a sustentação é igual ao peso, e a tração é igual ao arrasto",
+"B": "a sustentação é ligeiramente menor que o peso, e a tração supera o arrasto",
+"C": "a sustentação é maior que o peso, e a tração é igual ao arrasto",
+"D": "a sustentação é nula, e a tração equilibra o peso"
+}
+},
+"AER-0045": {
+"correta": "D",
+"alts": {
+"A": "existe apenas quando a asa produz sustentação",
+"B": "diminui com o aumento da velocidade",
+"C": "surge somente em voo supersônico",
+"D": "aumenta com o quadrado da velocidade e reúne o arrasto de forma, de atrito e de interferência"
+}
+},
+"AER-0046": {
+"correta": "B",
+"alts": {
+"A": "o arrasto parasita é máximo",
+"B": "o arrasto induzido é igual ao arrasto parasita, e a razão entre sustentação e arrasto é máxima",
+"C": "a razão entre sustentação e arrasto é mínima",
+"D": "o arrasto induzido é nulo"
+}
+},
+"AER-0047": {
+"correta": "A",
+"alts": {
+"A": "reduzir o arrasto induzido, enfraquecendo os vórtices de ponta de asa",
+"B": "energizar a camada limite sobre a asa",
+"C": "aumentar o arrasto para a descida",
+"D": "aumentar o número de Mach crítico"
+}
+},
+"AER-0048": {
+"correta": "C",
+"alts": {
+"A": "120 kt",
+"B": "101 kt",
+"C": "143 kt",
+"D": "169 kt"
+}
+},
+"AER-0049": {
+"correta": "D",
+"alts": {
+"A": "pelos flapes",
+"B": "pelo estabilizador horizontal",
+"C": "pelo diedro das asas",
+"D": "pelo estabilizador vertical"
+}
+},
+"AER-0050": {
+"correta": "D",
+"alts": {
+"A": "que leva a uma espiral descendente cada vez mais fechada",
+"B": "de curto período, com variação rápida do ângulo de ataque",
+"C": "combinada de rolamento e guinada",
+"D": "de longo período, com troca lenta entre velocidade e altitude e ângulo de ataque praticamente constante"
+}
+},
+"AER-0051": {
+"correta": "B",
+"alts": {
+"A": "Mach tuck",
+"B": "instabilidade espiral",
+"C": "fugoide",
+"D": "Dutch roll"
+}
+},
+"AER-0052": {
+"correta": "C",
+"alts": {
+"A": "a asa alta gera mais sustentação e aumenta a inclinação",
+"B": "as duas asas mantêm a mesma sustentação",
+"C": "a asa baixa recebe o escoamento com maior ângulo de ataque, gera mais sustentação e tende a nivelar as asas",
+"D": "o estabilizador horizontal produz o momento de rolamento"
+}
+},
+"AER-0053": {
+"correta": "A",
+"alts": {
+"A": "da relação entre a pressão de impacto e a pressão estática",
+"B": "apenas da temperatura do ar externo",
+"C": "da diferença entre a velocidade em relação ao solo e o vento",
+"D": "apenas da pressão estática"
+}
+},
+"AER-0054": {
+"correta": "A",
+"alts": {
+"A": "indicada, calibrada, equivalente e verdadeira",
+"B": "indicada, equivalente, calibrada e verdadeira",
+"C": "indicada, verdadeira, calibrada e equivalente",
+"D": "calibrada, indicada, verdadeira e equivalente"
+}
+},
+"AER-0055": {
+"correta": "B",
+"alts": {
+"A": "teto de serviço",
+"B": "altitude de crossover",
+"C": "altitude de transição",
+"D": "nível ótimo de cruzeiro"
+}
+},
+"AER-0056": {
+"correta": "C",
+"alts": {
+"A": "apenas pela VMO, em qualquer altitude",
+"B": "pela velocidade de manobra, em qualquer altitude",
+"C": "pela VMO em altitudes mais baixas e pelo MMO em altitudes mais altas",
+"D": "apenas pelo MMO, em qualquer altitude"
+}
+},
+"AER-0057": {
+"correta": "D",
+"alts": {
+"A": "pelo acúmulo de gelo no bordo de ataque",
+"B": "pela vibração dos motores em regime máximo",
+"C": "pela aproximação do ângulo de ataque crítico em baixa velocidade",
+"D": "pela separação do escoamento atrás da onda de choque formada sobre a asa"
+}
+},
+"AER-0058": {
+"correta": "D",
+"alts": {
+"A": "acelera o escoamento e reduz a pressão",
+"B": "torna o escoamento sempre subsônico",
+"C": "só se forma em escoamento subsônico",
+"D": "provoca menor perda de energia, e o escoamento atrás dela pode continuar supersônico"
+}
+},
+"AER-0059": {
+"correta": "A",
+"alts": {
+"A": "a velocidade aumenta, e a pressão, a densidade e a temperatura diminuem",
+"B": "a velocidade diminui, e a pressão, a densidade e a temperatura aumentam",
+"C": "nenhuma propriedade do escoamento se altera",
+"D": "a velocidade e a pressão aumentam ao mesmo tempo"
+}
+},
+"AER-0060": {
+"correta": "B",
+"alts": {
+"A": "dispensa sistemas hidráulicos",
+"B": "mantém a autoridade de comando em ampla faixa de velocidade e de centro de gravidade, mesmo quando as ondas de choque reduzem a eficácia do profundor",
+"C": "aumenta o número de Mach crítico da asa",
+"D": "elimina a necessidade de profundor"
+}
+},
+"AER-0061": {
+"correta": "C",
+"alts": {
+"A": "a redução do peso",
+"B": "a redução da altitude",
+"C": "o aumento da altitude, do peso e do fator de carga",
+"D": "a redução do ângulo de inclinação em curva"
+}
+},
+"MET-0001": {
+"correta": "C",
+"alts": {
+"A": "ISA −15 °C",
+"B": "ISA +17 °C",
+"C": "ISA +15 °C",
+"D": "ISA +30 °C"
+}
+},
+"MET-0002": {
+"correta": "B",
+"alts": {
+"A": "0 °C, 1013,25 hPa e gradiente de 3 °C por 1.000 ft",
+"B": "15 °C, 1013,25 hPa e gradiente térmico de cerca de 2 °C por 1.000 ft",
+"C": "20 °C, 1013,25 hPa e gradiente de 2 °C por 1.000 ft",
+"D": "15 °C, 1000 hPa e gradiente de 1 °C por 1.000 ft"
+}
+},
+"MET-0003": {
+"correta": "A",
+"alts": {
+"A": "−56,5 °C",
+"B": "−65,5 °C",
+"C": "−44,5 °C",
+"D": "−36,5 °C"
+}
+},
+"MET-0004": {
+"correta": "D",
+"alts": {
+"A": "2.200 ft",
+"B": "3.513 ft",
+"C": "2.500 ft",
+"D": "2.800 ft"
+}
+},
+"MET-0005": {
+"correta": "A",
+"alts": {
+"A": "5.400 ft",
+"B": "6.480 ft",
+"C": "600 ft",
+"D": "3.000 ft"
+}
+},
+"MET-0006": {
+"correta": "B",
+"alts": {
+"A": "a umidade diminui e a pressão aumenta",
+"B": "a temperatura aumenta, a pressão diminui ou a umidade aumenta",
+"C": "a temperatura e a pressão aumentam na mesma proporção",
+"D": "a temperatura diminui e a pressão aumenta"
+}
+},
+"MET-0007": {
+"correta": "D",
+"alts": {
+"A": "mesosfera",
+"B": "estratosfera",
+"C": "tropopausa",
+"D": "troposfera"
+}
+},
+"MET-0008": {
+"correta": "C",
+"alts": {
+"A": "constante em 11 km em qualquer latitude",
+"B": "mais baixa no verão do que no inverno",
+"C": "mais alta e mais fria sobre o equador do que sobre os polos",
+"D": "mais alta e mais quente sobre os polos"
+}
+},
+"MET-0009": {
+"correta": "A",
+"alts": {
+"A": "ISA +10 °C",
+"B": "ISA +5 °C",
+"C": "ISA 0 °C",
+"D": "ISA −10 °C"
+}
+},
+"MET-0010": {
+"correta": "D",
+"alts": {
+"A": "26 °C",
+"B": "42 °C",
+"C": "7 °C",
+"D": "28 °C"
+}
+},
+"MET-0011": {
+"correta": "B",
+"alts": {
+"A": "2.750 m",
+"B": "1.000 m",
+"C": "800 m",
+"D": "3.200 m"
+}
+},
+"MET-0012": {
+"correta": "C",
+"alts": {
+"A": "do ar medida por um termômetro de bulbo seco",
+"B": "em que a água congela em qualquer altitude",
+"C": "até a qual o ar deve ser resfriado, à pressão constante, para ficar saturado",
+"D": "mínima prevista para o período noturno"
+}
+},
+"MET-0013": {
+"correta": "C",
+"alts": {
+"A": "é sempre igual ao ponto de orvalho",
+"B": "não depende da temperatura",
+"C": "aumenta quando a temperatura diminui",
+"D": "aumenta quando a temperatura aumenta"
+}
+},
+"MET-0014": {
+"correta": "A",
+"alts": {
+"A": "formação de nevoeiro ou de nuvens baixas",
+"B": "redução da umidade relativa",
+"C": "formação de cumulonimbus",
+"D": "aumento da visibilidade"
+}
+},
+"MET-0015": {
+"correta": "B",
+"alts": {
+"A": "10 °C",
+"B": "24 °C",
+"C": "4 °C",
+"D": "46 °C"
+}
+},
+"MET-0016": {
+"correta": "D",
+"alts": {
+"A": "2 °C por 1.000 ft (0,65 °C por 100 m)",
+"B": "1,5 °C por 1.000 ft (0,5 °C por 100 m)",
+"C": "0,5 °C por 1.000 ft",
+"D": "3 °C por 1.000 ft (1 °C por 100 m)"
+}
+},
+"MET-0017": {
+"correta": "B",
+"alts": {
+"A": "o ar saturado é mais denso e sobe mais devagar",
+"B": "a condensação libera calor latente, que reduz o resfriamento da parcela",
+"C": "a parcela troca calor com o ar ao redor",
+"D": "a pressão deixa de diminuir com a altitude dentro da nuvem"
+}
+},
+"MET-0018": {
+"correta": "C",
+"alts": {
+"A": "neutra",
+"B": "absolutamente estável",
+"C": "absolutamente instável",
+"D": "condicionalmente instável"
+}
+},
+"MET-0019": {
+"correta": "A",
+"alts": {
+"A": "nuvens estratiformes, precipitação contínua, ar calmo e visibilidade restrita",
+"B": "trovoadas, turbulência forte e visibilidade ilimitada",
+"C": "nuvens cumuliformes, precipitação contínua e nevoeiro",
+"D": "nuvens cumuliformes, pancadas e boa visibilidade"
+}
+},
+"MET-0020": {
+"correta": "D",
+"alts": {
+"A": "ausência de cortante de vento",
+"B": "forte convecção e formação de cumulonimbus",
+"C": "excelente visibilidade na camada abaixo dela",
+"D": "forte estabilidade, com retenção de névoa, fumaça e nevoeiro abaixo dela"
+}
+},
+"MET-0021": {
+"correta": "B",
+"alts": {
+"A": "Área alongada de alta pressão, com isóbaras abertas e pressões que diminuem para a periferia",
+"B": "Área alongada de baixa pressão, com isóbaras abertas e pressões que aumentam do eixo para a periferia",
+"C": "Sistema fechado de alta pressão",
+"D": "Região de pressão uniforme entre duas altas e duas baixas"
+}
+},
+"MET-0022": {
+"correta": "D",
+"alts": {
+"A": "fechado, de alta pressão, com ventos convergentes",
+"B": "fechado, de baixa pressão, com ar descendente",
+"C": "aberto, de baixa pressão, em que as pressões aumentam para a periferia",
+"D": "aberto, de alta pressão, em que as pressões diminuem do eixo para a periferia"
+}
+},
+"MET-0023": {
+"correta": "A",
+"alts": {
+"A": "no sentido horário e convergente",
+"B": "no sentido anti-horário e convergente",
+"C": "no sentido anti-horário e divergente",
+"D": "no sentido horário e divergente"
+}
+},
+"MET-0024": {
+"correta": "C",
+"alts": {
+"A": "ar descendente, convergência e chuva contínua",
+"B": "ar ascendente, convergência e nebulosidade extensa",
+"C": "ar descendente, divergência à superfície e tempo geralmente bom",
+"D": "ar ascendente, divergência e trovoadas"
+}
+},
+"MET-0025": {
+"correta": "C",
+"alts": {
+"A": "voando em direção a uma área de alta pressão, e a altitude verdadeira está aumentando",
+"B": "voando em direção a uma baixa, e a altitude verdadeira está aumentando",
+"C": "voando em direção a uma área de baixa pressão, e a altitude verdadeira está diminuindo",
+"D": "voando ao longo de uma isóbara, sem variação de altitude verdadeira"
+}
+},
+"MET-0026": {
+"correta": "B",
+"alts": {
+"A": "isoípsas",
+"B": "isóbaras",
+"C": "isógonas",
+"D": "isotermas"
+}
+},
+"MET-0027": {
+"correta": "D",
+"alts": {
+"A": "desvia o ar para a direita, é máxima no equador e nula nos polos",
+"B": "atua somente sobre ar parado",
+"C": "desvia o ar para a esquerda e é máxima no equador",
+"D": "desvia o ar em movimento para a esquerda, é nula no equador e máxima nos polos"
+}
+},
+"MET-0028": {
+"correta": "A",
+"alts": {
+"A": "geostrófico",
+"B": "de gradiente",
+"C": "barostrófico",
+"D": "de superfície"
+}
+},
+"MET-0029": {
+"correta": "C",
+"alts": {
+"A": "sopra paralelo às isóbaras retas por equilíbrio com a força de Coriolis",
+"B": "sopra paralelo às isóbaras curvas com ação da força centrífuga",
+"C": "é causado apenas pela força do gradiente de pressão e flui da alta para a baixa, perpendicular às isóbaras",
+"D": "ocorre principalmente em altas latitudes"
+}
+},
+"MET-0030": {
+"correta": "B",
+"alts": {
+"A": "mais forte e paralelo às isóbaras",
+"B": "mais fraco e cruza as isóbaras em direção à baixa pressão",
+"C": "igual em direção e velocidade",
+"D": "mais fraco e cruza as isóbaras em direção à alta pressão"
+}
+},
+"MET-0031": {
+"correta": "D",
+"alts": {
+"A": "durante a noite, soprando da terra para o mar",
+"B": "somente com passagem de frente fria",
+"C": "durante o dia, soprando da terra para o mar",
+"D": "durante o dia, soprando do mar para a terra"
+}
+},
+"MET-0032": {
+"correta": "A",
+"alts": {
+"A": "ocorre próximo à tropopausa, e a turbulência de céu claro é mais provável no seu lado frio (polar)",
+"B": "ocorre junto à superfície, associada às brisas",
+"C": "ocorre na estratosfera média, sem relação com turbulência",
+"D": "sopra sempre de leste para oeste nas latitudes médias"
+}
+},
+"MET-0033": {
+"correta": "C",
+"alts": {
+"A": "mínima",
+"B": "máxima",
+"C": "predominante",
+"D": "oblíqua"
+}
+},
+"MET-0034": {
+"correta": "A",
+"alts": {
+"A": "no nevoeiro a visibilidade é inferior a 1.000 m e na névoa úmida fica entre 1.000 m e 5.000 m",
+"B": "o nevoeiro só ocorre com temperatura negativa",
+"C": "no nevoeiro a visibilidade é inferior a 5.000 m e na névoa úmida, inferior a 10 km",
+"D": "o nevoeiro é formado por partículas sólidas e a névoa úmida por gotículas"
+}
+},
+"MET-0035": {
+"correta": "D",
+"alts": {
+"A": "ar quente e úmido deslocando-se sobre superfície fria, com vento moderado",
+"B": "ar frio deslocando-se sobre água quente",
+"C": "céu encoberto e vento forte",
+"D": "noite de céu claro, vento fraco e ar úmido sobre a terra"
+}
+},
+"MET-0036": {
+"correta": "B",
+"alts": {
+"A": "Cumulonimbus",
+"B": "Nimbostratus",
+"C": "Altocumulus",
+"D": "Cirrostratus"
+}
+},
+"MET-0037": {
+"correta": "B",
+"alts": {
+"A": "stratus e stratocumulus",
+"B": "cirrus, cirrocumulus e cirrostratus",
+"C": "altocumulus e altostratus",
+"D": "cumulus e cumulonimbus"
+}
+},
+"MET-0038": {
+"correta": "C",
+"alts": {
+"A": "a visibilidade observada da torre em direção à cabeceira",
+"B": "a maior visibilidade em pelo menos metade do horizonte do aeródromo",
+"C": "a distância até a qual o piloto, sobre o eixo da pista, pode ver a sinalização ou as luzes que a delimitam ou identificam seu eixo",
+"D": "a visibilidade vertical em céu obscurecido"
+}
+},
+"MET-0039": {
+"correta": "D",
+"alts": {
+"A": "de 3 a 4 oitavos (SCT)",
+"B": "qualquer fração do céu, inclusive FEW",
+"C": "todo o céu (somente OVC)",
+"D": "mais da metade do céu (BKN ou OVC), abaixo de 20.000 ft"
+}
+},
+"MET-0040": {
+"correta": "A",
+"alts": {
+"A": "nuvens cumuliformes e pancadas, seguidas de queda de temperatura, aumento de pressão e vento do quadrante sul",
+"B": "ausência de nebulosidade, pela subsidência do ar frio",
+"C": "nuvens estratiformes extensas, chuva contínua e aumento da temperatura",
+"D": "queda de pressão contínua e vento do quadrante norte após a passagem"
+}
+},
+"MET-0041": {
+"correta": "A",
+"alts": {
+"A": "cirrus, cirrostratus, altostratus e nimbostratus",
+"B": "cumulus, cumulus congestus e cumulonimbus",
+"C": "nimbostratus, altostratus, cirrostratus e cirrus",
+"D": "stratus, cumulus e cirrus"
+}
+},
+"MET-0042": {
+"correta": "B",
+"alts": {
+"A": "duas massas de ar de mesma temperatura se encontram",
+"B": "a frente fria, mais rápida, alcança a frente quente e eleva o ar quente da superfície",
+"C": "uma frente quente ultrapassa uma frente fria",
+"D": "a frente deixa de se deslocar"
+}
+},
+"MET-0043": {
+"correta": "C",
+"alts": {
+"A": "sem qualquer alteração de suas propriedades",
+"B": "estável, com nuvens estratiformes e nevoeiro",
+"C": "instável nos níveis baixos, com nuvens cumuliformes e boa visibilidade fora das pancadas",
+"D": "estável, com trovoadas embutidas"
+}
+},
+"MET-0044": {
+"correta": "D",
+"alts": {
+"A": "a zona de calmaria equatorial",
+"B": "uma linha de nuvens estratiformes sem precipitação",
+"C": "o próprio limite entre a massa fria e a massa quente",
+"D": "uma faixa de trovoadas organizadas em linha, não frontal, que costuma se formar adiante de uma frente fria"
+}
+},
+"MET-0045": {
+"correta": "A",
+"alts": {
+"A": "correntes ascendentes e descendentes simultâneas e início da precipitação à superfície",
+"B": "ausência de turbulência e de relâmpagos",
+"C": "apenas correntes ascendentes, sem precipitação",
+"D": "predomínio de correntes descendentes e enfraquecimento da célula"
+}
+},
+"MET-0046": {
+"correta": "B",
+"alts": {
+"A": "ar seco, atmosfera estável e inversão térmica",
+"B": "umidade suficiente, atmosfera instável e um mecanismo de levantamento",
+"C": "umidade, atmosfera estável e vento calmo",
+"D": "temperatura negativa à superfície, umidade e subsidência"
+}
+},
+"MET-0047": {
+"correta": "C",
+"alts": {
+"A": "aproximação de frente quente",
+"B": "formação iminente de nevoeiro",
+"C": "ondas de montanha, com possibilidade de turbulência forte e rotores",
+"D": "ar calmo e estável, sem turbulência"
+}
+},
+"MET-0048": {
+"correta": "D",
+"alts": {
+"A": "de céu claro (CAT)",
+"B": "mecânica",
+"C": "de esteira",
+"D": "convectiva (térmica)"
+}
+},
+"MET-0049": {
+"correta": "C",
+"alts": {
+"A": "100 NM",
+"B": "5 NM",
+"C": "20 NM",
+"D": "2 NM"
+}
+},
+"MET-0050": {
+"correta": "B",
+"alts": {
+"A": "a formação de orvalho na pista",
+"B": "a corrente descendente intensa que se espalha junto ao solo (downburst ou microburst)",
+"C": "o halo em torno do Sol",
+"D": "a redução da temperatura no interior da nuvem"
+}
+},
+"MET-0051": {
+"correta": "D",
+"alts": {
+"A": "aumento da velocidade em relação ao solo sem alteração de trajetória",
+"B": "aumento da sustentação e subida acima da trajetória",
+"C": "nenhum efeito, desde que a velocidade indicada seja mantida",
+"D": "afundamento abaixo da trajetória, com perda de energia e de performance"
+}
+},
+"MET-0052": {
+"correta": "A",
+"alts": {
+"A": "variação da direção e/ou da velocidade do vento em uma curta distância, horizontal ou vertical",
+"B": "vento de superfície com velocidade acima de 30 kt",
+"C": "turbulência associada exclusivamente a ondas de montanha",
+"D": "rajada cuja velocidade excede em 10 kt o vento médio"
+}
+},
+"MET-0053": {
+"correta": "A",
+"alts": {
+"A": "vento de proa crescente, corrente descendente e, em seguida, vento de cauda crescente",
+"B": "vento de través constante, sem variação de velocidade indicada",
+"C": "vento de cauda crescente, corrente ascendente e vento de proa crescente",
+"D": "corrente ascendente contínua e aumento da velocidade indicada"
+}
+},
+"MET-0054": {
+"correta": "B",
+"alts": {
+"A": "redução da velocidade indicada e subida",
+"B": "aumento da velocidade indicada e tendência de subir acima da trajetória",
+"C": "nenhuma variação da velocidade indicada",
+"D": "redução da velocidade indicada e afundamento"
+}
+},
+"MET-0055": {
+"correta": "D",
+"alts": {
+"A": "restrita ao interior da nuvem, sem atingir a superfície",
+"B": "permanente sobre regiões montanhosas",
+"C": "extensa, com centenas de quilômetros e duração de várias horas",
+"D": "concentrada, com diâmetro de até cerca de 4 km e duração de poucos minutos"
+}
+},
+"MET-0056": {
+"correta": "C",
+"alts": {
+"A": "somente acima do FL300, em cirrus",
+"B": "com gotículas pequenas, abaixo de −20 °C, em nuvens estratiformes",
+"C": "com gotas grandes super-resfriadas, entre 0 °C e −10 °C, em nuvens cumuliformes ou chuva congelante",
+"D": "por sublimação do vapor em superfície fria, em ar claro"
+}
+},
+"MET-0057": {
+"correta": "A",
+"alts": {
+"A": "as gotículas pequenas congelam instantaneamente ao impacto, aprisionando ar",
+"B": "contém partículas de poeira",
+"C": "as gotas grandes escorrem antes de congelar",
+"D": "é formada por sublimação em ar claro"
+}
+},
+"MET-0058": {
+"correta": "C",
+"alts": {
+"A": "voar acima da tropopausa",
+"B": "ar seco e temperatura abaixo de −40 °C",
+"C": "água visível em estado líquido (nuvem ou precipitação) e temperatura da superfície da aeronave igual ou inferior a 0 °C",
+"D": "temperatura acima de 10 °C e umidade elevada"
+}
+},
+"MET-0059": {
+"correta": "D",
+"alts": {
+"A": "cirrus, no nível de cruzeiro",
+"B": "ar claro e seco a −30 °C",
+"C": "nevoeiro com temperatura de +5 °C",
+"D": "chuva congelante (FZRA), abaixo de uma camada de ar mais quente"
+}
+},
+"MET-0060": {
+"correta": "B",
+"alts": {
+"A": "redução do peso e da velocidade de estol",
+"B": "redução da sustentação máxima e aumento do arrasto, do peso e da velocidade de estol",
+"C": "apenas aumento do peso, sem efeito aerodinâmico",
+"D": "aumento da sustentação e redução do arrasto"
+}
+},
+"MET-0061": {
+"correta": "A",
+"alts": {
+"A": "a combinação de gelo claro e escarcha, formado por gotas de tamanhos variados",
+"B": "gelo formado apenas no carburador",
+"C": "gelo formado somente em solo",
+"D": "a combinação de geada e orvalho"
+}
+},
+"MET-0062": {
+"correta": "C",
+"alts": {
+"A": "Centro Meteorológico Militar (CMM)",
+"B": "Estação Meteorológica de Altitude (EMA)",
+"C": "Estação Meteorológica de Superfície (EMS)",
+"D": "Centro Meteorológico Integrado (CMI) do CIMAER"
+}
+},
+"MET-0063": {
+"correta": "B",
+"alts": {
+"A": "Torre de controle do aeródromo",
+"B": "Centro Meteorológico Integrado (CMI), órgão operacional do CIMAER",
+"C": "Estação Meteorológica de Superfície (EMS)",
+"D": "Estação de Radar Meteorológico (ERM)"
+}
+},
+"MET-0064": {
+"correta": "D",
+"alts": {
+"A": "a Agência Nacional de Aviação Civil (ANAC)",
+"B": "o Instituto Nacional de Meteorologia (INMET)",
+"C": "o Centro de Investigação e Prevenção de Acidentes Aeronáuticos (CENIPA)",
+"D": "o Departamento de Controle do Espaço Aéreo (DECEA)"
+}
+},
+"MET-0065": {
+"correta": "D",
+"alts": {
+"A": "ATIS",
+"B": "GAMET",
+"C": "NOTAM",
+"D": "VOLMET"
+}
+},
+"MET-0066": {
+"correta": "A",
+"alts": {
+"A": "de 090° verdadeiros com 8 kt",
+"B": "de 008° com 90 kt",
+"C": "soprando para 090° com 8 kt",
+"D": "de 090° magnéticos com 8 km/h"
+}
+},
+"MET-0067": {
+"correta": "C",
+"alts": {
+"A": "20.000 ft",
+"B": "800 ft",
+"C": "8.000 ft",
+"D": "2.000 ft"
+}
+},
+"MET-0068": {
+"correta": "B",
+"alts": {
+"A": "velocidade mínima de 12 kt e média de 25 kt",
+"B": "velocidade média de 12 kt e rajadas de 25 kt",
+"C": "velocidade de 12 kt, variando 25° em direção",
+"D": "velocidade de 12 kt à superfície e 25 kt em altitude"
+}
+},
+"MET-0069": {
+"correta": "A",
+"alts": {
+"A": "chuva leve e 4.000 m",
+"B": "chuva forte e 4.000 m",
+"C": "chuvisco e 4 km",
+"D": "chuva recente e 400 m"
+}
+},
+"MET-0070": {
+"correta": "C",
+"alts": {
+"A": "visibilidade de 550 m na direção norte",
+"B": "pista 11 fechada com 550 m interditados",
+"C": "alcance visual na pista 11 de 550 m, sem tendência de variação",
+"D": "alcance visual na pista 11 de 5.500 m, em elevação"
+}
+},
+"MET-0071": {
+"correta": "D",
+"alts": {
+"A": "vento variável de 1 kt",
+"B": "nuvens esparsas a 100 ft",
+"C": "visibilidade vertical de 1.000 ft",
+"D": "céu obscurecido, com visibilidade vertical de 100 ft"
+}
+},
+"MET-0072": {
+"correta": "B",
+"alts": {
+"A": "aviso de fenômeno em rota para uma FIR",
+"B": "informe meteorológico especial, emitido fora do horário regular por variação significativa das condições",
+"C": "informe regular das horas cheias",
+"D": "previsão de aeródromo válida por 30 horas"
+}
+},
+"MET-0073": {
+"correta": "A",
+"alts": {
+"A": "trovoada com chuva forte e poucos cumulonimbus com base a 3.000 ft",
+"B": "tempestade de areia e poucos cirrus a 3.000 ft",
+"C": "trovoada leve com chuva e cumulonimbus encobrindo o céu a 3.000 ft",
+"D": "pancadas de chuva e cumulus congestus a 30.000 ft"
+}
+},
+"MET-0074": {
+"correta": "D",
+"alts": {
+"A": "visibilidade de 5 km ou mais e céu claro",
+"B": "condições visuais para pouso, a critério da torre",
+"C": "visibilidade de 10 km ou mais e total ausência de nuvens em qualquer nível",
+"D": "visibilidade de 10 km ou mais, nenhuma nuvem abaixo de 5.000 ft ou da maior altitude mínima de setor, ausência de CB e TCU e nenhum fenômeno significativo"
+}
+},
+"MET-0075": {
+"correta": "C",
+"alts": {
+"A": "a velocidade do vento varia entre 14 kt e 22 kt",
+"B": "o vento é variável com 140 kt",
+"C": "a direção do vento varia entre 140° e 220°",
+"D": "a visibilidade varia entre 140 m e 220 m"
+}
+},
+"MET-0076": {
+"correta": "B",
+"alts": {
+"A": "nenhuma variação significativa prevista",
+"B": "ausência de nuvens de significado operacional, em situação que não permite usar CAVOK",
+"C": "céu totalmente encoberto",
+"D": "nuvens não detectadas por estação automática"
+}
+},
+"MET-0077": {
+"correta": "B",
+"alts": {
+"A": "RVR de 6.000 m e vento de sudoeste de 15 kt",
+"B": "visibilidade predominante de 6.000 m e visibilidade mínima de 1.500 m no setor sudoeste",
+"C": "visibilidade máxima de 6.000 m e teto de 1.500 ft",
+"D": "visibilidade de 6.000 m a nordeste e de 1.500 m a sudoeste"
+}
+},
+"MET-0078": {
+"correta": "D",
+"alts": {
+"A": "visibilidade vertical reduzida e redução de alcance visual",
+"B": "chuva forte no aeródromo e risco de trovoada",
+"C": "pancadas previstas e chuva prevista para a próxima hora",
+"D": "pancadas na vizinhança do aeródromo e chuva recente"
+}
+},
+"MET-0079": {
+"correta": "C",
+"alts": {
+"A": "do dia 13 ao dia 14, das 12h00 às 18h00 de cada dia",
+"B": "das 10h00 UTC do dia 13 às 10h00 UTC do dia 14",
+"C": "das 12h00 UTC do dia 13 às 18h00 UTC do dia 14",
+"D": "das 13h12 às 14h18 UTC"
+}
+},
+"MET-0080": {
+"correta": "A",
+"alts": {
+"A": "29 °C, às 18h00 UTC do dia 13",
+"B": "29 °C, às 13h18 UTC",
+"C": "17 °C, às 09h00 UTC do dia 14",
+"D": "18 °C, no dia 29"
+}
+},
+"MET-0081": {
+"correta": "A",
+"alts": {
+"A": "as condições mudarão gradualmente entre 20h00 e 22h00 UTC do dia 13 e, a partir das 22h00, prevalecerão as novas condições",
+"B": "exatamente às 20h00 UTC todas as condições serão substituídas",
+"C": "haverá flutuações temporárias, de menos de uma hora, entre 20h00 e 22h00 UTC",
+"D": "há 20% a 22% de probabilidade de chuva"
+}
+},
+"MET-0082": {
+"correta": "C",
+"alts": {
+"A": "a visibilidade será de 1.500 m durante todo o período",
+"B": "as condições passarão definitivamente a 1.500 m, chuva forte e teto de 500 ft",
+"C": "podem ocorrer flutuações temporárias para visibilidade de 1.500 m, chuva forte e teto de 500 ft, cada uma com duração inferior a uma hora",
+"D": "há 40% de probabilidade de chuva forte"
+}
+},
+"MET-0083": {
+"correta": "B",
+"alts": {
+"A": "visibilidade de 1.500 m, chuva forte e teto de 500 ft",
+"B": "vento de 180° com 8 kt, visibilidade de 10 km ou mais e nuvens esparsas a 3.000 ft",
+"C": "vento de 090° com 10 kt, visibilidade de 4.000 m, chuva e teto de 1.000 ft",
+"D": "vento de 180° com 8 kt, visibilidade de 4.000 m, chuva e teto de 1.000 ft"
+}
+},
+"MET-0084": {
+"correta": "D",
+"alts": {
+"A": "das 17h12 às 14h00 UTC a visibilidade será de 3.000 m",
+"B": "entre 12h00 e 14h00 UTC do dia 17 as condições mudam gradualmente",
+"C": "há probabilidade de redução temporária da visibilidade a partir do dia 17",
+"D": "a partir das 12h14 UTC do dia 17 as condições passam a ser as que seguem o grupo, com visibilidade de 3.000 m, substituindo todas as anteriores"
+}
+},
+"MET-0085": {
+"correta": "B",
+"alts": {
+"A": "visibilidade de 500 m prevista para 40 minutos",
+"B": "probabilidade de 40% de ocorrência temporária, entre 06h00 e 10h00 UTC do dia 14, de visibilidade de 500 m com nevoeiro e visibilidade vertical de 200 ft",
+"C": "certeza de nevoeiro com visibilidade de 500 m durante 40% do período",
+"D": "probabilidade de 40% de mudança definitiva para nevoeiro às 06h00 UTC"
+}
+},
+"MET-0086": {
+"correta": "A",
+"alts": {
+"A": "11 °C, às 09h00 UTC do dia 14",
+"B": "19 °C, às 17h00 UTC do dia 14",
+"C": "14 °C, às 09h00 UTC do dia 11",
+"D": "11 °C, às 14h09 UTC"
+}
+},
+"MET-0087": {
+"correta": "C",
+"alts": {
+"A": "8.000 m",
+"B": "500 m",
+"C": "10 km ou mais",
+"D": "2.500 m"
+}
+},
+"MET-0088": {
+"correta": "D",
+"alts": {
+"A": "previsão corrigida apenas por erro de digitação",
+"B": "previsão emitida por estação automática",
+"C": "previsão cancelada",
+"D": "previsão emendada, que substitui a anteriormente emitida para o mesmo período"
+}
+},
+"MET-0089": {
+"correta": "B",
+"alts": {
+"A": "neve prevista",
+"B": "fim dos fenômenos de tempo significativo",
+"C": "vento de noroeste",
+"D": "ausência de nuvens significativas"
+}
+},
+"MET-0090": {
+"correta": "D",
+"alts": {
+"A": "o aeródromo de Belém (SBBE), com validade de 30 horas",
+"B": "todas as FIR brasileiras, sem prazo de validade",
+"C": "a FIR Amazônica, com validade das 13h18 às 13h22 UTC",
+"D": "a FIR Amazônica, com validade das 18h00 às 22h00 UTC do dia 13"
+}
+},
+"MET-0091": {
+"correta": "A",
+"alts": {
+"A": "trovoadas embutidas em camadas de nuvens, observadas às 17h50 UTC",
+"B": "turbulência severa observada às 17h50 UTC",
+"C": "trovoadas obscurecidas por névoa, previstas para as 17h50 UTC",
+"D": "trovoadas isoladas previstas para as 17h50 UTC"
+}
+},
+"MET-0092": {
+"correta": "C",
+"alts": {
+"A": "topos no FL440, deslocamento não conhecido e nuvens não detectadas",
+"B": "topos a 4.400 ft, estacionário e intensificando",
+"C": "topos no FL440, fenômeno estacionário e sem mudança de intensidade",
+"D": "base no FL440, deslocando-se para norte e enfraquecendo"
+}
+},
+"MET-0093": {
+"correta": "A",
+"alts": {
+"A": "turbulência severa prevista entre o FL280 e o FL380, deslocando-se para leste a 15 kt e intensificando",
+"B": "turbulência moderada prevista no FL280, enfraquecendo",
+"C": "turbulência severa observada do solo ao FL380, estacionária",
+"D": "gelo severo previsto entre o FL280 e o FL380, vindo de leste"
+}
+},
+"MET-0094": {
+"correta": "C",
+"alts": {
+"A": "fenômenos mais severos, que afetam somente aeronaves de grande porte",
+"B": "condições observadas em um único aeródromo",
+"C": "fenômenos de menor intensidade que afetam voos em níveis baixos, como turbulência e gelo moderados",
+"D": "cinzas vulcânicas e ciclones tropicais"
+}
+},
+"MET-0095": {
+"correta": "D",
+"alts": {
+"A": "frequentes, com base no FL450 e topo desconhecido",
+"B": "ocasionais e obscurecidos, entre 450 ft e o solo",
+"C": "isolados, com 45% de cobertura",
+"D": "isolados, embutidos em camadas de nuvens, com topo no FL450 e base abaixo do limite inferior da carta"
+}
+},
+"MET-0096": {
+"correta": "B",
+"alts": {
+"A": "12 horas",
+"B": "4 horas",
+"C": "30 horas",
+"D": "1 hora"
+}
+},
+"MET-0097": {
+"correta": "C",
+"alts": {
+"A": "aeródromo fechado e teto não definido",
+"B": "observação emendada e nuvens não significativas",
+"C": "observação totalmente automatizada, sem intervenção humana, e nenhuma nuvem detectada pelo sistema",
+"D": "observação corrigida e céu encoberto"
+}
+},
+"MET-0098": {
+"correta": "A",
+"alts": {
+"A": "cortante de vento na trajetória de decolagem ou de aproximação da pista 17R",
+"B": "alcance visual na pista 17R abaixo do mínimo",
+"C": "vento de superfície de 17 kt com rajadas",
+"D": "pista 17R molhada com água parada"
+}
+},
+"MET-0099": {
+"correta": "B",
+"alts": {
+"A": "3.000 m, chuvisco e céu sem teto",
+"B": "3.000 m, névoa úmida e teto de 400 ft",
+"C": "3.000 m, nevoeiro e teto de 4.000 ft",
+"D": "300 m, névoa úmida e teto de 400 ft"
+}
+},
+"MET-0100": {
+"correta": "D",
+"alts": {
+"A": "temperatura de −2 °C e ponto de orvalho de 1 °C",
+"B": "temperatura de 2 °C e umidade de 1%",
+"C": "temperatura máxima de 2 °C e mínima de −1 °C",
+"D": "temperatura de 2 °C e ponto de orvalho de −1 °C"
+}
+},
+"MET-0101": {
+"correta": "B",
+"alts": {
+"A": "QFE de 1012 hPa",
+"B": "QNH de 1012 hPa",
+"C": "vento em altitude de 101 kt",
+"D": "altitude pressão de 1.012 ft"
+}
+},
+"MET-0102": {
+"correta": "C",
+"alts": {
+"A": "névoa úmida, formada por gotículas de água",
+"B": "fumaça",
+"C": "névoa seca, formada por partículas sólidas em suspensão",
+"D": "granizo"
+}
+},
+"MET-0103": {
+"correta": "A",
+"alts": {
+"A": "350 m na pista 11, com tendência de diminuição",
+"B": "300 m na pista 11, sem variação",
+"C": "3.500 m na pista 11, com vento de través",
+"D": "350 m na pista 11, com tendência de aumento"
+}
+},
+"MET-0104": {
+"correta": "D",
+"alts": {
+"A": "chuvisco e teto de 2.200 ft",
+"B": "trovoada com chuva e nuvens esparsas a 2.200 ft",
+"C": "chuva contínua forte e cumulonimbus a 22.000 ft",
+"D": "pancada de chuva moderada e poucos cumulus congestus com base a 2.200 ft"
+}
+},
+"MET-0105": {
+"correta": "D",
+"alts": {
+"A": "visibilidade de 8.000 m e nevoeiro",
+"B": "visibilidade de 3.000 m com névoa úmida",
+"C": "visibilidade de 6.000 m, sem tempo significativo e nuvens esparsas a 1.500 ft",
+"D": "visibilidade de 800 m, nevoeiro e céu obscurecido com visibilidade vertical de 200 ft"
+}
+},
+"MET-0106": {
+"correta": "B",
+"alts": {
+"A": "vento de 140° com 5 kt, visibilidade de 3.000 m e névoa úmida",
+"B": "vento de 140° com 5 kt, visibilidade de 6.000 m, sem tempo significativo e nuvens esparsas a 1.500 ft",
+"C": "vento de 140° com 5 kt, visibilidade de 800 m e nevoeiro",
+"D": "vento calmo, visibilidade de 6.000 m e céu obscurecido"
+}
+},
+"MET-0107": {
+"correta": "A",
+"alts": {
+"A": "redução gradual da visibilidade para 3.000 m com névoa úmida, entre 00h00 e 02h00 UTC do dia 14",
+"B": "névoa úmida temporária durante 2 horas no dia 14",
+"C": "visibilidade de 3.000 m entre 14h00 e 14h02 UTC",
+"D": "redução súbita da visibilidade para 3.000 m às 14h00 UTC"
+}
+},
+"MET-0108": {
+"correta": "C",
+"alts": {
+"A": "mudança definitiva para trovoada com chuva às 19h00 UTC",
+"B": "trovoada temporária, com cada ocorrência inferior a 30 minutos",
+"C": "probabilidade de 30% de visibilidade de 4.000 m, trovoada com chuva, teto de 1.500 ft e cumulonimbus",
+"D": "certeza de trovoada durante 30% do período"
+}
+},
+"MET-0109": {
+"correta": "B",
+"alts": {
+"A": "o teto previsto é de 2.000 ft",
+"B": "não há teto previsto, pois as camadas são SCT e FEW",
+"C": "o céu estará sem nuvens",
+"D": "o teto previsto é de 1.500 ft"
+}
+},
+"MET-0110": {
+"correta": "A",
+"alts": {
+"A": "ocorrências temporárias de vento de 240° com 20 kt e rajadas de 35 kt, visibilidade de 5.000 m, pancadas de chuva e teto de 2.000 ft",
+"B": "mudança gradual do vento para 240° até as 22h00 UTC",
+"C": "vento permanente de 240° com 35 kt a partir das 18h00 UTC",
+"D": "probabilidade de 20% de rajadas de 35 kt"
+}
+},
+"MET-0111": {
+"correta": "D",
+"alts": {
+"A": "24 horas",
+"B": "18 horas",
+"C": "6 horas",
+"D": "30 horas"
+}
+},
+"MET-0112": {
+"correta": "C",
+"alts": {
+"A": "gelo moderado em deslocamento para sudoeste a 60 kt",
+"B": "gelo severo observado do solo ao FL100, intensificando",
+"C": "gelo moderado previsto entre o FL060 e o FL100, estacionário e enfraquecendo, na FIR Curitiba",
+"D": "turbulência moderada prevista entre o FL060 e o FL100"
+}
+},
+"MET-0113": {
+"correta": "D",
+"alts": {
+"A": "trovoadas frequentes, enfraquecendo, deslocando-se para oeste",
+"B": "trovoadas isoladas, com base no FL400, vindas de oeste",
+"C": "turbulência severa em linha, estacionária",
+"D": "trovoadas em linha de instabilidade, com topo no FL400, deslocando-se para oeste a 20 kt"
+}
+},
+"MET-0114": {
+"correta": "A",
+"alts": {
+"A": "gelo severo observado às 14h20 UTC, entre o FL140 e o FL200, deslocando-se para nordeste e intensificando",
+"B": "turbulência severa observada entre o FL140 e o FL200",
+"C": "gelo severo previsto para as 14h20 UTC, estacionário",
+"D": "gelo moderado observado entre 1.400 ft e 2.000 ft"
+}
+},
+"MET-0115": {
+"correta": "C",
+"alts": {
+"A": "60 kt",
+"B": "25 kt",
+"C": "110 kt",
+"D": "210 kt"
+}
+},
+"MET-0116": {
+"correta": "B",
+"alts": {
+"A": "gelo moderado entre o FL300 e o FL380",
+"B": "turbulência moderada, normalmente de céu claro, entre o FL300 e o FL380",
+"C": "turbulência moderada entre 300 ft e 380 ft de altura",
+"D": "cumulonimbus com topo no FL380 e base no FL300"
+}
+},
+"MET-0117": {
+"correta": "D",
+"alts": {
+"A": "10.000 ft",
+"B": "30.000 ft",
+"C": "5.000 ft",
+"D": "18.000 ft"
+}
+},
+"MET-0118": {
+"correta": "A",
+"alts": {
+"A": "menor que a indicada",
+"B": "maior que a indicada",
+"C": "independente da temperatura",
+"D": "igual à indicada"
+}
+},
+"MET-0119": {
+"correta": "B",
+"alts": {
+"A": "ISA −15 °C",
+"B": "ISA +5 °C",
+"C": "ISA −5 °C",
+"D": "ISA +20 °C"
+}
+},
+"MET-0120": {
+"correta": "C",
+"alts": {
+"A": "2.700 ft",
+"B": "4.300 ft",
+"C": "3.900 ft",
+"D": "1.500 ft"
+}
+},
+"MET-0121": {
+"correta": "D",
+"alts": {
+"A": "nitrogênio, com 50%, e hidrogênio, com 50%",
+"B": "oxigênio, com 50%, e dióxido de carbono, com 50%",
+"C": "oxigênio, com 78%, e nitrogênio, com 21%",
+"D": "nitrogênio, com 78%, e oxigênio, com 21%"
+}
+},
+"MET-0122": {
+"correta": "A",
+"alts": {
+"A": "corrida mais longa e menor razão de subida, pois motor e asas se comportam como em altitude maior",
+"B": "nenhuma alteração, pois o velocímetro compensa a densidade",
+"C": "corrida mais curta, pois o ar quente gera mais sustentação",
+"D": "velocidade indicada de estol maior"
+}
+},
+"MET-0123": {
+"correta": "C",
+"alts": {
+"A": "aumento de pressão, aquecimento e convergência",
+"B": "aquecimento, redução de vapor e subsidência",
+"C": "resfriamento, acréscimo de vapor d'água e mistura de massas de ar quase saturadas",
+"D": "turbulência, atrito e radiação solar"
+}
+},
+"MET-0124": {
+"correta": "B",
+"alts": {
+"A": "aumento da visibilidade com a queda da temperatura",
+"B": "formação de nevoeiro de radiação",
+"C": "dissipação da umidade por subsidência",
+"D": "formação de cumulonimbus"
+}
+},
+"MET-0125": {
+"correta": "D",
+"alts": {
+"A": "12.000 ft",
+"B": "5.600 ft",
+"C": "1.500 ft",
+"D": "4.800 ft"
+}
+},
+"MET-0126": {
+"correta": "A",
+"alts": {
+"A": "à tarde, sobre terra aquecida pelo sol",
+"B": "de madrugada, sobre terra fria",
+"C": "sobre o mar, em qualquer horário, mais do que sobre a terra",
+"D": "sob camadas espessas de estratos"
+}
+},
+"MET-0127": {
+"correta": "C",
+"alts": {
+"A": "26 °C",
+"B": "22 °C",
+"C": "18 °C",
+"D": "24 °C"
+}
+},
+"MET-0128": {
+"correta": "B",
+"alts": {
+"A": "ar estável",
+"B": "ar instável",
+"C": "inversão térmica de superfície",
+"D": "subsidência em centro de alta pressão"
+}
+},
+"MET-0129": {
+"correta": "A",
+"alts": {
+"A": "no sentido anti-horário e divergente",
+"B": "no sentido horário e convergente",
+"C": "no sentido horário e divergente",
+"D": "no sentido anti-horário e convergente"
+}
+},
+"MET-0130": {
+"correta": "B",
+"alts": {
+"A": "frente",
+"B": "colo",
+"C": "cavado",
+"D": "crista"
+}
+},
+"MET-0131": {
+"correta": "C",
+"alts": {
+"A": "centro de alta pressão, necessariamente",
+"B": "gradiente fraco e ventos calmos",
+"C": "forte gradiente de pressão e ventos fortes",
+"D": "ar estável e nevoeiro"
+}
+},
+"MET-0132": {
+"correta": "D",
+"alts": {
+"A": "não sofre a ação da força de Coriolis",
+"B": "ocorre apenas junto à superfície, por causa do atrito",
+"C": "sopra perpendicularmente às isóbaras",
+"D": "sopra ao longo de isóbaras curvas e inclui o efeito da força centrífuga"
+}
+},
+"MET-0133": {
+"correta": "B",
+"alts": {
+"A": "brisa marítima",
+"B": "catabático",
+"C": "vento geostrófico",
+"D": "anabático"
+}
+},
+"MET-0134": {
+"correta": "C",
+"alts": {
+"A": "da umidade relativa",
+"B": "apenas da altitude",
+"C": "da latitude e da velocidade do vento",
+"D": "apenas da temperatura do ar"
+}
+},
+"MET-0135": {
+"correta": "D",
+"alts": {
+"A": "encosta",
+"B": "radiação",
+"C": "vapor",
+"D": "advecção"
+}
+},
+"MET-0136": {
+"correta": "A",
+"alts": {
+"A": "cirrostratus",
+"B": "cumulonimbus",
+"C": "altocumulus",
+"D": "stratus"
+}
+},
+"MET-0137": {
+"correta": "C",
+"alts": {
+"A": "geada",
+"B": "granizo",
+"C": "virga",
+"D": "orvalho"
+}
+},
+"MET-0138": {
+"correta": "A",
+"alts": {
+"A": "o maior valor de visibilidade alcançado em pelo menos metade do círculo do horizonte do aeródromo",
+"B": "a média aritmética das visibilidades em todas as direções",
+"C": "o menor valor de visibilidade em qualquer direção",
+"D": "a visibilidade medida ao longo da pista em uso"
+}
+},
+"MET-0139": {
+"correta": "D",
+"alts": {
+"A": "aumenta continuamente",
+"B": "aumenta antes e diminui depois",
+"C": "permanece constante",
+"D": "diminui, atinge o mínimo na passagem e volta a subir em seguida"
+}
+},
+"MET-0140": {
+"correta": "B",
+"alts": {
+"A": "inclinação mais íngreme, com nuvens cumuliformes em faixa estreita",
+"B": "inclinação mais suave, com nebulosidade estratiforme em área extensa",
+"C": "inclinação vertical, sem formação de nuvens",
+"D": "a mesma inclinação e o mesmo tipo de nuvem"
+}
+},
+"MET-0141": {
+"correta": "A",
+"alts": {
+"A": "as correntes ascendentes encontram a estabilidade da tropopausa e se espalham horizontalmente",
+"B": "a precipitação empurra o topo para os lados",
+"C": "o ar no topo é mais quente que na base",
+"D": "a nuvem atravessa livremente a estratosfera"
+}
+},
+"MET-0142": {
+"correta": "D",
+"alts": {
+"A": "de esteira, necessariamente",
+"B": "leve",
+"C": "moderada",
+"D": "severa"
+}
+},
+"MET-0143": {
+"correta": "B",
+"alts": {
+"A": "ocorre a máxima intensidade de turbulência e granizo",
+"B": "predominam as correntes descendentes, e a precipitação diminui gradualmente",
+"C": "a nuvem ainda não produz precipitação",
+"D": "existem apenas correntes ascendentes"
+}
+},
+"MET-0144": {
+"correta": "C",
+"alts": {
+"A": "vento forte em ar muito instável, sem camada estável",
+"B": "calmaria e inversão de superfície",
+"C": "vento forte, aproximadamente perpendicular à cordilheira, aumentando com a altitude, em camada de ar estável",
+"D": "vento fraco e paralelo à cordilheira, em ar instável"
+}
+},
+"MET-0145": {
+"correta": "B",
+"alts": {
+"A": "nevoeiro de radiação, por si só",
+"B": "inversões térmicas com vento forte acima delas, passagens de frentes e brisas",
+"C": "alta pressão com ventos uniformes",
+"D": "céu claro com vento calmo em todos os níveis"
+}
+},
+"MET-0146": {
+"correta": "D",
+"alts": {
+"A": "aumento da velocidade indicada e da razão de subida",
+"B": "nenhum efeito, pois a aeronave já está no ar",
+"C": "aumento da velocidade indicada com perda de altitude",
+"D": "queda da velocidade indicada e da razão de subida"
+}
+},
+"MET-0147": {
+"correta": "C",
+"alts": {
+"A": "o vento é fraco e constante",
+"B": "a corrente descendente não atinge o solo",
+"C": "a precipitação evapora antes de atingir o solo, e a corrente descendente chega forte sem chuva visível na superfície",
+"D": "não há nenhuma nuvem convectiva associada"
+}
+},
+"MET-0148": {
+"correta": "A",
+"alts": {
+"A": "0 °C e −15 °C",
+"B": "−40 °C e −60 °C",
+"C": "−25 °C e −40 °C",
+"D": "+10 °C e +5 °C"
+}
+},
+"MET-0149": {
+"correta": "C",
+"alts": {
+"A": "pode ser ignorada, por ter espessura desprezível",
+"B": "melhora o escoamento sobre a asa",
+"C": "deve ser removida antes da decolagem, pois a rugosidade reduz a sustentação e aumenta o arrasto",
+"D": "sai sozinha na corrida de decolagem, sem risco"
+}
+},
+"MET-0150": {
+"correta": "B",
+"alts": {
+"A": "descer para o nível mais baixo possível, em qualquer caso",
+"B": "subir para a camada de ar mais quente que existe acima",
+"C": "ligar as luzes de pouso",
+"D": "manter o nível e reduzir a velocidade"
+}
+},
+"MET-0151": {
+"correta": "D",
+"alts": {
+"A": "operar o serviço VOLMET",
+"B": "confeccionar METAR e SPECI",
+"C": "elaborar TAF e SIGMET",
+"D": "realizar radiossondagens e divulgar as mensagens TEMP e PILOT"
+}
+},
+"MET-0152": {
+"correta": "A",
+"alts": {
+"A": "de hora em hora, com as condições observadas no aeródromo",
+"B": "uma vez por dia",
+"C": "a cada 6 horas, com a previsão para o aeródromo",
+"D": "somente quando há fenômeno severo em rota"
+}
+},
+"NAV-0001": {
+"correta": "D",
+"alts": {
+"A": "25 minutos",
+"B": "4 minutos",
+"C": "40 minutos",
+"D": "15 minutos"
+}
+},
+"NAV-0002": {
+"correta": "C",
+"alts": {
+"A": "3°",
+"B": "30°",
+"C": "2°",
+"D": "0,5°"
+}
+},
+"NAV-0003": {
+"correta": "A",
+"alts": {
+"A": "90 NM",
+"B": "99 NM",
+"C": "30 NM",
+"D": "110 NM"
+}
+},
+"NAV-0004": {
+"correta": "B",
+"alts": {
+"A": "280°",
+"B": "120°",
+"C": "080°",
+"D": "100°"
+}
+},
+"NAV-0005": {
+"correta": "D",
+"alts": {
+"A": "17 kt",
+"B": "20 kt",
+"C": "5 kt",
+"D": "10 kt"
+}
+},
+"NAV-0006": {
+"correta": "C",
+"alts": {
+"A": "a proa da aeronave no momento da leitura",
+"B": "uma marcação magnética em direção à estação",
+"C": "uma marcação magnética que parte da estação",
+"D": "uma marcação verdadeira em direção à estação"
+}
+},
+"NAV-0007": {
+"correta": "A",
+"alts": {
+"A": "rumo magnético para a estação e marcação magnética a partir da estação",
+"B": "pressão ao nível do mar e pressão ao nível do aeródromo",
+"C": "marcação magnética a partir da estação e rumo magnético para a estação",
+"D": "rumo verdadeiro para a estação e marcação verdadeira da estação"
+}
+},
+"NAV-0008": {
+"correta": "B",
+"alts": {
+"A": "100°",
+"B": "140°",
+"C": "320°",
+"D": "060°"
+}
+},
+"NAV-0009": {
+"correta": "B",
+"alts": {
+"A": "a altura da aeronave sobre a estação, em qualquer posição",
+"B": "a distância inclinada entre a aeronave e a estação",
+"C": "a distância horizontal sobre o solo",
+"D": "a distância até a cabeceira da pista em uso"
+}
+},
+"NAV-0010": {
+"correta": "D",
+"alts": {
+"A": "refração costeira",
+"B": "efeito noturno",
+"C": "estática de trovoadas",
+"D": "linha de visada, pois opera em VHF"
+}
+},
+"NAV-0011": {
+"correta": "A",
+"alts": {
+"A": "efeito noturno, refração costeira e interferência de trovoadas",
+"B": "erro de distância inclinada",
+"C": "falsa rampa de planeio",
+"D": "cone de confusão e erro de linha de visada, exclusivamente"
+}
+},
+"NAV-0012": {
+"correta": "C",
+"alts": {
+"A": "090°",
+"B": "180°",
+"C": "360°",
+"D": "270°"
+}
+},
+"NAV-0013": {
+"correta": "C",
+"alts": {
+"A": "glide slope, em VHF, e localizador, em UHF",
+"B": "marcadores e DME",
+"C": "localizador, em VHF, e glide slope, em UHF",
+"D": "VOR e NDB"
+}
+},
+"NAV-0014": {
+"correta": "D",
+"alts": {
+"A": "usa-se exclusivamente NDB",
+"B": "o piloto pode descer abaixo do mínimo sem referências visuais",
+"C": "não há guia vertical, e o mínimo é uma altitude mínima de descida (MDA)",
+"D": "há guia vertical eletrônica, e o mínimo é uma altitude ou altura de decisão (DA/DH)"
+}
+},
+"NAV-0015": {
+"correta": "A",
+"alts": {
+"A": "200 ft, com RVR não inferior a 550 m",
+"B": "50 ft, sem exigência de RVR",
+"C": "500 ft, com visibilidade de 1.600 m",
+"D": "100 ft, com RVR não inferior a 300 m"
+}
+},
+"NAV-0016": {
+"correta": "B",
+"alts": {
+"A": "500 ft",
+"B": "1.500 ft",
+"C": "3.000 ft",
+"D": "900 ft"
+}
+},
+"NAV-0017": {
+"correta": "D",
+"alts": {
+"A": "arremeter imediatamente ao atingir a MDA, antes do ponto de aproximação perdida",
+"B": "descer mais 100 ft para tentar contato visual",
+"C": "continuar a descida até a elevação do aeródromo",
+"D": "manter a MDA até o ponto de aproximação perdida e, sem contato visual, iniciar a arremetida"
+}
+},
+"NAV-0018": {
+"correta": "A",
+"alts": {
+"A": "monitoramento e alerta de performance de navegação a bordo",
+"B": "precisão menor que a RNAV",
+"C": "piloto automático acoplado em todas as fases",
+"D": "uso exclusivo de auxílios em solo"
+}
+},
+"NAV-0019": {
+"correta": "B",
+"alts": {
+"A": "é necessário 1 satélite para navegar",
+"B": "o erro lateral total deve ficar dentro de 1 NM durante pelo menos 95% do tempo de voo",
+"C": "a aeronave deve manter 1.000 ft de separação",
+"D": "há 1 minuto de tolerância nos fixos"
+}
+},
+"NAV-0020": {
+"correta": "C",
+"alts": {
+"A": "piloto, controlador e despachante",
+"B": "latitude, longitude e altitude",
+"C": "infraestrutura de auxílios à navegação, especificação de navegação e aplicação de navegação",
+"D": "VOR, DME e NDB"
+}
+},
+"NAV-0021": {
+"correta": "A",
+"alts": {
+"A": "5 satélites visíveis",
+"B": "4 satélites visíveis",
+"C": "24 satélites visíveis",
+"D": "3 satélites visíveis"
+}
+},
+"NAV-0022": {
+"correta": "D",
+"alts": {
+"A": "de precisão categoria I",
+"B": "visual, sem mínimos publicados",
+"C": "com guia lateral e vertical, voada até uma DA",
+"D": "com guia lateral apenas, voada até uma MDA"
+}
+},
+"NAV-0023": {
+"correta": "C",
+"alts": {
+"A": "as curvas são à direita, e a perna de aproximação dura 4 minutos",
+"B": "não há limite de velocidade",
+"C": "as curvas são à direita, e a perna de afastamento dura 1 minuto até 14.000 ft e 1 minuto e meio acima",
+"D": "as curvas são à esquerda, e a perna de afastamento dura 2 minutos"
+}
+},
+"NAV-0024": {
+"correta": "B",
+"alts": {
+"A": "visual, instrumental e radar",
+"B": "direta, paralela e deslocada",
+"C": "direta, inversa e circular",
+"D": "alta, média e baixa"
+}
+},
+"NAV-0025": {
+"correta": "A",
+"alts": {
+"A": "230 kt",
+"B": "200 kt",
+"C": "280 kt",
+"D": "265 kt"
+}
+},
+"NAV-0026": {
+"correta": "B",
+"alts": {
+"A": "Mach 0,80",
+"B": "Mach 0,83",
+"C": "265 kt",
+"D": "300 kt"
+}
+},
+"NAV-0027": {
+"correta": "D",
+"alts": {
+"A": "1,2%",
+"B": "2,4%",
+"C": "5,0%",
+"D": "3,3%"
+}
+},
+"NAV-0028": {
+"correta": "C",
+"alts": {
+"A": "a carta de aproximação final",
+"B": "um procedimento de saída por instrumentos",
+"C": "uma rota padrão de chegada por instrumentos, que liga a fase de rota ao início da aproximação",
+"D": "uma carta de estacionamento"
+}
+},
+"NAV-0029": {
+"correta": "C",
+"alts": {
+"A": "chegada, espera, final e táxi",
+"B": "final, intermediário, inicial e aproximação perdida",
+"C": "chegada, inicial, intermediário, final e aproximação perdida",
+"D": "inicial, final, intermediário e chegada"
+}
+},
+"NAV-0030": {
+"correta": "B",
+"alts": {
+"A": "100 e 300 ft/min",
+"B": "500 e 1.000 ft/min",
+"C": "1.000 e 2.000 ft/min",
+"D": "2.000 e 3.000 ft/min"
+}
+},
+"NAV-0031": {
+"correta": "A",
+"alts": {
+"A": "25 NM do auxílio ou ponto de referência",
+"B": "100 NM do auxílio",
+"C": "5 NM da cabeceira",
+"D": "10 NM do aeródromo"
+}
+},
+"NAV-0032": {
+"correta": "D",
+"alts": {
+"A": "SID",
+"B": "ADC",
+"C": "ERC",
+"D": "IAC"
+}
+},
+"NAV-0033": {
+"correta": "C",
+"alts": {
+"A": "classe A",
+"B": "classe F",
+"C": "classe D",
+"D": "classe G"
+}
+},
+"NAV-0034": {
+"correta": "A",
+"alts": {
+"A": "separação de obstáculos e recepção adequada dos auxílios à navegação que definem o trecho",
+"B": "apenas separação de obstáculos, sem considerar os auxílios",
+"C": "separação de outras aeronaves",
+"D": "melhor consumo de combustível"
+}
+},
+"NAV-0035": {
+"correta": "D",
+"alts": {
+"A": "12°",
+"B": "2°",
+"C": "20°",
+"D": "5°"
+}
+},
+"NAV-0036": {
+"correta": "B",
+"alts": {
+"A": "1 h 43 min",
+"B": "2 h 00 min",
+"C": "2 h 24 min",
+"D": "1 h 30 min"
+}
+},
+"NAV-0037": {
+"correta": "B",
+"alts": {
+"A": "20° em relação ao curso selecionado",
+"B": "10° ou mais em relação ao curso selecionado",
+"C": "2,5° em relação ao curso selecionado",
+"D": "5° em relação ao curso selecionado"
+}
+},
+"NAV-0038": {
+"correta": "A",
+"alts": {
+"A": "da posição da aeronave em relação à estação e do curso selecionado, e não da proa",
+"B": "da proa da aeronave",
+"C": "da velocidade em relação ao solo",
+"D": "da altitude da aeronave"
+}
+},
+"NAV-0039": {
+"correta": "D",
+"alts": {
+"A": "12 NM",
+"B": "0,2 NM",
+"C": "0 NM",
+"D": "2 NM"
+}
+},
+"NAV-0040": {
+"correta": "C",
+"alts": {
+"A": "a proa da aeronave",
+"B": "a marcação relativa da estação",
+"C": "o QDM, e a cauda indica a radial em que a aeronave se encontra",
+"D": "a radial, e a cauda indica o QDM"
+}
+},
+"NAV-0041": {
+"correta": "A",
+"alts": {
+"A": "700 ft/min",
+"B": "1.400 ft/min",
+"C": "350 ft/min",
+"D": "280 ft/min"
+}
+},
+"NAV-0042": {
+"correta": "B",
+"alts": {
+"A": "0,7° para cada lado do eixo",
+"B": "2,5° para cada lado do eixo, o que o torna cerca de quatro vezes mais sensível que o VOR",
+"C": "10° para cada lado do eixo",
+"D": "5° para cada lado do eixo"
+}
+},
+"NAV-0043": {
+"correta": "D",
+"alts": {
+"A": "luz âmbar e sinal alternado de pontos e traços",
+"B": "luz verde contínua, sem áudio",
+"C": "luz branca e sinal de pontos",
+"D": "luz azul e sinal de áudio em traços"
+}
+},
+"NAV-0044": {
+"correta": "C",
+"alts": {
+"A": "a aeronave deve sobrevoar o ponto antes de iniciar a curva",
+"B": "a aeronave deve entrar em espera",
+"C": "a curva é antecipada, e a aeronave passa por dentro do ponto, sem sobrevoá-lo",
+"D": "a navegação lateral é interrompida"
+}
+},
+"NAV-0045": {
+"correta": "B",
+"alts": {
+"A": "o receptor de satélites perde precisão com o frio",
+"B": "em temperatura muito baixa, a trajetória vertical real fica mais baixa que a publicada",
+"C": "a função RAIM não opera abaixo de 0 °C",
+"D": "o localizador sofre interferência em ar frio"
+}
+},
+"NAV-0046": {
+"correta": "C",
+"alts": {
+"A": "direta",
+"B": "direta ou paralela, à escolha do piloto",
+"C": "deslocada",
+"D": "paralela"
+}
+},
+"NAV-0047": {
+"correta": "A",
+"alts": {
+"A": "1 minuto até 14.000 ft, inclusive, e 1 minuto e 30 segundos acima",
+"B": "30 segundos até 14.000 ft e 1 minuto acima",
+"C": "1 minuto em qualquer altitude",
+"D": "2 minutos em qualquer altitude"
+}
+},
+"NAV-0048": {
+"correta": "D",
+"alts": {
+"A": "um procedimento de espera sobre o aeródromo",
+"B": "uma aproximação de precisão categoria II",
+"C": "a trajetória de arremetida publicada",
+"D": "a fase visual de uma aproximação por instrumentos, em que a aeronave manobra para pousar em pista não alinhada com o procedimento"
+}
+},
+"NAV-0049": {
+"correta": "D",
+"alts": {
+"A": "um círculo com um ponto no centro",
+"B": "um triângulo vazado",
+"C": "um quadrado cheio",
+"D": "um triângulo cheio"
+}
+},
+"NAV-0050": {
+"correta": "B",
+"alts": {
+"A": "somente quando o controle determinar",
+"B": "no ponto médio entre os dois auxílios",
+"C": "sobre o primeiro auxílio, logo após o bloqueio",
+"D": "a 10 NM do segundo auxílio"
+}
+},
+"NAV-0051": {
+"correta": "C",
+"alts": {
+"A": "é sempre superior à altitude mínima em rota",
+"B": "aplica-se apenas a voos visuais",
+"C": "garante o livramento de obstáculos no trecho, mas não assegura a recepção dos auxílios à navegação em toda a sua extensão",
+"D": "garante recepção de auxílios e comunicações em todo o trecho"
+}
+},
+"PRF-0001": {
+"correta": "A",
+"alts": {
+"A": "máxima na decolagem em que o piloto deve tomar a primeira ação para parar a aeronave dentro da distância de aceleração e parada, e mínima em que pode prosseguir após falha do motor crítico",
+"B": "de segurança de decolagem, a ser mantida com um motor inoperante",
+"C": "em que o piloto inicia a rotação da aeronave",
+"D": "em que a aeronave deixa o solo"
+}
+},
+"PRF-0002": {
+"correta": "D",
+"alts": {
+"A": "VR ≤ V1 ≤ V2",
+"B": "V1 ≤ VMCG ≤ VR",
+"C": "V2 ≤ VR ≤ V1",
+"D": "VMCG ≤ V1 ≤ VR, e V1 não pode exceder a VMBE"
+}
+},
+"PRF-0003": {
+"correta": "A",
+"alts": {
+"A": "apenas os comandos aerodinâmicos primários, sem o auxílio do comando da roda do nariz",
+"B": "empuxo assimétrico reduzido no motor remanescente",
+"C": "o leme e o comando da roda do nariz",
+"D": "os freios diferenciais"
+}
+},
+"PRF-0004": {
+"correta": "B",
+"alts": {
+"A": "5° para o lado do motor inoperante",
+"B": "5° para o lado do motor operante",
+"C": "0°, asas niveladas obrigatoriamente",
+"D": "15° para o lado do motor operante"
+}
+},
+"PRF-0005": {
+"correta": "C",
+"alts": {
+"A": "máxima com flapes estendidos",
+"B": "de decisão na decolagem",
+"C": "de segurança de decolagem, a ser atingida a 35 ft de altura com um motor inoperante, garantindo os gradientes de subida exigidos",
+"D": "de melhor razão de subida com todos os motores"
+}
+},
+"PRF-0006": {
+"correta": "B",
+"alts": {
+"A": "1,3 VSR0",
+"B": "1,23 VSR0",
+"C": "1,13 VSR0",
+"D": "1,4 VSR0"
+}
+},
+"PRF-0007": {
+"correta": "A",
+"alts": {
+"A": "a velocidade de estol de referência, determinada em voo com fator de carga de 1 g",
+"B": "a velocidade máxima em ar turbulento",
+"C": "a velocidade mínima obtida durante a manobra de estol, com fator de carga menor que 1 g",
+"D": "a velocidade de melhor ângulo de subida"
+}
+},
+"PRF-0008": {
+"correta": "D",
+"alts": {
+"A": "a menor velocidade de controle direcional no solo",
+"B": "a velocidade de início da rotação",
+"C": "a maior velocidade suportada pelos pneus",
+"D": "a maior velocidade a partir da qual os freios conseguem absorver a energia de uma decolagem interrompida"
+}
+},
+"PRF-0009": {
+"correta": "C",
+"alts": {
+"A": "não alterar nenhuma das distâncias",
+"B": "reduzir as duas distâncias",
+"C": "aumentar a distância de aceleração e parada e reduzir a distância de decolagem com motor inoperante",
+"D": "reduzir a distância de aceleração e parada e aumentar a distância de decolagem"
+}
+},
+"PRF-0010": {
+"correta": "D",
+"alts": {
+"A": "a aeronave atinge 35 ft de altura",
+"B": "a decolagem não pode mais ser interrompida",
+"C": "os flapes começam a ser recolhidos",
+"D": "o piloto inicia a rotação para a atitude de decolagem"
+}
+},
+"PRF-0011": {
+"correta": "B",
+"alts": {
+"A": "TORA",
+"B": "ASDA",
+"C": "TODA",
+"D": "LDA"
+}
+},
+"PRF-0012": {
+"correta": "C",
+"alts": {
+"A": "o comprimento total da TORA",
+"B": "um quarto da TORA",
+"C": "metade da TORA",
+"D": "60 m"
+}
+},
+"PRF-0013": {
+"correta": "A",
+"alts": {
+"A": "2.900 m e 2.700 m",
+"B": "2.700 m e 2.900 m",
+"C": "2.500 m e 2.500 m",
+"D": "3.100 m e 2.500 m"
+}
+},
+"PRF-0014": {
+"correta": "C",
+"alts": {
+"A": "2.700 m e 2.700 m",
+"B": "3.300 m e 3.000 m",
+"C": "3.000 m e 2.700 m",
+"D": "2.700 m e 3.000 m"
+}
+},
+"PRF-0015": {
+"correta": "A",
+"alts": {
+"A": "TODA",
+"B": "TORA",
+"C": "LDA",
+"D": "ASDA"
+}
+},
+"PRF-0016": {
+"correta": "B",
+"alts": {
+"A": "real",
+"B": "retificado",
+"C": "balanceado",
+"D": "efetivo"
+}
+},
+"PRF-0017": {
+"correta": "D",
+"alts": {
+"A": "o comprimento corrigido para vento e declividade",
+"B": "a soma da pista com a stopway e a clearway",
+"C": "o comprimento físico entre as duas cabeceiras",
+"D": "o comprimento real corrigido em função dos obstáculos na trajetória de decolagem ou de aproximação"
+}
+},
+"PRF-0018": {
+"correta": "D",
+"alts": {
+"A": "a TORA é igual à LDA",
+"B": "o peso de decolagem é igual ao peso máximo de pouso",
+"C": "a clearway tem o mesmo comprimento da stopway",
+"D": "a distância de decolagem com falha de motor é igual à distância de aceleração e parada"
+}
+},
+"PRF-0019": {
+"correta": "A",
+"alts": {
+"A": "permitir uma V1 mais alta e um peso de decolagem maior",
+"B": "aumentar a TODA",
+"C": "reduzir a distância de aceleração e parada disponível",
+"D": "exigir uma V1 mais baixa"
+}
+},
+"PRF-0020": {
+"correta": "C",
+"alts": {
+"A": "exigir uma V1 mais alta",
+"B": "reduzir a TODA",
+"C": "permitir uma V1 mais baixa e um peso de decolagem maior",
+"D": "aumentar a ASDA"
+}
+},
+"PRF-0021": {
+"correta": "B",
+"alts": {
+"A": "destinada ao táxi de aeronaves pesadas",
+"B": "retangular, no fim da pista, preparada para suportar a aeronave durante a desaceleração de uma decolagem interrompida",
+"C": "situada antes da cabeceira, usada para iniciar a corrida de decolagem",
+"D": "livre de obstáculos, sobre a qual a aeronave pode voar na subida inicial, sem exigência de resistência do piso"
+}
+},
+"PRF-0022": {
+"correta": "B",
+"alts": {
+"A": "aumento da densidade do ar",
+"B": "aumento da altitude pressão, aumento da temperatura e vento de cauda",
+"C": "redução da temperatura e vento de proa",
+"D": "pista em declive no sentido da decolagem"
+}
+},
+"PRF-0023": {
+"correta": "D",
+"alts": {
+"A": "100% do vento de proa e 100% do vento de cauda",
+"B": "nenhum vento de proa, apenas o de cauda",
+"C": "150% do vento de proa e 50% do vento de cauda",
+"D": "no máximo 50% da componente de vento de proa e no mínimo 150% da componente de vento de cauda"
+}
+},
+"PRF-0024": {
+"correta": "C",
+"alts": {
+"A": "é a fase de aceleração em voo nivelado com recolhimento dos flapes",
+"B": "é a subida em configuração limpa até 1.500 ft",
+"C": "começa com o trem de pouso recolhido e vai até pelo menos 400 ft, com flapes de decolagem, à V2",
+"D": "vai da liberação dos freios até a VR"
+}
+},
+"PRF-0025": {
+"correta": "A",
+"alts": {
+"A": "2,4%",
+"B": "3,2%",
+"C": "2,1%",
+"D": "1,2%"
+}
+},
+"PRF-0026": {
+"correta": "A",
+"alts": {
+"A": "0,8%",
+"B": "35%",
+"C": "0,1%",
+"D": "2,4%"
+}
+},
+"PRF-0027": {
+"correta": "C",
+"alts": {
+"A": "15 ft",
+"B": "50 ft",
+"C": "35 ft",
+"D": "400 ft"
+}
+},
+"PRF-0028": {
+"correta": "D",
+"alts": {
+"A": "usar flapes menores para reduzir o arrasto",
+"B": "decolar com potência máxima e reduzir após a V1",
+"C": "aumentar o empuxo acima do nominal em pistas curtas",
+"D": "calcular o empuxo como se a temperatura fosse mais alta que a real, quando o peso real é menor que o máximo permitido"
+}
+},
+"PRF-0029": {
+"correta": "B",
+"alts": {
+"A": "aumentar a corrida no solo e aumentar o gradiente de subida",
+"B": "reduzir a corrida no solo e reduzir o gradiente de subida",
+"C": "reduzir a corrida e aumentar o gradiente de subida",
+"D": "nenhum efeito sobre a performance"
+}
+},
+"PRF-0030": {
+"correta": "D",
+"alts": {
+"A": "apenas o limite estrutural publicado pelo fabricante",
+"B": "apenas o comprimento da pista",
+"C": "capacidade dos tanques e número de assentos",
+"D": "estrutura, comprimento de pista, subida, obstáculos, pneus, energia de frenagem e peso máximo de pouso no destino acrescido do consumo"
+}
+},
+"PRF-0031": {
+"correta": "A",
+"alts": {
+"A": "15 ft",
+"B": "35 ft",
+"C": "50 ft",
+"D": "0 ft"
+}
+},
+"PRF-0032": {
+"correta": "B",
+"alts": {
+"A": "da liberação dos freios até a V1",
+"B": "dos 35 ft até o recolhimento completo do trem de pouso, à V2",
+"C": "de 400 ft até 1.500 ft",
+"D": "do recolhimento dos flapes até a altitude de cruzeiro"
+}
+},
+"PRF-0033": {
+"correta": "C",
+"alts": {
+"A": "aumenta a velocidade de estol",
+"B": "reduz a distância de aceleração",
+"C": "aumenta a distância de aceleração até a velocidade de decolagem",
+"D": "não altera a performance"
+}
+},
+"PRF-0034": {
+"correta": "D",
+"alts": {
+"A": "obter o maior alcance",
+"B": "reduzir o consumo horário",
+"C": "ganhar a maior altura no menor tempo",
+"D": "ganhar a maior altura na menor distância horizontal"
+}
+},
+"PRF-0035": {
+"correta": "C",
+"alts": {
+"A": "peso ÷ empuxo",
+"B": "(sustentação − peso) ÷ arrasto",
+"C": "(empuxo − arrasto) ÷ peso",
+"D": "empuxo ÷ arrasto"
+}
+},
+"PRF-0036": {
+"correta": "B",
+"alts": {
+"A": "aumenta a razão de subida",
+"B": "aumenta o ângulo de subida em relação ao solo, sem alterar a razão de subida",
+"C": "reduz o ângulo de subida em relação ao solo",
+"D": "não altera nem o ângulo nem a razão"
+}
+},
+"PRF-0037": {
+"correta": "A",
+"alts": {
+"A": "aumenta, o que justifica as subidas em degraus (step climb)",
+"B": "permanece constante",
+"C": "depende apenas da temperatura",
+"D": "diminui"
+}
+},
+"PRF-0038": {
+"correta": "B",
+"alts": {
+"A": "máxima operacional",
+"B": "superior à de máximo alcance, na qual se aceita perder cerca de 1% de alcance específico em troca de voar mais rápido",
+"C": "de máximo alcance específico",
+"D": "de máxima autonomia"
+}
+},
+"PRF-0039": {
+"correta": "A",
+"alts": {
+"A": "ajustar empuxo máximo contínuo no motor remanescente e descer na velocidade que dá o menor ângulo de descida, até estabilizar no novo teto",
+"B": "manter o nível de cruzeiro com empuxo de decolagem",
+"C": "descer com potência em marcha lenta e alta velocidade até 10.000 ft",
+"D": "recolher imediatamente os flapes e subir"
+}
+},
+"PRF-0040": {
+"correta": "D",
+"alts": {
+"A": "a pressurização atinge o diferencial máximo",
+"B": "o número de Mach máximo operacional é atingido",
+"C": "a razão de subida máxima é de 100 ft/min",
+"D": "a razão de subida máxima é zero"
+}
+},
+"PRF-0041": {
+"correta": "C",
+"alts": {
+"A": "1,13 VSR",
+"B": "V2",
+"C": "VREF",
+"D": "1,4 VSR"
+}
+},
+"PRF-0042": {
+"correta": "B",
+"alts": {
+"A": "2,4%, com um motor inoperante, com flapes de decolagem",
+"B": "3,2%, com todos os motores operando, em configuração de pouso",
+"C": "1,2%, em configuração limpa",
+"D": "2,1%, com um motor inoperante, em configuração de aproximação"
+}
+},
+"PRF-0043": {
+"correta": "D",
+"alts": {
+"A": "1,23 VSR",
+"B": "1,05 VMCA",
+"C": "1,13 VSR",
+"D": "1,4 VSR"
+}
+},
+"PRF-0044": {
+"correta": "A",
+"alts": {
+"A": "a approach climb considera um motor inoperante e configuração de aproximação; a landing climb, todos os motores e configuração de pouso",
+"B": "as duas usam configuração de pouso, mudando apenas o peso",
+"C": "a approach climb só se aplica a quadrimotores",
+"D": "a approach climb considera todos os motores; a landing climb, um motor inoperante"
+}
+},
+"PRF-0045": {
+"correta": "C",
+"alts": {
+"A": "80% da distância de pouso disponível",
+"B": "100% da distância de pouso disponível",
+"C": "60% da distância de pouso disponível",
+"D": "115% da distância de pouso disponível"
+}
+},
+"PRF-0046": {
+"correta": "A",
+"alts": {
+"A": "2.300 m",
+"B": "1.380 m",
+"C": "1.656 m",
+"D": "2.000 m"
+}
+},
+"PRF-0047": {
+"correta": "D",
+"alts": {
+"A": "12 kt",
+"B": "1.296 kt",
+"C": "144 kt",
+"D": "108 kt"
+}
+},
+"PRF-0048": {
+"correta": "C",
+"alts": {
+"A": "o peso de pouso é menor",
+"B": "a altitude pressão do aeródromo é menor",
+"C": "a velocidade sobre a cabeceira é maior que a prevista ou há vento de cauda",
+"D": "há vento de proa"
+}
+},
+"PRF-0049": {
+"correta": "B",
+"alts": {
+"A": "15 ft",
+"B": "50 ft",
+"C": "35 ft",
+"D": "100 ft"
+}
+},
+"PEB-0001": {
+"correta": "A",
+"alts": {
+"A": "da aeronave vazia acrescido da tripulação e dos itens operacionais, sem combustível utilizável e sem carga paga",
+"B": "da aeronave com carga paga e sem combustível",
+"C": "da aeronave pronta para decolar, com combustível e carga paga",
+"D": "apenas da estrutura, dos motores e dos equipamentos fixos"
+}
+},
+"PEB-0002": {
+"correta": "C",
+"alts": {
+"A": "peso básico operacional e combustível",
+"B": "peso de pouso e consumo da etapa",
+"C": "peso básico operacional e carga paga",
+"D": "peso de decolagem e combustível de táxi"
+}
+},
+"PEB-0003": {
+"correta": "D",
+"alts": {
+"A": "o trem de pouso não suporta peso maior no pouso",
+"B": "os pneus têm velocidade limite",
+"C": "o centro de gravidade sai dos limites com tanques cheios",
+"D": "o combustível nas asas alivia o momento fletor na raiz, de modo que todo peso acima desse limite deve ser combustível"
+}
+},
+"PEB-0004": {
+"correta": "B",
+"alts": {
+"A": "15.000 kg",
+"B": "10.000 kg",
+"C": "13.000 kg",
+"D": "12.000 kg"
+}
+},
+"PEB-0005": {
+"correta": "C",
+"alts": {
+"A": "52.000 kg, limitado pelo peso máximo zero combustível",
+"B": "52.000 kg, limitado pelo peso máximo de decolagem",
+"C": "49.000 kg, limitado pelo peso máximo de pouso",
+"D": "46.000 kg, limitado pelo peso máximo de pouso"
+}
+},
+"PEB-0006": {
+"correta": "A",
+"alts": {
+"A": "o combustível consumido na etapa (trip fuel)",
+"B": "todo o combustível de decolagem",
+"C": "o combustível de táxi",
+"D": "a carga paga"
+}
+},
+"PEB-0007": {
+"correta": "D",
+"alts": {
+"A": "centro de gravidade à frente do limite dianteiro",
+"B": "peso de decolagem abaixo do previsto, sem alteração do CG",
+"C": "vento de proa acima do previsto",
+"D": "centro de gravidade atrás do limite traseiro, ou compensador ajustado para um CG mais dianteiro que o real"
+}
+},
+"PEB-0008": {
+"correta": "B",
+"alts": {
+"A": "menor estabilidade longitudinal e menor velocidade de estol",
+"B": "maior estabilidade longitudinal, maior velocidade de estol e maior arrasto",
+"C": "comandos mais leves em arfagem",
+"D": "menor consumo de combustível em cruzeiro"
+}
+},
+"PEB-0009": {
+"correta": "D",
+"alts": {
+"A": "estabilidade longitudinal aumentada",
+"B": "necessidade de maior força para rodar na decolagem",
+"C": "velocidade de estol maior",
+"D": "estabilidade longitudinal reduzida e possível dificuldade de recuperação de estol"
+}
+},
+"PEB-0010": {
+"correta": "C",
+"alts": {
+"A": "9,20 m do datum",
+"B": "2,93 m do datum",
+"C": "3,07 m do datum",
+"D": "3,00 m do datum"
+}
+},
+"PEB-0011": {
+"correta": "A",
+"alts": {
+"A": "25%",
+"B": "11%",
+"C": "2,75%",
+"D": "40%"
+}
+},
+"PEB-0012": {
+"correta": "B",
+"alts": {
+"A": "1,00 m para trás",
+"B": "0,10 m para trás",
+"C": "0,10 m para a frente",
+"D": "10 m para trás"
+}
+},
+"PEB-0013": {
+"correta": "A",
+"alts": {
+"A": "o produto do peso pelo braço, isto é, pela distância ao datum",
+"B": "a soma do peso com o braço",
+"C": "a distância entre o CG e o datum",
+"D": "a razão entre o peso e o braço"
+}
+},
+"PEB-0014": {
+"correta": "C",
+"alts": {
+"A": "aumentar a velocidade de estol",
+"B": "não alterar a performance",
+"C": "reduzir o arrasto de compensação e o consumo de combustível",
+"D": "aumentar o consumo de combustível"
+}
+},
+"PEB-0015": {
+"correta": "D",
+"alts": {
+"A": "capacidade dos tanques de combustível",
+"B": "estabilidade longitudinal mínima",
+"C": "resistência do trem de pouso principal",
+"D": "autoridade do profundor para rodar na decolagem e arredondar no pouso"
+}
+},
+"PEB-0016": {
+"correta": "B",
+"alts": {
+"A": "12,00 m do datum",
+"B": "12,30 m do datum",
+"C": "11,70 m do datum",
+"D": "15,15 m do datum"
+}
+},
+"PRF-0050": {
+"correta": "D",
+"alts": {
+"A": "o tempo de recolhimento do trem de pouso",
+"B": "a distância de rotação",
+"C": "a margem sobre a velocidade de estol",
+"D": "o tempo de reconhecimento da falha pelo piloto até a primeira ação de parada"
+}
+},
+"PRF-0051": {
+"correta": "B",
+"alts": {
+"A": "máxima de operação com flapes estendidos",
+"B": "mínima em que a aeronave consegue sair do solo e continuar a decolagem com segurança",
+"C": "mínima de controle no solo",
+"D": "de melhor razão de subida com um motor inoperante"
+}
+},
+"PRF-0052": {
+"correta": "C",
+"alts": {
+"A": "diminuam",
+"B": "permaneçam constantes",
+"C": "aumentem",
+"D": "aumentem apenas em pista molhada"
+}
+},
+"PRF-0053": {
+"correta": "A",
+"alts": {
+"A": "1,13 VSR e 1,10 VMCA",
+"B": "1,23 VSR e 1,05 VMCA",
+"C": "1,0 VSR e 1,0 VMCA",
+"D": "1,4 VSR e 1,10 VMCG"
+}
+},
+"PRF-0054": {
+"correta": "A",
+"alts": {
+"A": "a velocidade em relação ao solo na saída do solo é maior para a mesma velocidade indicada",
+"B": "a velocidade indicada de rotação aumenta com a altitude",
+"C": "os freios ficam inoperantes acima de certa temperatura",
+"D": "os pneus perdem pressão com o calor"
+}
+},
+"PRF-0055": {
+"correta": "B",
+"alts": {
+"A": "750 m",
+"B": "1.500 m",
+"C": "1.800 m",
+"D": "3.000 m"
+}
+},
+"PRF-0056": {
+"correta": "D",
+"alts": {
+"A": "2.500 m e 2.000 m",
+"B": "2.200 m e 2.700 m",
+"C": "2.000 m e 2.700 m",
+"D": "2.000 m e 2.500 m"
+}
+},
+"PRF-0057": {
+"correta": "C",
+"alts": {
+"A": "o comprimento de pista disponível para a corrida de pouso",
+"B": "o comprimento da pista somado ao da stopway",
+"C": "o comprimento de pista declarado disponível e adequado para a corrida no solo de uma aeronave que decola",
+"D": "o comprimento da pista somado ao da clearway"
+}
+},
+"PRF-0058": {
+"correta": "A",
+"alts": {
+"A": "a cabeceira está deslocada, por exemplo por obstáculos na trajetória de aproximação",
+"B": "existe uma stopway no fim da pista",
+"C": "a pista tem luzes de eixo",
+"D": "existe uma clearway além da pista"
+}
+},
+"PRF-0059": {
+"correta": "B",
+"alts": {
+"A": "uma área pavimentada destinada à parada em decolagem interrompida",
+"B": "uma área retangular sobre o solo ou a água, sob controle do operador do aeródromo, preparada como área adequada sobre a qual a aeronave pode fazer parte da subida inicial",
+"C": "a faixa de pista de táxi paralela à pista",
+"D": "o trecho de pista anterior à cabeceira deslocada"
+}
+},
+"PRF-0060": {
+"correta": "D",
+"alts": {
+"A": "a distância de pouso é igual à de decolagem",
+"B": "a aeronave atinge a V2 ainda no solo",
+"C": "a distância de decolagem com todos os motores é mínima",
+"D": "a distância para acelerar e parar é igual à distância para continuar a decolagem com um motor inoperante"
+}
+},
+"PRF-0061": {
+"correta": "C",
+"alts": {
+"A": "115% da distância com falha de motor e a distância com todos os motores",
+"B": "a distância até 50 ft com todos os motores e a distância de parada",
+"C": "a distância com falha do motor crítico até 35 ft e 115% da distância com todos os motores até 35 ft",
+"D": "a distância de corrida no solo e a distância de pouso"
+}
+},
+"PRF-0062": {
+"correta": "D",
+"alts": {
+"A": "subida à V2 com flapes de decolagem",
+"B": "corrida no solo até a VR",
+"C": "subida em configuração limpa até 1.500 ft",
+"D": "aceleração em voo nivelado, com recolhimento dos flapes"
+}
+},
+"PRF-0063": {
+"correta": "B",
+"alts": {
+"A": "2,4%",
+"B": "1,2%",
+"C": "3,2%",
+"D": "0,8%"
+}
+},
+"PRF-0064": {
+"correta": "C",
+"alts": {
+"A": "400 ft",
+"B": "15 ft",
+"C": "35 ft",
+"D": "50 ft"
+}
+},
+"PRF-0065": {
+"correta": "A",
+"alts": {
+"A": "reduzir o empuxo disponível e, portanto, o peso máximo de decolagem",
+"B": "não ter efeito, pois o sistema é elétrico",
+"C": "reduzir a velocidade de estol",
+"D": "aumentar o empuxo disponível"
+}
+},
+"PRF-0066": {
+"correta": "C",
+"alts": {
+"A": "uma V2 menor",
+"B": "nenhuma alteração nas velocidades",
+"C": "uma V1 menor, porque a distância de parada aumenta",
+"D": "uma V1 maior, porque a aceleração é melhor"
+}
+},
+"PRF-0067": {
+"correta": "B",
+"alts": {
+"A": "recolher os flapes logo após a rotação",
+"B": "usar o excedente de pista para decolar com V2 mais alta e obter melhor gradiente quando o limite é de subida",
+"C": "decolar com menos empuxo para poupar o motor",
+"D": "reduzir a V1 para encurtar a parada"
+}
+},
+"PRF-0068": {
+"correta": "D",
+"alts": {
+"A": "a velocidade de estol iguala a velocidade máxima",
+"B": "a cabine atinge 8.000 ft",
+"C": "a razão de subida máxima é zero",
+"D": "a razão de subida máxima cai a um valor residual definido, como 100 ft/min"
+}
+},
+"PRF-0069": {
+"correta": "A",
+"alts": {
+"A": "o custo do tempo de voo com o custo do combustível",
+"B": "a altitude com a temperatura",
+"C": "o número de passageiros com o consumo",
+"D": "o peso da aeronave com a distância da etapa"
+}
+},
+"PRF-0070": {
+"correta": "A",
+"alts": {
+"A": "a distância percorrida por unidade de combustível consumido",
+"B": "o tempo de voo por unidade de combustível",
+"C": "a distância máxima com tanques cheios",
+"D": "a razão entre peso e empuxo"
+}
+},
+"PRF-0071": {
+"correta": "C",
+"alts": {
+"A": "aumento da razão de subida",
+"B": "nenhum efeito sobre a subida",
+"C": "redução da razão e do gradiente de subida",
+"D": "aumento do teto de serviço"
+}
+},
+"PRF-0072": {
+"correta": "B",
+"alts": {
+"A": "1,2%",
+"B": "2,1%",
+"C": "3,2%",
+"D": "2,4%"
+}
+},
+"PRF-0073": {
+"correta": "D",
+"alts": {
+"A": "cruzeiro, com empuxo máximo contínuo",
+"B": "aproximação, com trem recolhido e um motor inoperante",
+"C": "decolagem, com um motor inoperante",
+"D": "pouso, com trem baixado, todos os motores operando e o empuxo disponível 8 segundos após o avanço das manetes"
+}
+},
+"PRF-0074": {
+"correta": "A",
+"alts": {
+"A": "em pista lisa ou contaminada por borracha, com película fina de água, mesmo em baixas velocidades",
+"B": "apenas em pista seca",
+"C": "somente acima da velocidade de 9 vezes a raiz da pressão do pneu",
+"D": "por superaquecimento dos freios"
+}
+},
+"PRF-0075": {
+"correta": "C",
+"alts": {
+"A": "reduzir a velocidade de estol",
+"B": "aumentar a sustentação para suavizar o toque",
+"C": "destruir a sustentação das asas, transferindo o peso para as rodas e aumentando a eficácia dos freios",
+"D": "substituir os reversores"
+}
+},
+"PRF-0076": {
+"correta": "B",
+"alts": {
+"A": "em qualquer condição, desde que a pista esteja à vista",
+"B": "na trajetória correta, na velocidade e na configuração de pouso, com potência adequada e listas de verificação concluídas",
+"C": "com o trem de pouso ainda recolhido, para reduzir o arrasto",
+"D": "acima da rampa, com potência em marcha lenta"
+}
+},
+"PEB-0017": {
+"correta": "D",
+"alts": {
+"A": "o peso do combustível utilizável",
+"B": "o peso da aeronave vazia",
+"C": "o peso da tripulação e dos itens operacionais",
+"D": "o peso de passageiros, bagagens e carga"
+}
+},
+"PEB-0018": {
+"correta": "B",
+"alts": {
+"A": "37.500 kg",
+"B": "40.300 kg",
+"C": "32.300 kg",
+"D": "45.500 kg"
+}
+},
+"PEB-0019": {
+"correta": "C",
+"alts": {
+"A": "45.500 kg",
+"B": "45.200 kg",
+"C": "45.800 kg",
+"D": "48.500 kg"
+}
+},
+"PEB-0020": {
+"correta": "D",
+"alts": {
+"A": "180 kg",
+"B": "47.200 kg",
+"C": "96.200 kg",
+"D": "1.800 kg"
+}
+},
+"PEB-0021": {
+"correta": "A",
+"alts": {
+"A": "14,7 m do datum",
+"B": "2,8 m do datum",
+"C": "17,5 m do datum",
+"D": "14,2 m do datum"
+}
+},
+"PEB-0022": {
+"correta": "C",
+"alts": {
+"A": "2.000 kg",
+"B": "45 kg",
+"C": "200 kg",
+"D": "3.000 kg"
+}
+},
+"PEB-0023": {
+"correta": "B",
+"alts": {
+"A": "da direção do vento",
+"B": "da posição do centro de gravidade, considerando peso e configuração",
+"C": "do comprimento da pista",
+"D": "da temperatura externa"
+}
+},
+"PEB-0024": {
+"correta": "D",
+"alts": {
+"A": "apenas no pouso",
+"B": "apenas na decolagem",
+"C": "apenas com a aeronave vazia",
+"D": "na decolagem, no pouso e na condição de zero combustível"
+}
+},
+"PEB-0025": {
+"correta": "A",
+"alts": {
+"A": "falta de autoridade do profundor para arredondar, com toque do trem de nariz primeiro",
+"B": "tendência de flutuar por excesso de sustentação",
+"C": "toque de cauda por rotação excessiva",
+"D": "perda de estabilidade longitudinal"
+}
+},
+"REG-0001": {
+"correta": "A",
+"alts": {
+"A": "ambas devem alterar o rumo para a direita",
+"B": "a mais veloz mantém o rumo e a mais lenta desvia para a direita",
+"C": "a que estiver em nível mais alto deve descer",
+"D": "ambas devem alterar o rumo para a esquerda"
+}
+},
+"REG-0002": {
+"correta": "D",
+"alts": {
+"A": "estiver mais veloz",
+"B": "estiver em voo IFR",
+"C": "tem a outra à sua esquerda",
+"D": "tem a outra à sua direita"
+}
+},
+"REG-0003": {
+"correta": "B",
+"alts": {
+"A": "a ultrapassagem deve ser feita pela esquerda",
+"B": "a aeronave ultrapassada tem o direito de passagem, e a que ultrapassa deve desviar para a direita",
+"C": "a aeronave ultrapassada deve reduzir a velocidade e descer",
+"D": "a aeronave que ultrapassa tem o direito de passagem por ser mais veloz"
+}
+},
+"REG-0004": {
+"correta": "C",
+"alts": {
+"A": "for mais pesada",
+"B": "tiver decolado primeiro",
+"C": "estiver em nível mais baixo, sem se valer disso para cortar a frente de outra na fase final",
+"D": "estiver em nível mais alto"
+}
+},
+"REG-0005": {
+"correta": "A",
+"alts": {
+"A": "o avião deve ceder passagem ao planador",
+"B": "tem prioridade quem estiver em contato com o órgão ATS",
+"C": "o planador deve ceder passagem, por ser mais lento",
+"D": "ambos devem descer"
+}
+},
+"REG-0006": {
+"correta": "B",
+"alts": {
+"A": "ao despachante operacional de voo",
+"B": "ao piloto em comando, que pode desviar-se das regras quando absolutamente necessário à segurança",
+"C": "ao copiloto, quando estiver nos comandos",
+"D": "ao órgão de controle de tráfego aéreo"
+}
+},
+"REG-0007": {
+"correta": "C",
+"alts": {
+"A": "ficar dispensada de vigiar o tráfego",
+"B": "acelerar para livrar a área mais depressa",
+"C": "manter rumo e velocidade, sem deixar de adotar as medidas necessárias para evitar colisão",
+"D": "curvar à esquerda para ampliar a separação"
+}
+},
+"REG-0008": {
+"correta": "D",
+"alts": {
+"A": "são permitidos voos IFR e VFR, todos separados entre si",
+"B": "é prestado apenas o serviço de informação de voo",
+"C": "voos VFR dispensam autorização e comunicação",
+"D": "são permitidos somente voos IFR, todos sujeitos a controle e separados entre si"
+}
+},
+"REG-0009": {
+"correta": "D",
+"alts": {
+"A": "não recebe separação e pode voar sem rádio",
+"B": "não é permitido",
+"C": "é separado de todos os outros voos, IFR e VFR",
+"D": "é separado dos voos IFR e recebe informação de tráfego sobre os outros voos VFR"
+}
+},
+"REG-0010": {
+"correta": "B",
+"alts": {
+"A": "todos os voos são separados entre si",
+"B": "os voos IFR são separados entre si, e os voos VFR recebem apenas informação de tráfego",
+"C": "os voos VFR são separados dos voos IFR",
+"D": "é prestado somente serviço de assessoramento"
+}
+},
+"REG-0011": {
+"correta": "C",
+"alts": {
+"A": "todos os voos são controlados",
+"B": "os voos IFR são separados dos voos VFR",
+"C": "é prestado somente o serviço de informação de voo, sem separação entre aeronaves",
+"D": "só são permitidos voos VFR"
+}
+},
+"REG-0012": {
+"correta": "A",
+"alts": {
+"A": "250 kt de velocidade indicada",
+"B": "200 kt de velocidade indicada",
+"C": "250 kt de velocidade verdadeira",
+"D": "380 kt de velocidade indicada"
+}
+},
+"REG-0013": {
+"correta": "B",
+"alts": {
+"A": "somente às zonas de controle (CTR) dos aeroportos internacionais",
+"B": "às CTA e TMA entre o FL145 e o FL245, às UTA e às aerovias superiores e inferiores acima do FL145",
+"C": "às aerovias inferiores abaixo do FL145",
+"D": "a todas as FIR, do solo ao ilimitado"
+}
+},
+"REG-0014": {
+"correta": "D",
+"alts": {
+"A": "precisa de autorização ATC e é separado dos voos IFR",
+"B": "é separado de todos os demais voos",
+"C": "não é permitido",
+"D": "pode voar sem autorização ATC e sem comunicação bilateral, recebendo informação de tráfego quando possível"
+}
+},
+"REG-0015": {
+"correta": "C",
+"alts": {
+"A": "abaixo do FL245",
+"B": "abaixo do FL100",
+"C": "abaixo do FL150",
+"D": "em qualquer nível, desde que em condições visuais"
+}
+},
+"REG-0016": {
+"correta": "A",
+"alts": {
+"A": "o teto for inferior a 450 m (1.500 ft) ou a visibilidade no solo for inferior a 5 km",
+"B": "o teto for inferior a 600 m (2.000 ft) ou a visibilidade for inferior a 8 km",
+"C": "houver qualquer nebulosidade abaixo de 5.000 ft",
+"D": "o teto for inferior a 300 m (1.000 ft) ou a visibilidade for inferior a 3 km"
+}
+},
+"REG-0017": {
+"correta": "B",
+"alts": {
+"A": "5 km no FL100 ou acima e 8 km abaixo do FL100",
+"B": "8 km no FL100 ou acima e 5 km abaixo do FL100",
+"C": "10 km em qualquer nível",
+"D": "5 km em qualquer nível"
+}
+},
+"REG-0018": {
+"correta": "C",
+"alts": {
+"A": "150 m (500 ft) acima do solo",
+"B": "300 m (1.000 ft) acima do solo, independentemente de obstáculos",
+"C": "300 m (1.000 ft) acima do obstáculo mais alto em um raio de 600 m em torno da aeronave",
+"D": "600 m (2.000 ft) acima do obstáculo mais alto em um raio de 8 km"
+}
+},
+"REG-0019": {
+"correta": "A",
+"alts": {
+"A": "300 m (1.000 ft), ou 600 m (2.000 ft) sobre regiões montanhosas",
+"B": "600 m (2.000 ft) em qualquer região",
+"C": "300 m (1.000 ft) em qualquer região",
+"D": "150 m (500 ft), ou 300 m (1.000 ft) sobre regiões montanhosas"
+}
+},
+"REG-0020": {
+"correta": "D",
+"alts": {
+"A": "FL070",
+"B": "FL075",
+"C": "FL085",
+"D": "FL080"
+}
+},
+"REG-0021": {
+"correta": "C",
+"alts": {
+"A": "FL060",
+"B": "FL065",
+"C": "FL055",
+"D": "FL050"
+}
+},
+"REG-0022": {
+"correta": "D",
+"alts": {
+"A": "o voo ocorra somente em espaço aéreo classe A",
+"B": "o piloto tenha apenas a licença de piloto privado e a aeronave tenha luzes de navegação",
+"C": "haja plano de voo IFR apresentado",
+"D": "piloto e aeronave sejam homologados para voo IFR e que a aeronave tenha rádio VHF em funcionamento"
+}
+},
+"REG-0023": {
+"correta": "A",
+"alts": {
+"A": "do controlador, até que a aeronave retome a navegação própria",
+"B": "do operador da aeronave",
+"C": "exclusivamente do piloto, em qualquer circunstância",
+"D": "de ninguém, pois a vetoração só ocorre acima da altitude mínima de setor"
+}
+},
+"REG-0024": {
+"correta": "B",
+"alts": {
+"A": "1.000 ft",
+"B": "5 NM, podendo ser reduzida a até 3 NM quando as condições técnicas e operacionais permitirem",
+"C": "10 NM em qualquer situação",
+"D": "3 NM em rota e 1 NM em área terminal"
+}
+},
+"REG-0025": {
+"correta": "D",
+"alts": {
+"A": "500 ft",
+"B": "2.000 ft",
+"C": "4.000 ft",
+"D": "1.000 ft"
+}
+},
+"REG-0026": {
+"correta": "A",
+"alts": {
+"A": "o serviço de controle de tráfego aéreo, o serviço de informação de voo e o serviço de alerta",
+"B": "somente o serviço de controle de tráfego aéreo",
+"C": "os serviços de meteorologia, de informação aeronáutica e de busca e salvamento",
+"D": "os serviços de aeródromo, de aproximação e de despacho operacional"
+}
+},
+"REG-0027": {
+"correta": "C",
+"alts": {
+"A": "leve (L)",
+"B": "pesada (H)",
+"C": "média (M)",
+"D": "super (J)"
+}
+},
+"REG-0028": {
+"correta": "B",
+"alts": {
+"A": "ALERFA (fase de alerta)",
+"B": "INCERFA (fase de incerteza)",
+"C": "MAYDAY",
+"D": "DETRESFA (fase de perigo)"
+}
+},
+"REG-0029": {
+"correta": "D",
+"alts": {
+"A": "deve reportar todos os pontos de notificação, compulsórios ou não",
+"B": "fica dispensada de manter escuta na frequência",
+"C": "pode alterar o nível de voo sem autorização",
+"D": "fica dispensada de reportar pontos de notificação compulsória, até ser informada de que o contato radar foi perdido ou o serviço terminou"
+}
+},
+"REG-0030": {
+"correta": "C",
+"alts": {
+"A": "Centro de Controle de Área (ACC)",
+"B": "Centro de Gerenciamento da Navegação Aérea (CGNA)",
+"C": "Controle de Aproximação (APP)",
+"D": "Torre de Controle (TWR)"
+}
+},
+"REG-0031": {
+"correta": "B",
+"alts": {
+"A": "30 minutos a partir da EOBT",
+"B": "45 minutos a partir da EOBT",
+"C": "120 horas a partir da apresentação",
+"D": "35 minutos a partir da EOBT"
+}
+},
+"REG-0032": {
+"correta": "A",
+"alts": {
+"A": "hora estimada de calços fora",
+"B": "duração total prevista do voo",
+"C": "hora estimada de pouso no destino",
+"D": "hora estimada de decolagem"
+}
+},
+"REG-0033": {
+"correta": "D",
+"alts": {
+"A": "em qualquer fase, inclusive em voo",
+"B": "somente depois da decolagem",
+"C": "apenas quando se trata de plano repetitivo",
+"D": "que ainda não recebeu autorização ATC; depois disso, as alterações são solicitadas por radiotelefonia ao órgão ATC"
+}
+},
+"REG-0034": {
+"correta": "A",
+"alts": {
+"A": "Y",
+"B": "V",
+"C": "Z",
+"D": "I"
+}
+},
+"REG-0035": {
+"correta": "B",
+"alts": {
+"A": "apresentado de forma repetitiva por empresas aéreas",
+"B": "apresentado em voo, por radiotelefonia, a um órgão ATS, com antecedência mínima de 10 minutos do ponto de entrada no espaço aéreo em que o plano é obrigatório",
+"C": "dispensado de qualquer apresentação",
+"D": "apresentado pela internet com 30 minutos de antecedência"
+}
+},
+"REG-0036": {
+"correta": "C",
+"alts": {
+"A": "10 dias",
+"B": "24 horas",
+"C": "120 horas",
+"D": "45 minutos"
+}
+},
+"REG-0039": {
+"correta": "A",
+"alts": {
+"A": "quanto maior o QNH, menor o nível de transição",
+"B": "o nível de transição não depende do QNH",
+"C": "o nível de transição é sempre 1.000 ft acima da altitude de transição",
+"D": "quanto maior o QNH, maior o nível de transição"
+}
+},
+"REG-0040": {
+"correta": "B",
+"alts": {
+"A": "FL060",
+"B": "FL070",
+"C": "FL075",
+"D": "FL065"
+}
+},
+"REG-0041": {
+"correta": "D",
+"alts": {
+"A": "FL060",
+"B": "FL050",
+"C": "FL065",
+"D": "FL055"
+}
+},
+"REG-0042": {
+"correta": "C",
+"alts": {
+"A": "ao passar pelo nível de transição",
+"B": "somente ao atingir o nível de cruzeiro",
+"C": "ao passar pela altitude de transição do aeródromo de partida",
+"D": "imediatamente após a decolagem"
+}
+},
+"REG-0043": {
+"correta": "B",
+"alts": {
+"A": "altitude pressão do aeródromo",
+"B": "zero",
+"C": "elevação do aeródromo",
+"D": "altitude densidade do aeródromo"
+}
+},
+"REG-0044": {
+"correta": "D",
+"alts": {
+"A": "sempre como FL100",
+"B": "pelo operador da aeronave, no despacho do voo",
+"C": "de forma fixa na carta de aproximação de cada aeródromo",
+"D": "pelo órgão de controle de tráfego aéreo, ou pelo piloto quando só houver serviço de informação de voo, com base na tabela e no QNH do momento"
+}
+},
+"REG-0045": {
+"correta": "A",
+"alts": {
+"A": "a altitude de transição e o nível de transição",
+"B": "o nível de transição e o FL245",
+"C": "o solo e a altitude de transição",
+"D": "a elevação do aeródromo e a altitude mínima de setor"
+}
+},
+"REG-0046": {
+"correta": "C",
+"alts": {
+"A": "falha de comunicações, interferência ilícita e emergência",
+"B": "emergência, interferência ilícita e falha de comunicações",
+"C": "interferência ilícita, falha de comunicações e emergência",
+"D": "emergência, falha de comunicações e interferência ilícita"
+}
+},
+"REG-0047": {
+"correta": "D",
+"alts": {
+"A": "abastecerá a quantidade mínima no próximo aeródromo",
+"B": "iniciará imediatamente o desvio para a alternativa",
+"C": "está em situação de emergência e requer prioridade imediata",
+"D": "qualquer mudança na autorização em vigor pode resultar em pouso com menos que a reserva final planejada"
+}
+},
+"REG-0048": {
+"correta": "A",
+"alts": {
+"A": "o combustível utilizável previsto no pouso, no aeródromo mais próximo em que se possa pousar com segurança, for inferior à reserva final planejada",
+"B": "o combustível a bordo for inferior ao previsto no plano para aquele ponto da rota",
+"C": "houver previsão de espera superior a 30 minutos",
+"D": "o piloto iniciar o uso do combustível de contingência"
+}
+},
+"REG-0049": {
+"correta": "B",
+"alts": {
+"A": "emergência médica a bordo e pane de motor",
+"B": "condição de socorro, com perigo grave e iminente, e condição de urgência, sem necessidade de auxílio imediato",
+"C": "condição de urgência e condição de socorro",
+"D": "falha de comunicações e interferência ilícita"
+}
+},
+"REG-0050": {
+"correta": "C",
+"alts": {
+"A": "prosseguir para o destino conforme o plano de voo, em qualquer caso",
+"B": "manter espera sobre o último auxílio até restabelecer contato",
+"C": "prosseguir em condições visuais, pousar no aeródromo adequado mais próximo e informar a chegada ao órgão ATS",
+"D": "retornar obrigatoriamente ao aeródromo de partida"
+}
+},
+"REG-0051": {
+"correta": "C",
+"alts": {
+"A": "somente no espaço aéreo classe A",
+"B": "somente em voos internacionais",
+"C": "nos espaços aéreos de classes A, B, C, D e E e, na classe G, acima do FL100",
+"D": "somente acima do FL245"
+}
+},
+"REG-0052": {
+"correta": "A",
+"alts": {
+"A": "121,5 MHz",
+"B": "243,0 kHz",
+"C": "118,1 MHz",
+"D": "123,45 MHz"
+}
+},
+"REG-0053": {
+"correta": "D",
+"alts": {
+"A": "regresse para pousar",
+"B": "livre decolagem",
+"C": "dê passagem a outra aeronave e continue no circuito",
+"D": "livre pouso"
+}
+},
+"REG-0054": {
+"correta": "B",
+"alts": {
+"A": "dê passagem a outra aeronave e continue no circuito",
+"B": "aeródromo impraticável, não pouse",
+"C": "pouse neste aeródromo e dirija-se ao pátio",
+"D": "afaste-se da área de pouso em uso"
+}
+},
+"REG-0055": {
+"correta": "D",
+"alts": {
+"A": "regresse para pousar",
+"B": "pare",
+"C": "livre decolagem",
+"D": "livre táxi"
+}
+},
+"REG-0056": {
+"correta": "A",
+"alts": {
+"A": "regresse ao ponto de partida no aeródromo",
+"B": "afaste-se da área de pouso em uso",
+"C": "pouse neste aeródromo e dirija-se ao pátio",
+"D": "livre táxi"
+}
+},
+"REG-0057": {
+"correta": "C",
+"alts": {
+"A": "livre pouso",
+"B": "pare",
+"C": "dê passagem a outra aeronave e continue no circuito",
+"D": "aeródromo impraticável, não pouse"
+}
+},
+"REG-0058": {
+"correta": "B",
+"alts": {
+"A": "branca nas asas e vermelha na cauda",
+"B": "vermelha na ponta da asa esquerda, verde na ponta da asa direita e branca na cauda",
+"C": "vermelha em ambas as asas e branca no nariz",
+"D": "verde na asa esquerda, vermelha na asa direita e branca na cauda"
+}
+},
+"REG-0059": {
+"correta": "D",
+"alts": {
+"A": "150 m",
+"B": "800 m",
+"C": "550 m",
+"D": "350 m"
+}
+},
+"REG-0060": {
+"correta": "C",
+"alts": {
+"A": "pode ser cruzada se a pista estiver visualmente livre",
+"B": "serve apenas de referência de posição, sem significado operacional",
+"C": "nunca deve ser cruzada enquanto estiver acesa, mesmo com autorização verbal para ingressar na pista",
+"D": "pode ser cruzada com autorização verbal do controle"
+}
+},
+"REG-0061": {
+"correta": "A",
+"alts": {
+"A": "1.600 m",
+"B": "500 m",
+"C": "150 m",
+"D": "800 m"
+}
+},
+"REG-0062": {
+"correta": "B",
+"alts": {
+"A": "verde e azul",
+"B": "azul e verde",
+"C": "vermelha e branca",
+"D": "branca e amarela"
+}
+},
+"REG-0063": {
+"correta": "A",
+"alts": {
+"A": "0 a 6, em que 6 corresponde a pista seca e 0 a frenagem menor que ruim",
+"B": "A a F, conforme a largura da pista",
+"C": "0 a 9, como nos antigos grupos de estado da pista",
+"D": "1 a 5, em que 5 corresponde à pior condição"
+}
+},
+"REG-0064": {
+"correta": "D",
+"alts": {
+"A": "quatro luzes brancas",
+"B": "três luzes vermelhas e uma branca",
+"C": "quatro luzes vermelhas",
+"D": "duas luzes vermelhas e duas brancas"
+}
+},
+"REG-0065": {
+"correta": "C",
+"alts": {
+"A": "VFR, IFR e SAR",
+"B": "NOTAM, AIC e SUP",
+"C": "GEN (generalidades), ENR (em rota) e AD (aeródromos)",
+"D": "MET, COM e RAC"
+}
+},
+"REG-0066": {
+"correta": "B",
+"alts": {
+"A": "meteorológica de fenômenos severos em rota",
+"B": "sobre o estabelecimento, a condição ou a modificação de instalação, serviço, procedimento ou perigo, cujo conhecimento oportuno é essencial às operações de voo",
+"C": "sobre o plano de voo apresentado",
+"D": "permanente, que só se altera a cada ciclo AIRAC"
+}
+},
+"REG-0067": {
+"correta": "B",
+"alts": {
+"A": "as condições meteorológicas do destino",
+"B": "a autorização para ingressar, pousar, decolar ou cruzar uma pista",
+"C": "a informação de tráfego essencial",
+"D": "a informação de vento à superfície"
+}
+},
+"REG-0068": {
+"correta": "A",
+"alts": {
+"A": "123,45 MHz",
+"B": "121,5 MHz",
+"C": "118,0 MHz",
+"D": "122,8 MHz"
+}
+},
+"REG-0069": {
+"correta": "C",
+"alts": {
+"A": "ATIS",
+"B": "AIC",
+"C": "AIRAC",
+"D": "NOTAM"
+}
+},
+"REG-0070": {
+"correta": "D",
+"alts": {
+"A": "deve aguardar a sequência de pouso estabelecida",
+"B": "tem prioridade apenas sobre aeronaves da mesma categoria",
+"C": "segue as regras normais de direito de passagem",
+"D": "tem prioridade sobre todas as demais aeronaves"
+}
+},
+"REG-0071": {
+"correta": "D",
+"alts": {
+"A": "prosseguir, pois a prioridade é de quem está à esquerda",
+"B": "desviar para a esquerda",
+"C": "aguardar que a aeronave maior decida",
+"D": "parar ou, sendo possível, desviar para a direita, mantendo distância segura"
+}
+},
+"REG-0072": {
+"correta": "B",
+"alts": {
+"A": "somente aos veículos de serviço",
+"B": "às aeronaves que estão decolando ou prestes a decolar e às que estão pousando",
+"C": "a nenhuma aeronave, pois já estão em movimento",
+"D": "apenas às aeronaves maiores"
+}
+},
+"REG-0073": {
+"correta": "A",
+"alts": {
+"A": "são permitidos voos IFR e VFR, e todos são separados entre si",
+"B": "os voos VFR recebem apenas informação de tráfego",
+"C": "são permitidos apenas voos IFR",
+"D": "não se exige autorização ATC para voos VFR"
+}
+},
+"REG-0074": {
+"correta": "C",
+"alts": {
+"A": "serviço de alerta, exclusivamente",
+"B": "serviço de controle de tráfego aéreo, com autorização obrigatória",
+"C": "serviço de assessoramento de tráfego aéreo",
+"D": "nenhum serviço"
+}
+},
+"REG-0075": {
+"correta": "D",
+"alts": {
+"A": "de controle terminal",
+"B": "perigosa",
+"C": "proibida",
+"D": "restrita"
+}
+},
+"REG-0076": {
+"correta": "C",
+"alts": {
+"A": "corresponde a um corredor em rota",
+"B": "abrange toda uma região de informação de voo",
+"C": "se estende do solo até um limite superior especificado, em torno de um ou mais aeródromos",
+"D": "começa em um limite inferior acima do solo e envolve a confluência de rotas"
+}
+},
+"REG-0077": {
+"correta": "A",
+"alts": {
+"A": "1.500 m na horizontal e 300 m (1.000 ft) na vertical",
+"B": "5 km na horizontal e 500 ft na vertical",
+"C": "600 m na horizontal e 150 m na vertical",
+"D": "300 m na horizontal e 1.500 m na vertical"
+}
+},
+"REG-0078": {
+"correta": "B",
+"alts": {
+"A": "dispensado de plano de voo e de comunicação",
+"B": "autorizado pelo órgão de controle para operar em zona de controle com condições abaixo dos mínimos visuais",
+"C": "realizado à noite, fora de espaço controlado",
+"D": "realizado acima do FL150"
+}
+},
+"REG-0079": {
+"correta": "B",
+"alts": {
+"A": "são sempre o FL100",
+"B": "estão especificados nas cartas de rota",
+"C": "são definidos pela torre do aeródromo de partida",
+"D": "são calculados pelo piloto a partir de 8 km para cada lado da rota"
+}
+},
+"REG-0080": {
+"correta": "A",
+"alts": {
+"A": "FL090",
+"B": "FL080",
+"C": "FL095",
+"D": "FL100"
+}
+},
+"REG-0081": {
+"correta": "C",
+"alts": {
+"A": "20 NM",
+"B": "1 NM",
+"C": "10 NM, ou 5 NM se o equipamento for adequado",
+"D": "3 NM em qualquer caso"
+}
+},
+"REG-0082": {
+"correta": "D",
+"alts": {
+"A": "fornecer previsão meteorológica oficial",
+"B": "substituir a responsabilidade do piloto em comando pela segurança do voo",
+"C": "garantir a pontualidade comercial das empresas aéreas",
+"D": "prevenir colisões entre aeronaves e entre aeronaves e obstáculos na área de manobras, e manter o fluxo de tráfego ordenado"
+}
+},
+"REG-0083": {
+"correta": "B",
+"alts": {
+"A": "a aeronave solicita mudança de nível",
+"B": "depois da fase de incerteza, as tentativas de comunicação e as averiguações não trazem notícias da aeronave",
+"C": "a aeronave declara ter iniciado o táxi",
+"D": "há certeza de que a aeronave fez pouso forçado"
+}
+},
+"REG-0084": {
+"correta": "C",
+"alts": {
+"A": "o piloto decide voltar à rota por conta própria",
+"B": "a aeronave muda de frequência",
+"C": "o controlador a instrui a retomar a navegação própria, informando a posição quando necessário",
+"D": "a aeronave atinge o nível de cruzeiro"
+}
+},
+"REG-0085": {
+"correta": "D",
+"alts": {
+"A": "somente em aeródromos sem torre",
+"B": "somente em rota, acima do FL290",
+"C": "apenas entre aeronaves da mesma categoria",
+"D": "sempre que forem maiores que os demais mínimos de separação por vigilância"
+}
+},
+"REG-0086": {
+"correta": "A",
+"alts": {
+"A": "completo (PVC), simplificado (PVS) e repetitivo (RPL)",
+"B": "diurno e noturno",
+"C": "visual, instrumento e misto",
+"D": "nacional, internacional e militar"
+}
+},
+"REG-0087": {
+"correta": "C",
+"alts": {
+"A": "3 dias antes do voo",
+"B": "45 minutos antes da EOBT",
+"C": "10 minutos antes da EOBT, na mesma data do voo",
+"D": "120 horas antes da EOBT"
+}
+},
+"REG-0088": {
+"correta": "B",
+"alts": {
+"A": "informar decolagem, pouso e mudança de nível",
+"B": "cancelar o plano de voo, modificar dados do plano e informar atraso na partida",
+"C": "informar atraso, cancelar e modificar",
+"D": "modificar, cancelar e informar atraso"
+}
+},
+"REG-0089": {
+"correta": "A",
+"alts": {
+"A": "FL055",
+"B": "FL045",
+"C": "FL050",
+"D": "FL060"
+}
+},
+"REG-0090": {
+"correta": "D",
+"alts": {
+"A": "ao passar pela altitude de transição",
+"B": "somente ao atingir a altitude mínima de descida",
+"C": "ao iniciar a descida do nível de cruzeiro, em qualquer caso",
+"D": "ao passar pelo nível de transição, ou quando o controle determinar ou autorizar"
+}
+},
+"REG-0091": {
+"correta": "D",
+"alts": {
+"A": "4.000 ft",
+"B": "3.970 ft",
+"C": "4.300 ft",
+"D": "3.700 ft"
+}
+},
+"REG-0092": {
+"correta": "C",
+"alts": {
+"A": "retornar ao aeródromo de partida em qualquer caso",
+"B": "descer imediatamente para condições visuais, por qualquer trajetória",
+"C": "selecionar o código 7600 e prosseguir de acordo com o plano de voo em vigor até o auxílio do destino, cumprindo os níveis e os horários previstos",
+"D": "manter espera indefinida sobre o último ponto de notificação"
+}
+},
+"REG-0093": {
+"correta": "B",
+"alts": {
+"A": "pode continuar operando indefinidamente sem o equipamento",
+"B": "pode, excepcionalmente, prosseguir o voo, devendo reparar ou trocar o equipamento no primeiro local de pouso",
+"C": "fica proibida de voar em espaço aéreo controlado por 30 dias",
+"D": "deve pousar imediatamente no aeródromo mais próximo"
+}
+},
+"REG-0094": {
+"correta": "A",
+"alts": {
+"A": "acionar a função de identificação especial do transponder, sem alterar o código",
+"B": "selecionar o código 7700",
+"C": "informar a posição por voz",
+"D": "desligar e religar o transponder"
+}
+},
+"REG-0095": {
+"correta": "B",
+"alts": {
+"A": "pouse neste aeródromo e dirija-se ao pátio",
+"B": "apesar de qualquer instrução anterior, não pouse por enquanto",
+"C": "livre pouso imediato",
+"D": "regresse para pousar"
+}
+},
+"REG-0096": {
+"correta": "A",
+"alts": {
+"A": "balançando as asas",
+"B": "acendendo e apagando duas vezes as luzes de navegação",
+"C": "sobrevoando a torre a baixa altura",
+"D": "selecionando o código 7600"
+}
+},
+"REG-0097": {
+"correta": "C",
+"alts": {
+"A": "inferior a 100 ft ou inexistente",
+"B": "não inferior a 200 ft, com RVR não inferior a 550 m",
+"C": "inferior a 200 ft e não inferior a 100 ft, com RVR não inferior a 300 m",
+"D": "de 500 ft, com visibilidade de 1.600 m"
+}
+},
+"REG-0098": {
+"correta": "D",
+"alts": {
+"A": "amarela e branca",
+"B": "branca e azul",
+"C": "vermelha e verde",
+"D": "verde e vermelha"
+}
+},
+"REG-0099": {
+"correta": "D",
+"alts": {
+"A": "considera-se a maior leitura",
+"B": "considera-se apenas a leitura da zona de toque",
+"C": "considera-se a média das leituras",
+"D": "todas as leituras devem atender ao mínimo aplicável"
+}
+},
+"REG-0100": {
+"correta": "C",
+"alts": {
+"A": "150 m",
+"B": "350 m",
+"C": "800 m",
+"D": "1.600 m"
+}
+},
+"REG-0101": {
+"correta": "A",
+"alts": {
+"A": "boa, boa a média, média, média a ruim, ruim e menor que ruim",
+"B": "A, B, C e D",
+"C": "leve, moderada, severa e extrema",
+"D": "seca, úmida, molhada e inundada"
+}
+},
+"REG-0102": {
+"correta": "B",
+"alts": {
+"A": "inteligível com dificuldade",
+"B": "perfeitamente inteligível",
+"C": "inteligível por vezes",
+"D": "ininteligível"
+}
+},
+"REG-0103": {
+"correta": "C",
+"alts": {
+"A": "ignorar o ATIS se houver contato rádio",
+"B": "solicitar novamente todas as informações de pouso",
+"C": "informar a letra de identificação da informação ATIS recebida",
+"D": "repetir todo o conteúdo do ATIS"
+}
+},
+"REG-0104": {
+"correta": "A",
+"alts": {
+"A": "Suplemento AIP",
+"B": "ATIS",
+"C": "plano de voo repetitivo",
+"D": "SIGMET"
+}
+},
+"SIS-0001": {
+"correta": "D",
+"alts": {
+"A": "o empuxo do motor e o peso da aeronave",
+"B": "o fluxo de combustível e o empuxo produzido",
+"C": "a pressão na saída e na entrada do compressor",
+"D": "a massa de ar que passa apenas pelo fan, por fora do núcleo, e a massa de ar que passa pelo núcleo do motor"
+}
+},
+"SIS-0002": {
+"correta": "B",
+"alts": {
+"A": "a operação normal em marcha lenta",
+"B": "a perturbação do escoamento no compressor, com possíveis estampidos, flutuação de rotação e aumento da temperatura dos gases",
+"C": "a parada do motor por falta de combustível",
+"D": "o estol aerodinâmico da asa próxima ao motor"
+}
+},
+"SIS-0003": {
+"correta": "C",
+"alts": {
+"A": "não depende da densidade do ar",
+"B": "aumenta com o aumento da temperatura externa",
+"C": "diminui com o aumento da temperatura externa e da altitude",
+"D": "aumenta com a altitude"
+}
+},
+"SIS-0004": {
+"correta": "B",
+"alts": {
+"A": "a temperatura do ar condicionado",
+"B": "a abertura da válvula de saída de fluxo (outflow valve)",
+"C": "a rotação dos motores",
+"D": "o fluxo de oxigênio das máscaras"
+}
+},
+"SIS-0005": {
+"correta": "D",
+"alts": {
+"A": "indica velocidade decrescente",
+"B": "permanece congelado no valor do momento da obstrução, em qualquer fase",
+"C": "indica zero",
+"D": "indica velocidade crescente, comportando-se como um altímetro"
+}
+},
+"SIS-0006": {
+"correta": "A",
+"alts": {
+"A": "o altímetro fica parado, o variômetro indica zero e o velocímetro indica menos que a velocidade real",
+"B": "o altímetro indica mais que a altitude real e o velocímetro indica zero",
+"C": "todos os instrumentos indicam corretamente",
+"D": "apenas o velocímetro é afetado"
+}
+},
+"SIS-0007": {
+"correta": "C",
+"alts": {
+"A": "efetuar curva para afastar-se do tráfego",
+"B": "manter a trajetória até avistar o tráfego",
+"C": "seguir o RA e informar o controle assim que possível",
+"D": "seguir a instrução do controle"
+}
+},
+"SIS-0008": {
+"correta": "A",
+"alts": {
+"A": "pressurização, ar condicionado, antigelo e partida de motores",
+"B": "resfriamento do combustível nos tanques",
+"C": "alimentação dos instrumentos giroscópicos elétricos",
+"D": "acionamento direto do trem de pouso"
+}
+},
+"SIS-0009": {
+"correta": "B",
+"alts": {
+"A": "o antigelo remove o gelo formado e o degelo impede a formação",
+"B": "o antigelo impede a formação do gelo e o degelo remove o gelo já formado",
+"C": "os dois têm a mesma função",
+"D": "o antigelo só funciona no solo"
+}
+},
+"SIS-0010": {
+"correta": "D",
+"alts": {
+"A": "botas pneumáticas infláveis",
+"B": "fluido anticongelante aplicado em voo",
+"C": "resistências elétricas em toda a asa",
+"D": "ar quente de sangria dos motores"
+}
+},
+"SIS-0011": {
+"correta": "A",
+"alts": {
+"A": "os fluidos espessados, tipos II e IV, oferecem tempo de proteção maior que o fluido tipo I",
+"B": "os fluidos tipos II e IV destinam-se apenas a turboélices lentos",
+"C": "o fluido tipo I oferece o maior tempo de proteção",
+"D": "todos os tipos oferecem o mesmo tempo de proteção"
+}
+},
+"SIS-0012": {
+"correta": "C",
+"alts": {
+"A": "no início do táxi",
+"B": "na decolagem",
+"C": "no início da aplicação final do fluido antigelo",
+"D": "no término do abastecimento"
+}
+},
+"SIS-0013": {
+"correta": "B",
+"alts": {
+"A": "10% do tempo total de voo",
+"B": "30 minutos em velocidade de espera, a 1.500 ft sobre o aeródromo, em condições padrão",
+"C": "45 minutos em velocidade de cruzeiro",
+"D": "até o aeródromo de alternativa mais distante"
+}
+},
+"SIS-0014": {
+"correta": "D",
+"alts": {
+"A": "ser usado apenas em emergência declarada",
+"B": "cobrir o voo até o aeródromo de alternativa",
+"C": "cobrir o táxi antes da decolagem",
+"D": "compensar fatores imprevistos, como desvios de rota, ventos diferentes do previsto e atrasos"
+}
+},
+"SIS-0015": {
+"correta": "C",
+"alts": {
+"A": "apenas o voo de cruzeiro entre destino e alternativa",
+"B": "30 minutos de espera sobre o destino",
+"C": "arremeter no destino, subir, voar até a alternativa, descer, aproximar e pousar",
+"D": "retornar ao aeródromo de partida"
+}
+},
+"SIS-0016": {
+"correta": "D",
+"alts": {
+"A": "a aeronave decolar com peso máximo",
+"B": "o voo tiver duração superior a 6 horas",
+"C": "o destino não tiver procedimento ILS",
+"D": "as condições meteorológicas no aeródromo de partida estiverem abaixo dos mínimos de pouso aplicáveis"
+}
+},
+"SIS-0017": {
+"correta": "A",
+"alts": {
+"A": "não exerça atividades nem conversas que não sejam essenciais à operação segura da aeronave",
+"B": "não utilize o piloto automático",
+"C": "mantenha a porta da cabine aberta",
+"D": "desligue todos os equipamentos de comunicação"
+}
+},
+"SIS-0018": {
+"correta": "B",
+"alts": {
+"A": "piloto, máquina e ambiente",
+"B": "ameaças, erros e estados indesejados da aeronave",
+"C": "planejamento, execução e revisão",
+"D": "perigos, riscos e acidentes"
+}
+},
+"SIS-0019": {
+"correta": "B",
+"alts": {
+"A": "planejamento, decisão e ação",
+"B": "percepção dos elementos, compreensão do seu significado e projeção do estado futuro",
+"C": "alerta, alarme e emergência",
+"D": "atenção, memória e reflexo"
+}
+},
+"SIS-0020": {
+"correta": "C",
+"alts": {
+"A": "estagnante",
+"B": "hipêmica (anêmica)",
+"C": "hipóxica",
+"D": "histotóxica"
+}
+},
+"SIS-0021": {
+"correta": "D",
+"alts": {
+"A": "3 a 5 segundos",
+"B": "20 a 30 minutos",
+"C": "5 a 10 minutos",
+"D": "30 a 60 segundos"
+}
+},
+"SIS-0022": {
+"correta": "A",
+"alts": {
+"A": "aumento da atitude de arfagem, levando-o a baixar o nariz",
+"B": "descida, levando-o a puxar o manche",
+"C": "curva para a esquerda",
+"D": "redução de velocidade"
+}
+},
+"SIS-0023": {
+"correta": "A",
+"alts": {
+"A": "falhas ativas e condições latentes se alinham através das várias camadas de defesa do sistema",
+"B": "a aeronave apresenta falha mecânica isolada",
+"C": "a tripulação segue os procedimentos padronizados",
+"D": "um único erro do piloto supera todas as defesas"
+}
+},
+"SIS-0024": {
+"correta": "B",
+"alts": {
+"A": "impor a própria opinião ao restante da tripulação",
+"B": "expressar com clareza e respeito informações, dúvidas e discordâncias relevantes para a segurança, independentemente da hierarquia",
+"C": "usar apenas fraseologia padrão com o controle",
+"D": "evitar discordar do comandante para preservar o ambiente"
+}
+},
+"SIS-0025": {
+"correta": "C",
+"alts": {
+"A": "ROGER",
+"B": "NEGATIVE",
+"C": "UNABLE",
+"D": "WILCO"
+}
+},
+"SIS-0026": {
+"correta": "D",
+"alts": {
+"A": "executar espera em voo sobre a pista 27",
+"B": "cruzar a pista 27 sem demora",
+"C": "alinhar na pista 27 e aguardar",
+"D": "parar antes do ponto de espera da pista 27 e não ingressar nela"
+}
+},
+"SIS-0027": {
+"correta": "B",
+"alts": {
+"A": "entendi e vou cumprir",
+"B": "recebi toda a sua última transmissão",
+"C": "sim, afirmativo",
+"D": "repita a mensagem"
+}
+},
+"SIS-0028": {
+"correta": "A",
+"alts": {
+"A": "vento de cauda, vento de través e vento de proa",
+"B": "rajada, cortante e calmaria",
+"C": "vento de proa, vento de cauda e vento de través",
+"D": "vento de través, vento de proa e vento de cauda"
+}
+},
+"SIS-0029": {
+"correta": "C",
+"alts": {
+"A": "ausência de ignição do combustível",
+"B": "pressão de óleo acima do limite",
+"C": "temperatura dos gases de escapamento acima do limite durante a partida",
+"D": "motor que acende, mas não acelera até a marcha lenta"
+}
+},
+"SIS-0030": {
+"correta": "D",
+"alts": {
+"A": "o consumo de combustível e o empuxo",
+"B": "as rotações N1 e N2",
+"C": "o fluxo de ar derivado e o fluxo de ar que passa pelo núcleo",
+"D": "a pressão na descarga da turbina e a pressão na entrada do compressor"
+}
+},
+"SIS-0031": {
+"correta": "A",
+"alts": {
+"A": "redirecionam o fluxo do motor para a frente e são mais eficazes em alta velocidade, logo após o toque",
+"B": "substituem os freios de roda em qualquer condição",
+"C": "invertem o sentido de rotação do motor",
+"D": "são mais eficazes em baixa velocidade, no fim da corrida"
+}
+},
+"SIS-0032": {
+"correta": "B",
+"alts": {
+"A": "o funcionamento restrito à fase de cruzeiro",
+"B": "a função preditiva, que compara a posição da aeronave com um banco de dados de terreno e alerta com antecedência",
+"C": "a medição da altura apenas por rádio-altímetro",
+"D": "a substituição do sistema anticolisão entre aeronaves"
+}
+},
+"SIS-0033": {
+"correta": "D",
+"alts": {
+"A": "aquecem o bordo de ataque continuamente com ar de sangria",
+"B": "impedem a formação de gelo por aquecimento elétrico",
+"C": "expelem fluido anticongelante pelo bordo de ataque",
+"D": "inflam ciclicamente para quebrar o gelo já acumulado"
+}
+},
+"SIS-0034": {
+"correta": "C",
+"alts": {
+"A": "ar de sangria dos motores",
+"B": "botas pneumáticas",
+"C": "aquecimento elétrico",
+"D": "fluido aplicado no solo"
+}
+},
+"SIS-0035": {
+"correta": "D",
+"alts": {
+"A": "relaciona os equipamentos de emergência da cabine de passageiros",
+"B": "autoriza o voo com qualquer item inoperante, a critério do piloto",
+"C": "é a lista de verificação usada antes da partida dos motores",
+"D": "define com quais itens inoperantes, e sob quais condições, a aeronave pode ser despachada"
+}
+},
+"SIS-0036": {
+"correta": "A",
+"alts": {
+"A": "75 minutos de voo, em velocidade de cruzeiro com um motor inoperante, em condições padrão e ar calmo",
+"B": "120 minutos de voo",
+"C": "60 minutos de voo",
+"D": "180 minutos de voo"
+}
+},
+"SIS-0037": {
+"correta": "B",
+"alts": {
+"A": "30 minutos em espera a 1.500 ft sobre o aeródromo",
+"B": "10% do combustível previsto para a etapa, podendo ser reduzido a 5% com programa de monitoramento de consumo, e nunca menos que o necessário para 5 minutos de espera",
+"C": "45 minutos em regime de cruzeiro",
+"D": "3% do combustível da etapa, sem valor mínimo"
+}
+},
+"SIS-0038": {
+"correta": "C",
+"alts": {
+"A": "hipóxia por falta de pressurização",
+"B": "intoxicação por monóxido de carbono",
+"C": "hiperventilação",
+"D": "doença descompressiva"
+}
+},
+"SIS-0039": {
+"correta": "A",
+"alts": {
+"A": "invulnerabilidade",
+"B": "antiautoridade",
+"C": "impulsividade",
+"D": "resignação"
+}
+},
+"SIS-0040": {
+"correta": "D",
+"alts": {
+"A": "permission for the proposed action is granted",
+"B": "repeat all, or the specified part, of your last transmission",
+"C": "continue with the approach",
+"D": "wait and I will call you"
+}
+},
+"SIS-0041": {
+"correta": "B",
+"alts": {
+"A": "decolar imediatamente",
+"B": "entrar na pista, alinhar e aguardar a autorização de decolagem",
+"C": "livrar a pista pela primeira saída",
+"D": "aguardar no ponto de espera, fora da pista"
+}
+},
+"AER-0024": {
+"correta": "C",
+"alts": {
+"A": "aplicar leme alternado, acompanhando cada ciclo de guinada",
+"B": "aumentar a velocidade e subir",
+"C": "aplicar pequenos comandos de aileron contra o rolamento, sem tentar acompanhar a oscilação com o leme",
+"D": "estender spoilers e trem de pouso"
+}
+},
+"REG-0037": {
+"correta": "D",
+"alts": {
+"A": "120 horas antes da EOBT",
+"B": "45 minutos além da EOBT",
+"C": "10 minutos antes da EOBT",
+"D": "35 minutos além da EOBT"
+}
+},
+"REG-0038": {
+"correta": "B",
+"alts": {
+"A": "45 minutos antes da EOBT, ou 30 minutos pela internet",
+"B": "30 minutos antes da EOBT, por qualquer meio",
+"C": "60 minutos antes da EOBT",
+"D": "10 minutos antes da EOBT"
+}
+}
+}

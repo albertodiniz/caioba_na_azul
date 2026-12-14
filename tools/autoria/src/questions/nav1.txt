@@ -1,0 +1,361 @@
+#Q nav-basica 1 st=calculo sub=Tempo, velocidade e distância
+E: Com velocidade em relação ao solo de 240 kt, o tempo necessário para percorrer 60 NM é de:
+A: 15 minutos
+B: 4 minutos :: É o resultado de dividir a velocidade pela distância.
+C: 25 minutos :: Corresponderia a uma velocidade de 144 kt.
+D: 40 minutos :: Corresponderia a uma velocidade de 90 kt.
+X: A 240 kt a aeronave percorre 4 NM por minuto. 60 ÷ 4 = 15 minutos.
+K: Tempo = distância ÷ velocidade
+S: 240 kt = 4 NM por minuto || 60 ÷ 4 = 15 minutos
+V: 60/240*60 == 15
+R: m-phak16 ; time, speed and distance
+
+#Q nav-basica 2 st=calculo sub=Navegação convencional
+E: Pela regra do 1 em 60, uma aeronave que se encontra 3 NM fora da rota após percorrer 90 NM tem um erro de rumo de aproximadamente:
+A: 2°
+B: 3° :: Seria 3° se o desvio fosse de 3 NM em 60 NM.
+C: 30° :: Erro de uma ordem de grandeza.
+D: 0,5° :: Inverte a relação entre desvio e distância.
+X: Erro em graus ≈ (desvio ÷ distância percorrida) × 60 = (3 ÷ 90) × 60 = 2°.
+K: Regra do 1 em 60
+S: 3 ÷ 90 = 0,0333 || 0,0333 × 60 = 2°
+V: abs(3/90*60 - 2) < 1e-9
+R: m-phak16 ; dead reckoning
+
+#Q nav-basica 2 st=calculo sub=Tempo, velocidade e distância
+E: Para uma descida com ângulo de 3°, do FL330 até 3.000 ft, usando a regra de 3 NM para cada 1.000 ft, a distância necessária é de aproximadamente:
+A: 90 NM
+B: 30 NM :: Usa 1 NM para cada 1.000 ft.
+C: 99 NM :: Considera os 33.000 ft, sem descontar a altitude final.
+D: 110 NM :: Não decorre da regra indicada.
+X: Altitude a perder: 33.000 − 3.000 = 30.000 ft. 30 × 3 = 90 NM. A razão de descida correspondente é de cerca de 5 vezes a velocidade em relação ao solo, em ft/min.
+K: Planejamento de descida a 3°
+S: 33.000 − 3.000 = 30.000 ft || 30 × 3 = 90 NM
+V: (33000-3000)/1000*3 == 90
+R: m-ifh ; descent planning
+
+#Q nav-basica 2 st=calculo sub=Rumos e proas
+E: O rumo verdadeiro de uma rota é 100° e a declinação magnética local é de 20° W. O rumo magnético é:
+A: 120°
+B: 080° :: A declinação oeste é somada, não subtraída.
+C: 100° :: Só seria igual com declinação nula.
+D: 280° :: É o rumo recíproco do verdadeiro.
+X: Para passar de verdadeiro a magnético, soma-se a declinação oeste e subtrai-se a declinação leste. 100° + 20° = 120°.
+K: Conversão de rumo verdadeiro em magnético
+P: No Brasil a declinação é oeste em quase todo o território, por isso o rumo magnético é maior que o verdadeiro.
+S: Declinação W soma || 100° + 20° = 120°
+V: 100 + 20 == 120
+R: m-phak16 ; magnetic variation
+
+#Q nav-basica 2 st=calculo sub=Rumos e proas
+E: Uma aeronave pousa na pista 09 com vento de 120° com 20 kt. Sabendo que sen 30° = 0,5, a componente de vento de través é de:
+A: 10 kt
+B: 20 kt :: Seria 20 kt se o vento estivesse a 90° da pista.
+C: 17 kt :: É a componente de proa, 20 × cos 30°.
+D: 5 kt :: Não corresponde ao seno do ângulo.
+X: O ângulo entre o vento e a pista é de 120° − 090° = 30°. Componente de través = 20 × sen 30° = 10 kt.
+K: Componente de vento de través
+S: Ângulo = 120° − 090° = 30° || 20 × 0,5 = 10 kt
+V: 20*0.5 == 10
+R: m-phak11 ; crosswind component
+
+#Q nav-radio 1 sub=Radiais
+E: Uma radial de VOR é:
+A: uma marcação magnética que parte da estação
+B: uma marcação magnética em direção à estação :: Essa é a QDM, o curso para a estação.
+C: uma marcação verdadeira em direção à estação :: A referência do VOR é magnética e a radial parte da estação.
+D: a proa da aeronave no momento da leitura :: A radial independe da proa.
+X: O VOR emite 360 radiais, referenciadas ao norte magnético. Uma aeronave a leste da estação está na radial 090, qualquer que seja sua proa.
+K: Definição de radial
+R: m-sky-vor ; radiais
+M: m-yt-vor
+
+#Q nav-radio 2 sub=QDM e QDR
+E: QDM e QDR significam, respectivamente:
+A: rumo magnético para a estação e marcação magnética a partir da estação
+B: marcação magnética a partir da estação e rumo magnético para a estação :: As definições estão invertidas.
+C: rumo verdadeiro para a estação e marcação verdadeira da estação :: As marcações verdadeiras são QUJ e QTE.
+D: pressão ao nível do mar e pressão ao nível do aeródromo :: Essas são QNH e QFE.
+X: O QDR equivale à radial. QDM e QDR diferem de 180°.
+K: QDM e QDR
+R: m-ifh ; ADF and VOR bearings
+
+#Q nav-radio 2 st=calculo sub=NDB e ADF
+E: Uma aeronave mantém proa magnética de 040° e o ADF indica marcação relativa de 100°. O QDM para a estação é:
+A: 140°
+B: 060° :: A marcação relativa foi subtraída da proa de forma indevida.
+C: 320° :: É o QDR, a marcação recíproca.
+D: 100° :: É a própria marcação relativa, sem somar a proa.
+X: QDM = proa magnética + marcação relativa = 040° + 100° = 140°. Se a soma passar de 360°, subtraem-se 360°.
+K: QDM = proa magnética + marcação relativa
+S: 040° + 100° = 140°
+V: (40+100) % 360 == 140
+R: m-ifh ; ADF relative bearing
+
+#Q nav-radio 2 sub=DME
+E: A distância indicada pelo DME é:
+A: a distância inclinada entre a aeronave e a estação
+B: a distância horizontal sobre o solo :: O DME mede em linha direta até a estação.
+C: a distância até a cabeceira da pista em uso :: Mede a distância até a estação DME, onde quer que esteja instalada.
+D: a altura da aeronave sobre a estação, em qualquer posição :: Só coincide com a altura quando a aeronave está na vertical da estação.
+X: O erro em relação à distância horizontal é maior perto da estação e em grande altitude. Na vertical da estação, a 12.000 ft, o DME indica cerca de 2 NM.
+K: DME mede distância inclinada
+R: m-sky-dme ; slant range
+
+#Q nav-radio 2 sub=VOR
+E: O alcance de recepção de um VOR é limitado principalmente por:
+A: linha de visada, pois opera em VHF
+B: efeito noturno :: É erro característico do NDB.
+C: refração costeira :: É erro característico do NDB.
+D: estática de trovoadas :: Afeta fortemente o ADF, não o VOR.
+X: O VOR opera entre 108 e 117,95 MHz. As ondas VHF propagam-se em linha reta, de modo que o alcance cresce com a altitude da aeronave.
+K: Propagação em VHF e linha de visada
+R: m-sky-vor ; limitações
+
+#Q nav-radio 2 sub=NDB e ADF
+E: O NDB opera nas faixas de baixa e média frequência e está sujeito a erros como:
+A: efeito noturno, refração costeira e interferência de trovoadas
+B: cone de confusão e erro de linha de visada, exclusivamente :: A limitação de linha de visada é do VOR.
+C: erro de distância inclinada :: É característica do DME.
+D: falsa rampa de planeio :: É característica do glide slope do ILS.
+X: Ao amanhecer e ao anoitecer, ondas refletidas na ionosfera interferem na onda de superfície. A agulha do ADF também se desvia ao cruzar a linha da costa em ângulo e tende a apontar para descargas elétricas.
+K: Erros do NDB e do ADF
+R: m-ifh ; NDB errors
+
+#Q nav-radio 3 sub=VOR
+E: Uma aeronave está sobre a radial 180 de um VOR. Para voar diretamente à estação com o indicador de desvio centralizado e indicação TO, o piloto deve selecionar o curso:
+A: 360°
+B: 180° :: Com 180° selecionado, o indicador centraliza com indicação FROM.
+C: 090° :: Com esse curso o indicador não centraliza nessa posição.
+D: 270° :: Com esse curso o indicador não centraliza nessa posição.
+X: Na radial 180 a aeronave está ao sul da estação. O curso para a estação é o recíproco da radial: 360°.
+K: Radial e curso TO/FROM
+P: Voar para a estação é voar o recíproco da radial em que se está.
+R: m-ifh ; VOR orientation
+
+#Q nav-ils 1 sub=ILS
+E: No ILS, a orientação lateral e a orientação vertical são fornecidas, respectivamente, por:
+A: localizador, em VHF, e glide slope, em UHF
+B: glide slope, em VHF, e localizador, em UHF :: As funções estão invertidas.
+C: marcadores e DME :: Marcadores e DME dão informação de distância, não de trajetória.
+D: VOR e NDB :: Não são componentes do ILS.
+X: O localizador alinha a aeronave com o eixo da pista. O glide slope define a rampa, normalmente de 3°. A frequência do glide slope é pareada à do localizador.
+K: Componentes do ILS
+R: m-sky-ils ; componentes
+
+#Q nav-ils 2 sub=Aproximações de precisão
+E: A principal diferença entre aproximações de precisão e de não precisão é que, nas de precisão:
+A: há guia vertical eletrônica, e o mínimo é uma altitude ou altura de decisão (DA/DH)
+B: não há guia vertical, e o mínimo é uma altitude mínima de descida (MDA) :: Essa é a característica das aproximações de não precisão.
+C: o piloto pode descer abaixo do mínimo sem referências visuais :: Em nenhuma aproximação se desce abaixo do mínimo sem referências visuais.
+D: usa-se exclusivamente NDB :: Aproximação NDB é de não precisão.
+X: Na DA ou DH, sem as referências visuais exigidas, a aproximação perdida deve ser iniciada. A MDA é um piso: sem as referências visuais, não se desce abaixo dela.
+K: DA/DH versus MDA
+R: m-icao9365 ; glossário (instrument approach procedure, DA/DH, MDA/MDH)
+M: m-sky-ils
+
+#Q nav-ils 2 sub=ILS
+E: Uma aproximação ILS categoria I tem, pelos padrões da ICAO, altura de decisão não inferior a:
+A: 200 ft, com RVR não inferior a 550 m
+B: 100 ft, com RVR não inferior a 300 m :: São os valores de referência da categoria II.
+C: 50 ft, sem exigência de RVR :: Valores associados a operações de categoria III.
+D: 500 ft, com visibilidade de 1.600 m :: São valores típicos de aproximações de não precisão.
+X: Categoria I: DH de 200 ft ou mais e RVR de 550 m ou mais. Categoria II: DH abaixo de 200 ft e não inferior a 100 ft, com RVR de 300 m ou mais. Categoria III: DH abaixo de 100 ft ou inexistente.
+K: Mínimos de categoria ILS
+R: m-sky-ils ; categorias
+
+#Q nav-ils 2 st=calculo sub=ILS
+E: Em uma rampa de 3°, que corresponde a cerca de 300 ft por milha náutica, a altura esperada sobre a zona de toque a 5 NM é de aproximadamente:
+A: 1.500 ft
+B: 500 ft :: Usa 100 ft por milha náutica.
+C: 3.000 ft :: Usa 600 ft por milha náutica.
+D: 900 ft :: Corresponde a 3 NM, não a 5 NM.
+X: 5 × 300 = 1.500 ft. A conferência de altitude e distância é uma verificação cruzada importante da rampa.
+K: Relação altura e distância em rampa de 3°
+S: 5 NM × 300 ft/NM = 1.500 ft
+V: 5*300 == 1500
+R: m-ifh ; glide path
+
+#Q nav-ils 3 sub=Aproximações de não precisão
+E: Em uma aproximação de não precisão, ao atingir a MDA sem referências visuais, o piloto deve:
+A: manter a MDA até o ponto de aproximação perdida e, sem contato visual, iniciar a arremetida
+B: continuar a descida até a elevação do aeródromo :: Abaixo da MDA só com referências visuais.
+C: arremeter imediatamente ao atingir a MDA, antes do ponto de aproximação perdida :: Pode prosseguir nivelado na MDA até o ponto de aproximação perdida.
+D: descer mais 100 ft para tentar contato visual :: A MDA não admite perda de altura.
+X: A arremetida é iniciada, no máximo, no ponto de aproximação perdida. Muitos operadores usam técnica de descida contínua, tratando o mínimo como altitude de decisão com margem.
+K: Conduta na MDA
+R: m-iph4 ; nonprecision approaches
+
+#Q nav-pbn 2 sub=RNP
+E: A diferença fundamental entre uma especificação RNP e uma especificação RNAV é que a RNP exige:
+A: monitoramento e alerta de performance de navegação a bordo
+B: uso exclusivo de auxílios em solo :: As duas admitem diversos sensores, inclusive GNSS.
+C: precisão menor que a RNAV :: O que distingue é o monitoramento, não um nível de precisão menor.
+D: piloto automático acoplado em todas as fases :: Não é o critério que diferencia as especificações.
+X: Em RNP, o sistema acompanha a própria performance e alerta a tripulação se a precisão requerida não puder ser garantida.
+K: RNP = RNAV + monitoramento e alerta a bordo
+R: m-sky-pbn ; RNAV and RNP specifications
+M: m-yt-rnavrnp
+
+#Q nav-pbn 2 sub=RNP
+E: Em uma especificação RNP 1, o número 1 indica que:
+A: o erro lateral total deve ficar dentro de 1 NM durante pelo menos 95% do tempo de voo
+B: é necessário 1 satélite para navegar :: O número refere-se à precisão lateral em milhas náuticas.
+C: a aeronave deve manter 1.000 ft de separação :: Não trata de separação vertical.
+D: há 1 minuto de tolerância nos fixos :: A especificação refere-se à precisão lateral, não a tempo.
+X: O valor associado à especificação é a precisão lateral requerida, em milhas náuticas, para 95% do tempo de voo.
+K: Significado do valor RNP
+R: m-sky-pbn ; navigation specifications
+
+#Q nav-pbn 2 sub=PBN
+E: O conceito PBN (navegação baseada em performance) apoia-se em três componentes:
+A: infraestrutura de auxílios à navegação, especificação de navegação e aplicação de navegação
+B: VOR, DME e NDB :: São auxílios, parte da infraestrutura, não os componentes do conceito.
+C: piloto, controlador e despachante :: Não são os componentes do conceito PBN.
+D: latitude, longitude e altitude :: São coordenadas, não componentes do conceito.
+X: A especificação de navegação define os requisitos de aeronave e tripulação. A infraestrutura são os auxílios em solo e no espaço. A aplicação é o uso de ambos em rotas e procedimentos.
+K: Componentes do PBN
+R: m-sky-pbn ; componentes do conceito PBN
+
+#Q nav-pbn 3 sub=RNAV
+E: Para detectar a falha de um satélite, a função RAIM de um receptor GNSS precisa de pelo menos:
+A: 5 satélites visíveis
+B: 3 satélites visíveis :: Três satélites só permitem posição em duas dimensões.
+C: 4 satélites visíveis :: Quatro permitem posição em três dimensões, mas sem verificação de integridade.
+D: 24 satélites visíveis :: É o número nominal da constelação, não o exigido pelo receptor.
+X: Com quatro satélites obtém-se a posição em três dimensões. O quinto permite detectar uma medida inconsistente. Com seis, o receptor pode também excluir o satélite defeituoso.
+K: RAIM e número de satélites
+R: m-ifh ; GNSS and RAIM
+
+#Q nav-pbn 2 sub=RNP
+E: Em uma carta de aproximação RNP, a linha de mínimos LNAV corresponde a uma aproximação:
+A: com guia lateral apenas, voada até uma MDA
+B: com guia lateral e vertical, voada até uma DA :: Essa descrição corresponde a LNAV/VNAV ou LPV.
+C: de precisão categoria I :: LNAV não é aproximação de precisão.
+D: visual, sem mínimos publicados :: É procedimento por instrumentos com mínimos publicados.
+X: As linhas LNAV/VNAV e LPV oferecem guia vertical e mínimos expressos em altitude de decisão. A linha LNAV é de não precisão.
+K: Mínimos LNAV, LNAV/VNAV e LPV
+R: m-iph4 ; RNAV (GPS) approach minima
+
+#Q nav-proc 2 sub=Procedimentos de espera
+E: No procedimento de espera padrão:
+A: as curvas são à direita, e a perna de afastamento dura 1 minuto até 14.000 ft e 1 minuto e meio acima
+B: as curvas são à esquerda, e a perna de afastamento dura 2 minutos :: Curvas à esquerda caracterizam a espera não padrão.
+C: as curvas são à direita, e a perna de aproximação dura 4 minutos :: Os tempos de referência são 1 minuto e 1 minuto e meio.
+D: não há limite de velocidade :: Há velocidades máximas por faixa de nível.
+X: A espera padrão tem curvas à direita. A espera com curvas à esquerda é chamada de não padrão e vem indicada na carta ou na autorização.
+K: Espera padrão
+R: m-sky-hold ; standard holding pattern
+M: m-yt-espera2
+
+#Q nav-proc 2 sub=Procedimentos de espera
+E: Os três tipos de entrada em um procedimento de espera são:
+A: direta, paralela e deslocada
+B: direta, inversa e circular :: Não são os nomes das entradas padrão.
+C: visual, instrumental e radar :: Não se referem às entradas de espera.
+D: alta, média e baixa :: Não se referem às entradas de espera.
+X: A entrada é escolhida pelo setor de onde a aeronave se aproxima do fixo, com tolerância de 5° nos limites dos setores. A entrada deslocada também é chamada de gota.
+K: Entradas na espera
+R: m-sky-hold ; entry procedures
+M: m-yt-espera1
+
+#Q nav-proc 2 st=fonte sub=Procedimentos de espera
+E: Segundo a AIP Brasil, a velocidade indicada máxima em espera, em condições normais, até 14.000 ft, é de:
+A: 230 kt
+B: 265 kt :: É o limite entre 20.000 ft e 34.000 ft.
+C: 280 kt :: É o limite em condições de turbulência.
+D: 200 kt :: Não é o valor publicado.
+X: Entre 14.000 e 20.000 ft o limite é de 240 kt; entre 20.000 e 34.000 ft, de 265 kt; acima de 34.000 ft, Mach 0,83.
+K: Velocidades máximas em espera
+R: m-aip-enr15 ; item 1.4
+
+#Q nav-proc 3 st=fonte sub=Procedimentos de espera
+E: Segundo a AIP Brasil, acima de 34.000 ft a velocidade máxima em espera é de:
+A: Mach 0,83
+B: 265 kt :: É o limite entre 20.000 ft e 34.000 ft.
+C: Mach 0,80 :: Aparece na tabela como alternativa em turbulência, na faixa de 14.000 a 20.000 ft.
+D: 300 kt :: Não é o valor publicado.
+X: A tabela de espera da AIP segue os valores da ICAO: 230 kt, 240 kt, 265 kt e Mach 0,83, conforme a faixa de nível.
+K: Velocidade de espera em nível alto
+R: m-aip-enr15 ; item 1.4
+
+#Q nav-proc 2 st=fonte sub=SID
+E: Segundo a AIP Brasil, o gradiente mínimo padrão de subida em uma SID, quando outro maior não estiver publicado, é de:
+A: 3,3%
+B: 2,4% :: É o gradiente do segundo segmento de decolagem dos bimotores.
+C: 5,0% :: Só se aplica quando publicado na carta.
+D: 1,2% :: É o gradiente do segmento final de decolagem dos bimotores.
+X: O gradiente de procedimento considera todos os motores operando. Não deve ser confundido com os gradientes de certificação com motor inoperante.
+K: Gradiente padrão de SID
+P: Gradiente de SID é exigência de procedimento, com todos os motores. Os gradientes de certificação são com motor inoperante.
+R: m-aip-enr15 ; item 3.1
+
+#Q nav-proc 1 sub=STAR
+E: A STAR é:
+A: uma rota padrão de chegada por instrumentos, que liga a fase de rota ao início da aproximação
+B: um procedimento de saída por instrumentos :: Esse é a SID.
+C: a carta de aproximação final :: Essa é a IAC.
+D: uma carta de estacionamento :: Essa é a PDC.
+X: As STAR ordenam o fluxo de chegada e normalmente terminam em um fixo a partir do qual se inicia a aproximação por instrumentos.
+K: Finalidade da STAR
+R: m-aip-gen32 ; item 4.2
+
+#Q nav-proc 2 sub=IAC
+E: A sequência correta dos segmentos de um procedimento de aproximação por instrumentos é:
+A: chegada, inicial, intermediário, final e aproximação perdida
+B: inicial, final, intermediário e chegada :: A ordem está incorreta.
+C: final, intermediário, inicial e aproximação perdida :: A ordem está invertida.
+D: chegada, espera, final e táxi :: Espera e táxi não são segmentos do procedimento.
+X: O segmento inicial começa no fixo de aproximação inicial, o intermediário prepara configuração e velocidade, e o final começa no fixo ou ponto de aproximação final.
+K: Segmentos da aproximação por instrumentos
+R: m-iph4 ; approach segments
+
+#Q nav-proc 2 st=fonte sub=Procedimentos de espera
+E: Segundo a AIP Brasil, a razão de subida ou de descida em espera deve ficar, salvo autorização em contrário, entre:
+A: 500 e 1.000 ft/min
+B: 1.000 e 2.000 ft/min :: Excede a faixa publicada.
+C: 100 e 300 ft/min :: É inferior à faixa publicada.
+D: 2.000 e 3.000 ft/min :: Excede muito a faixa publicada.
+X: A faixa permite ao controle prever o tempo de mudança de nível das aeronaves empilhadas na espera. Pode ser alterada com autorização ou por solicitação do APP.
+K: Razão de subida e descida em espera
+R: m-aip-enr15 ; itens 1.5, 1.7 e 1.8
+
+#Q nav-rota 2 sub=Altitudes mínimas de segurança
+E: A altitude mínima de setor (MSA), indicada nas cartas de aproximação, garante margem mínima de 300 m (1.000 ft) sobre os obstáculos em um raio de:
+A: 25 NM do auxílio ou ponto de referência
+B: 10 NM do aeródromo :: O raio padrão é maior.
+C: 100 NM do auxílio :: Excede o raio padrão.
+D: 5 NM da cabeceira :: Não é o critério da MSA.
+X: A MSA é altitude de emergência e de orientação. Não garante recepção de auxílios nem substitui as altitudes do procedimento.
+K: Altitude mínima de setor
+R: m-iph4 ; minimum safe/sector altitude
+
+#Q nav-rota 2 sub=Interpretação de cartas
+E: A carta que apresenta o procedimento de aproximação por instrumentos de um aeródromo brasileiro é a:
+A: IAC
+B: SID :: Apresenta o procedimento de saída por instrumentos.
+C: ADC :: É a carta de aeródromo.
+D: ENRC :: É a carta de rotas.
+X: Outras siglas da AIP Brasil: STAR (chegada padrão por instrumentos), ARC (carta de área), ADC (carta de aeródromo), PDC (carta de estacionamento de aeronaves) e VAC (carta de aproximação visual).
+K: Tipos de cartas aeronáuticas
+R: m-aip-gen32 ; itens 4.1 e 4.2
+
+#Q nav-rota 2 st=fonte sub=Aerovias superiores e inferiores
+E: Segundo a AIP Brasil, as aerovias inferiores situadas abaixo do FL145, inclusive, são classificadas como espaço aéreo:
+A: classe D
+B: classe A :: A classe A aplica-se às aerovias inferiores acima do FL145 e às superiores.
+C: classe G :: A classe G aplica-se às FIR, fora dos espaços controlados.
+D: classe F :: A classe F aplica-se às rotas de assessoramento.
+X: Na prática, voos VFR podem usar as aerovias inferiores abaixo do FL145, sujeitos a controle e recebendo informação de tráfego. Acima do FL145, só voos IFR.
+K: Classificação das aerovias no Brasil
+R: m-aip-enr14 ; item 2 (aplicação das classes)
+
+#Q nav-rota 2 sub=Níveis mínimos de voo
+E: A altitude mínima em rota (MEA) publicada para um trecho de aerovia assegura:
+A: separação de obstáculos e recepção adequada dos auxílios à navegação que definem o trecho
+B: apenas separação de obstáculos, sem considerar os auxílios :: Essa descrição corresponde à altitude mínima de livramento de obstáculos.
+C: separação de outras aeronaves :: A separação é função do controle de tráfego aéreo.
+D: melhor consumo de combustível :: Não tem relação com consumo.
+X: Abaixo da MEA, a recepção dos auxílios convencionais pode não estar garantida, ainda que os obstáculos estejam livres.
+K: Altitude mínima em rota
+R: m-iph2 ; en route altitudes

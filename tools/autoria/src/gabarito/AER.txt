@@ -1,0 +1,63 @@
+# Registros da checagem do gabarito — Aerodinâmica (13/12/2026)
+# ID | método (F fonte oficial vigente, M manual de referência, H edição anterior da norma, C cálculo refeito, R revisão técnica) | material ; local | o que foi conferido | o que foi corrigido
+AER-0001 | M | m-phak05pdf ; Forces Acting on the Aircraft | O arrasto atua para trás, paralelo ao vento relativo; a tração é a força para a frente que se opõe ao arrasto. Logo, a força de sentido contrário ao do vento relativo é a tração.
+AER-0002 | M | m-phak05pdf ; Forces Acting on the Aircraft | A sustentação atua perpendicularmente à trajetória e ao vento relativo; o arrasto, paralelamente a ele.
+AER-0003 | M | m-phak05pdf ; Forces Acting on the Aircraft | Ângulo de ataque: ângulo agudo entre a corda e o vento relativo. O glossário do PHAK repete a definição.
+AER-0004 | M | m-phak04pdf ; Bernoulli's Principle of Differential Pressure | A pressão em um fluido em movimento cai quando a velocidade aumenta.
+AER-0005 | M | m-phak04pdf ; Bernoulli's Principle of Differential Pressure (tubo de Venturi) | Na garganta o ar acelera e a pressão cai; a massa que entra é a mesma que sai. | Saiu a frase sobre o regime supersônico, que não está na fonte lida.
+AER-0006 | C | m-phak05pdf ; Lift | A sustentação é proporcional ao quadrado da velocidade. Conta refeita: 2² = 4.
+AER-0007 | M | m-phak05pdf ; Forces Acting on the Aircraft | Em voo reto e nivelado sem aceleração, sustentação e peso se equilibram, assim como tração e arrasto. O manual trata a frase como simplificação útil.
+AER-0008 | M | m-phak05pdf ; Forces Acting on the Aircraft | O vento relativo é paralelo à trajetória e de sentido oposto ao do deslocamento.
+AER-0009 | M | m-phak05pdf ; Laminar and Turbulent Boundary Layer Flow | A camada laminar tem menos atrito, mas se rompe mais facilmente; a turbulenta tem mais atrito e adia a separação.
+AER-0010 | M | m-phak05pdf ; Boundary Layer Separation | Os geradores de vórtices acrescentam energia à camada limite e retardam a separação. A AC 61-107B, item 3-3a(5), cita a separação induzida por onda de choque.
+AER-0011 | M | m-phak05pdf ; Stalls | O estol ocorre ao exceder o ângulo de ataque crítico, em qualquer velocidade ou atitude.
+AER-0012 | C | m-phak05pdf ; Load Factors in Steep Turns | Curva nivelada de 60°: 2 g. A velocidade de estol cresce com a raiz quadrada do fator de carga: √2 = 1,41.
+AER-0013 | M | m-phak05pdf ; Drag | O arrasto induzido varia com o inverso do quadrado da velocidade e predomina em baixa velocidade. | Saiu da explicação a igualdade entre arrasto induzido e parasita no ponto de mínimo, que a fonte lida não afirma.
+AER-0014 | M | m-phak05pdf ; Wingtip Vortices | Os vórtices são mais fortes com a aeronave pesada, limpa e lenta.
+AER-0015 | M | m-phak05pdf ; Ground Effect | Dentro de cerca de uma envergadura do solo, diminuem o fluxo ascendente, o descendente e os vórtices, e o arrasto induzido cai. A aeronave pode sair do solo abaixo da velocidade recomendada ou flutuar no pouso.
+AER-0016 | M | m-phak05pdf ; Stability | Estabilidade estática positiva: tendência inicial de retorno ao equilíbrio.
+AER-0017 | M | m-phak05pdf ; Stability | Estabilidade dinâmica positiva: oscilações amortecidas com o tempo.
+AER-0018 | M | m-phak-gloss ; Longitudinal stability | Estabilidade em torno do eixo lateral; tendência de voltar ao ângulo de ataque compensado. O capítulo 5 do PHAK a liga ao CG e à cauda horizontal.
+AER-0019 | M | m-phak05pdf ; Lateral Stability | Diedro, enflechamento e efeito de quilha contribuem para a estabilidade lateral.
+AER-0020 | M | m-phak-gloss ; Dutch roll | Oscilação combinada de rolamento e guinada, que ocorre quando o efeito diedro é mais forte que a estabilidade direcional. Mesma definição no glossário do Airplane Flying Handbook e na SKYbrary. A AC 61-107B, item 3-3c(3)(a), descreve a relação com redação invertida; a plataforma segue a definição dos dois manuais.
+AER-0021 | M | m-ac61107 ; item 3-3c(3)(a) | O yaw damper é um sistema automático, acionado por giroscópio, que aplica leme para cancelar a guinada do Dutch roll. | A explicação deixou de citar restrições específicas de altitude e velocidade.
+AER-0022 | M | m-ac61107 ; item 3-3c(3) | Em grande altitude a menor densidade reduz o amortecimento aerodinâmico. O PHAK, capítulo 5, lista o enflechamento entre os fatores de estabilidade lateral, que alimenta a oscilação.
+AER-0023 | M | m-sky-wb ; Centre of Gravity | O CG fica à frente do centro de pressão por razões de estabilidade. Estudo publicado na estante da SKYbrary define o ponto neutro como a fronteira entre a condição estável e a instável em arfagem: a aeronave perde estabilidade à medida que o CG se aproxima dele.
+AER-0024 | R |  | Questão mantida fora do banco, em validação pendente. A técnica manual para Dutch roll com yaw damper inoperante não aparece nos manuais da FAA abertos nesta checagem, e depende do manual de cada aeronave.
+AER-0025 | C | m-phak05pdf ; Speed Ranges | Número de Mach: razão entre a velocidade verdadeira e a velocidade do som. Conta refeita: 600 ÷ 800 = 0,75.
+AER-0026 | M | m-ac61107 ; item 3-1a | A velocidade do som depende diretamente só da temperatura e diminui com a altitude até cerca de 36.000 ft. O manual da Airbus, item A 3.5, traz a = 39 × √T e 661 kt ao nível do mar.
+AER-0027 | C | m-gtg-pdf ; item A 3.5 | Conta refeita: √216,65 = 14,72; 39 × 14,72 = 574 kt.
+AER-0028 | C | m-phak05pdf ; Speed Ranges | Conta refeita: 0,80 × 580 = 464 kt.
+AER-0029 | M | m-gtg-pdf ; item A 3.6, figura A11 | A figura mostra a velocidade verdadeira crescendo com a altitude em subida a 300 kt de velocidade calibrada. Como a velocidade do som cai com a temperatura, o Mach também cresce.
+AER-0030 | M | m-gtg-pdf ; item A 3.6, figura A11 | Com Mach constante na troposfera, quanto mais alto, menor a velocidade verdadeira. A AC 61-107B, item 3-2b(5), confirma a queda da velocidade indicada com a altitude.
+AER-0031 | M | m-phak05pdf ; Speed Ranges | Transônico: de Mach 0,75 a 1,20. Subsônico abaixo de 0,75; supersônico de 1,20 a 5,00; hipersônico acima de 5,00.
+AER-0032 | M | m-phak05pdf ; Speed Ranges | Mach crítico: velocidade em que o escoamento sobre alguma parte da aeronave atinge Mach 1,0 pela primeira vez.
+AER-0033 | M | m-afh16 ; Speed Margins | O manual descreve a compensação automática de Mach tuck dos jatos de grande altitude e a limitação de Mach quando ela falha. O nome Mach trim não aparece nos manuais abertos; vem do uso corrente e do relato do candidato. A AC 61-107B chama de "Mach compensating device" outro equipamento, o stick puller. | A referência antiga era um verbete de glossário que trata de outro equipamento. A explicação foi reescrita.
+AER-0034 | M | m-phak05pdf ; Shock Waves | O recuo do centro de pressão produz momento picador, o Mach tuck, e o manual liga o efeito na cauda à mudança do fluxo descendente. O Airplane Flying Handbook, capítulo 16, e a SKYbrary descrevem a mesma causa.
+AER-0035 | M | m-phak05pdf ; Sweepback | O enflechamento eleva o Mach crítico porque reduz a componente de velocidade perpendicular ao bordo de ataque.
+AER-0036 | M | m-afh16 ; Stalls | Nos jatos de asa enflechada o estol começa nas pontas, e o centro de sustentação desloca-se para a frente. A tendência de cabrar é a consequência desse deslocamento; o manual não usa a expressão.
+AER-0037 | F | m-nasa-normal ; página inteira | Através da onda de choque normal o escoamento passa de supersônico a subsônico; pressão estática, temperatura e densidade aumentam; a pressão total cai e o processo é irreversível. O PHAK, capítulo 5, descreve o mesmo efeito.
+AER-0038 | C | m-nasa-machang ; fórmula do ângulo de Mach | sen μ = 1 ÷ M. Conta refeita: 1 ÷ 2 = 0,5, portanto 30°.
+AER-0039 | M | m-afh16 ; Mach Buffet | Coffin corner: altitude em que voar mais rápido leva ao buffet de alta velocidade e voar mais devagar, ao de baixa. A AC 61-107B, item 3-2b(5), traz a mesma definição.
+AER-0040 | M | m-phak05pdf ; Speed Ranges | O arrasto de onda cresce fortemente quando a velocidade passa cerca de 10% do Mach crítico. A AC 61-107B, item 1-4f, define a divergência de arrasto. | Saiu a menção a perfis supercríticos, que não está nas fontes lidas.
+AER-0041 | M | m-phak05pdf ; Lift | Para um dado aerofólio, a sustentação depende do ângulo de ataque e da velocidade; o coeficiente reúne perfil e ângulo de ataque.
+AER-0042 | M | m-phak05pdf ; Lift | Voar mais devagar em voo nivelado exige ângulo de ataque maior.
+AER-0043 | M | m-phak04pdf ; Airfoil Design (center of pressure) | O centro de pressão avança em ângulo de ataque alto e recua em ângulo baixo.
+AER-0044 | M | m-phak05pdf ; Forces in Climbs | Na subida, parte da tração sustenta o avião e uma componente do peso se soma ao arrasto.
+AER-0045 | M | m-phak05pdf ; Drag | O arrasto parasita reúne forma, interferência e atrito e cresce com o quadrado da velocidade.
+AER-0046 | M | m-afh-gloss ; L/DMAX | L/D máximo: velocidade de mínimo arrasto, em que a razão entre sustentação e arrasto é a maior. O manual da Airbus situa aí o melhor gradiente de subida e, perto dela, o menor consumo horário. | A alternativa correta deixou de afirmar que o arrasto induzido é igual ao parasita nesse ponto, o que as fontes lidas não dizem.
+AER-0047 | M | m-phak04pdf ; Wingtip Vortices | O ar de alta pressão contorna a ponta da asa e forma o vórtice; os winglets reduzem esse escoamento. O capítulo 5 liga os vórtices ao arrasto induzido.
+AER-0048 | C | m-phak05pdf ; Load Factors and Stalling Speeds | Conta refeita: 120 × √1,41 = 142,5 kt. A SKYbrary dá o mesmo aumento de 19% para 45° de inclinação.
+AER-0049 | M | m-phak-gloss ; Directional stability | Estabilidade em torno do eixo vertical; a cauda vertical é a principal responsável.
+AER-0050 | M | m-phak-gloss ; Phugoid oscillations | Oscilações de longo período em torno do eixo lateral, com mudanças lentas de atitude e de velocidade e ângulo de ataque constante.
+AER-0051 | M | m-phak05pdf ; Stability (spiral instability) | A instabilidade espiral aparece quando a estabilidade direcional é forte em relação ao efeito diedro.
+AER-0052 | M | m-phak05pdf ; Lateral Stability | Na glissada, a asa baixa recebe o ar com ângulo de ataque maior e gera mais sustentação, o que tende a nivelar as asas.
+AER-0053 | M | m-gtg-pdf ; itens A 3.5 e A 3.6 | O número de Mach é calculado a partir da pressão total e da estática, como função de (Pt − Ps) ÷ Ps. | A explicação foi reescrita sem a descrição construtiva do instrumento, que não está na fonte lida.
+AER-0054 | M | m-phak-gloss ; Calibrated airspeed e Equivalent airspeed | Calibrada: indicada corrigida de erros de instrumento, posição e instalação. Equivalente: calibrada corrigida da compressibilidade. O capítulo 8 do PHAK define a verdadeira como a calibrada corrigida de altitude e temperatura.
+AER-0055 | M | m-gtg-pdf ; item A 3.6 e capítulo Climb | Altitude de crossover: onde a velocidade calibrada do perfil, 300 kt no exemplo, equivale ao Mach do perfil, 0,78.
+AER-0056 | M | m-afh16 ; Speed Margins | Em altitude baixa o limite é de velocidade indicada (VMO); em altitude alta, de Mach (MMO). O ponteiro de limite acompanha o que se aplica.
+AER-0057 | M | m-afh16 ; Mach Buffet | O buffet de Mach vem da separação do escoamento atrás da onda de choque sobre a asa.
+AER-0058 | F | m-nasa-oblique ; página inteira | Através da onda oblíqua o escoamento é desviado; pressão, temperatura e densidade aumentam, a pressão total diminui e o Mach cai, em geral ainda supersônico. | A alternativa correta dizia "menor perda de energia" que na onda normal, comparação que a página não faz.
+AER-0059 | F | m-nasa-expans ; página inteira | Na expansão o número de Mach aumenta e a pressão estática cai, sem perda de pressão total: o processo é isentrópico. A queda de temperatura e de densidade decorre dessa condição.
+AER-0060 | M | m-phak05pdf ; High Speed Flight Controls | Os jatos de transporte precisam de grandes variações de compensação por causa da faixa de CG, da faixa de velocidade e dos dispositivos hipersustentadores. O estabilizador de incidência variável absorve a maior parte delas, e o profundor mantém todo o curso. O manual compara com aviões de cauda fixa e não liga o estabilizador ao Mach tuck. | A alternativa correta atribuía a solução à perda de eficácia do profundor por ondas de choque, motivo que a fonte lida não dá.
+AER-0061 | M | m-ac61107 ; itens 3-2b(6) e 3-3c(5) | Mais peso ou fator de carga elevam o buffet de baixa velocidade e reduzem o de Mach. Exemplo do texto: a 1 g, a margem cai de 135 kt no FL350 para 26 kt no FL450.
